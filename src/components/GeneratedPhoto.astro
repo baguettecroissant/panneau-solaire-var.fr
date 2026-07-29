@@ -1,0 +1,14 @@
+---
+import imagePrompts from '../data/image-prompts.json';
+const {slug,priority=false,class:className='',caption=false}=Astro.props;
+const item=imagePrompts.find((entry)=>entry.slug===slug);
+if(!item)throw new Error(`Unknown generated image: ${slug}`);
+const alt=item.alt;
+---
+<figure class:list={['generated-photo',className]}>
+  <picture>
+    <source media="(max-width: 760px)" srcset={`/images/generated/${slug}-768.webp`}/>
+    <img src={`/images/generated/${slug}.webp`} alt={alt} width="1536" height="1024" loading={priority?'eager':'lazy'} decoding="async" fetchpriority={priority?'high':'auto'}/>
+  </picture>
+  {caption&&<figcaption><span>Illustration générée</span><small>Projection éditoriale — aucune réalisation client revendiquée</small></figcaption>}
+</figure>

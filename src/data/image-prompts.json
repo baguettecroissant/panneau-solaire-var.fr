@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "home-var",
+    "seed": 83001,
+    "width": 1536,
+    "height": 1024,
+    "alt": "Illustration générée d’une villa méditerranéenne équipée de panneaux photovoltaïques face au littoral varois",
+    "prompt": "Editorial architectural photography, contemporary Mediterranean villa in the Var Provence France, terracotta roof with elegant black photovoltaic panels, umbrella pines and limestone terraces, distant Mediterranean light, late afternoon golden sun, premium realistic magazine photograph, no people, no text, no logos, wide composition with negative space on the left"
+  },
+  {
+    "slug": "guide-prix",
+    "seed": 95221,
+    "alt": "Illustration générée d’une installation photovoltaïque achevée sur une toiture méditerranéenne",
+    "prompt": "Editorial architecture photography of one completed photovoltaic installation on a Mediterranean Provence villa, one single aligned rectangular array of identical dark solar modules fully fixed flush above terracotta roof tiles, viewed obliquely from a safe distance, golden afternoon light, no loose panels, no tools, no people, no text, no logo, no watermark, photorealistic, 3:2"
+  },
+  {
+    "slug": "guide-autoconsommation",
+    "seed": 83012,
+    "alt": "Illustration générée d’une maison varoise associant panneaux solaires, piscine et usages électriques de journée",
+    "prompt": "Aerial editorial photography of a tasteful Provence villa in the Var with photovoltaic roof, swimming pool pump area and electric car charging in daylight, clear energy self consumption story, realistic architecture magazine style, no people, no text, no logos"
+  },
+  {
+    "slug": "guide-aides",
+    "seed": 83013,
+    "alt": "Illustration générée d’un dossier administratif photovoltaïque préparé sur une table",
+    "prompt": "French photovoltaic administrative project folder on elegant desk, house roof plan, official-looking blank forms, pen, solar panel sample and warm Mediterranean daylight, premium editorial still life, no readable text, no logos, no money piles"
+  },
+  {
+    "slug": "guide-villa-tuiles",
+    "seed": 83014,
+    "alt": "Illustration générée de panneaux photovoltaïques posés sur une toiture provençale en tuiles canal",
+    "prompt": "Close architectural detail of matte black photovoltaic panels installed neatly in surimposition above traditional terracotta canal tiles on a Provence villa, correct ventilation gap, clean flashing, blue Var sky, photorealistic editorial construction photography, no people, no text, no logos"
+  },
+  {
+    "slug": "guide-climatisation",
+    "seed": 83015,
+    "alt": "Illustration générée d’une villa varoise avec solaire et climatisation pendant une journée d’été",
+    "prompt": "Mediterranean home in the Var during a bright summer day, elegant rooftop photovoltaic array, subtle modern air conditioning outdoor unit in landscaped shade, pool and shutters, realistic premium architecture photography, heat and solar production concept, no people, no text, no logos"
+  },
+  {
+    "slug": "guide-batterie",
+    "seed": 95222,
+    "alt": "Illustration générée d’un système résidentiel de stockage installé dans un local technique fermé et propre",
+    "prompt": "Minimal editorial interior photography of a clean residential energy storage utility wall in a premium Mediterranean villa, one large closed matte white battery cabinet beside one small closed white inverter cabinet, all conduit completely hidden inside wall, clean blank plaster wall and terracotta floor, no solar panels, no exposed wires, no screens, no labels, no people, no text, no logo, no watermark, photorealistic, 3:2"
+  },
+  {
+    "slug": "guide-rentabilite",
+    "seed": 83017,
+    "alt": "Illustration générée d’une étude de rentabilité photovoltaïque avec courbes et maquette de toiture",
+    "prompt": "Editorial solar investment analysis scene, miniature Provence roof with photovoltaic panels beside tablet showing abstract unlabeled energy curves, notebook and pencil, refined warm sunlight, premium photorealistic still life, no readable text, no currency symbols, no logos, no people"
+  },
+  {
+    "slug": "guide-installateur",
+    "seed": 83018,
+    "alt": "Illustration générée d’un contrôle technique de toiture photovoltaïque par un installateur",
+    "prompt": "Professional French solar installer seen from behind inspecting photovoltaic roof fixings on terracotta canal tiles, full safety harness and helmet, bright Var sky, realistic editorial trade photography, meticulous workmanship, no visible brand, no text, no face closeup"
+  },
+  {
+    "slug": "local-toulon-rade",
+    "seed": 83021,
+    "alt": "Illustration générée d’une villa solaire sur les hauteurs de la rade de Toulon",
+    "prompt": "Wide premium editorial landscape of a solar equipped Mediterranean villa on the hills above Toulon harbour, Mount Faron atmosphere, terracotta roof with black photovoltaic panels, naval bay far away, authentic Var vegetation, realistic golden morning, no people, no text, no logos"
+  },
+  {
+    "slug": "local-hyeres-littoral",
+    "seed": 83022,
+    "alt": "Illustration générée d’une maison solaire près du littoral et des palmiers d’Hyères",
+    "prompt": "Elegant solar equipped villa near Hyeres French Riviera, palms, umbrella pines and distant Iles d'Or sea, terracotta roof with discreet black photovoltaic panels, breezy Mediterranean daylight, premium realistic architecture photography, no people, no text, no logos"
+  },
+  {
+    "slug": "local-esterel",
+    "seed": 83023,
+    "alt": "Illustration générée d’une toiture solaire dans le paysage rouge de l’Estérel",
+    "prompt": "Solar equipped Provence house near Frejus and Saint-Raphael with red Esterel hills in background, terracotta roof and clean black photovoltaic array, cork oaks and Mediterranean garden, dramatic warm evening light, realistic premium editorial photography, no people, no text, no logos"
+  },
+  {
+    "slug": "local-dracenie",
+    "seed": 83024,
+    "alt": "Illustration générée d’une villa solaire dans le paysage intérieur de la Dracénie",
+    "prompt": "Provence stone villa with photovoltaic roof in the inland Var Dracenie landscape near Draguignan, olive grove, dry stone terraces and distant wooded hills, bright authentic southern daylight, premium realistic architecture photography, no people, no text, no logos"
+  },
+  {
+    "slug": "local-sainte-baume",
+    "seed": 94108,
+    "alt": "Illustration générée d’une maison de pierre solaire au pied des reliefs de la Sainte-Baume",
+    "prompt": "Editorial architecture photography of a stone Provence villa with terracotta roof and discreet dark photovoltaic panels in the sunny foothills of Sainte-Baume Var France, limestone ridge, umbrella pines, lavender and dry-stone terrace, clear blue summer sky, no people, no text, no logo, no watermark, photorealistic, 3:2"
+  }
+]

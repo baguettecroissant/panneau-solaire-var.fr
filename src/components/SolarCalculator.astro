@@ -1,0 +1,31 @@
+---
+const {city='Var',yieldPerKwc=1380}=Astro.props;
+---
+<div class="solar-lab" data-solar-calculator data-yield={yieldPerKwc}>
+  <div class="lab-intro">
+    <p class="kicker">CALCULATEUR SOLAIRE</p>
+    <h3>Votre toit, trois scénarios.</h3>
+    <p>Réglez la surface, l’orientation et votre facture. Le calcul donne un ordre de grandeur local avant le relevé des ombres et de la toiture.</p>
+    <ul class="star-list"><li>Production annuelle indicative</li><li>Puissance compatible avec la surface</li><li>Budget de cadrage, pose comprise</li></ul>
+  </div>
+  <form class="lab-controls">
+    <label>Surface disponible <output data-surface-output>38 m²</output><input data-surface type="range" min="15" max="75" step="1" value="38"/></label>
+    <label>Orientation<select data-orientation><option value="1">Sud · référence</option><option value=".94">Sud-est / sud-ouest</option><option value=".84">Est / ouest</option><option value=".72">Orientation mixte / incertaine</option></select></label>
+    <label>Facture mensuelle<select data-bill><option value="95">Moins de 120 €</option><option value="160" selected>120 à 200 €</option><option value="260">200 à 320 €</option><option value="380">Plus de 320 €</option></select></label>
+  </form>
+  <div class="lab-result" aria-live="polite">
+    <span>Scénario de travail · {city}</span>
+    <strong data-power>6 kWc</strong>
+    <p><b data-production>8 280 kWh/an</b> de production indicative</p>
+    <div><small>Budget de cadrage</small><b data-budget>11 500–15 500 €</b></div>
+    <div><small>Priorité</small><b data-priority>Piloter les usages de journée</b></div>
+    <a class="button button-light" href="#etude">Recevoir l’étude détaillée →</a>
+  </div>
+</div>
+<script>
+  document.querySelectorAll('[data-solar-calculator]').forEach((root)=>{
+    const surface=root.querySelector('[data-surface]'),orientation=root.querySelector('[data-orientation]'),bill=root.querySelector('[data-bill]'),surfaceOut=root.querySelector('[data-surface-output]'),powerOut=root.querySelector('[data-power]'),productionOut=root.querySelector('[data-production]'),budgetOut=root.querySelector('[data-budget]'),priorityOut=root.querySelector('[data-priority]');
+    const run=()=>{const area=Number(surface.value),factor=Number(orientation.value),monthly=Number(bill.value),max=Math.max(3,Math.floor(area/2.15/3)*3);let power=monthly<120?3:monthly<230?6:9;power=Math.min(power,max,9);if(power<3)power=3;const production=Math.round(power*Number(root.dataset.yield||1380)*factor/10)*10;const budget=power===3?'6 800–9 500 €':power===6?'11 500–15 500 €':'15 500–21 000 €';const priority=monthly>300?'Comparer 9 kWc, pilotage et batterie':monthly>180?'Absorber climatisation, piscine ou recharge':'Augmenter l’autoconsommation sans surdimensionner';surfaceOut.textContent=`${area} m²`;powerOut.textContent=`${power} kWc`;productionOut.textContent=`${production.toLocaleString('fr-FR')} kWh/an`;budgetOut.textContent=budget;priorityOut.textContent=priority};
+    [surface,orientation,bill].forEach((field)=>field.addEventListener('input',run));run();
+  });
+</script>

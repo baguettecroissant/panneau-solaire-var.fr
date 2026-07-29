@@ -1,1 +1,32 @@
-import assert from 'node:assert/strict';import fs from 'node:fs';const lead=fs.readFileSync('functions/api/lead.js','utf8');const pagesConfig=fs.readFileSync('wrangler.jsonc','utf8');assert.match(pagesConfig,/LEAD_RATE_SERVICE/);assert.match(pagesConfig,/panneau-solaire-var-rate-limit/);assert.match(lead,/territoryAllowed/);assert.match(lead,/LEAD_RATE_SERVICE/);assert.match(lead,/SUPABASE_SERVICE_ROLE_KEY/);assert.match(lead,/resolution=ignore-duplicates/);assert.match(lead,/distributed:false/);assert.doesNotMatch(lead,/17695301406978/);const privacy=fs.readFileSync('functions/api/privacy.js','utf8');assert.doesNotMatch(privacy,/VUD|viteundevis/i);assert.match(privacy,/audit_log/);assert.match(privacy,/privacy_request/);const layout=fs.readFileSync('src/layouts/Base.astro','utf8');assert.match(layout,/canonical/);const credits=fs.readFileSync('src/pages/credits.astro','utf8');assert.match(credits,/CC BY-SA 4\.0/);for(const f of ['public/images/hero-var.webp','public/images/hero-var-960.webp','public/favicon.svg'])assert.ok(fs.statSync(f).size>100);const legal=fs.readFileSync('src/pages/mentions-legales.astro','utf8');assert.doesNotMatch(legal,/TODO|À COMPLÉTER|placeholder/i);console.log('static, legal, credits and lead wiring contracts ok');
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const lead=fs.readFileSync('functions/api/lead.js','utf8');
+const pagesConfig=fs.readFileSync('wrangler.jsonc','utf8');
+assert.match(pagesConfig,/LEAD_RATE_SERVICE/);
+assert.match(pagesConfig,/panneau-solaire-var-rate-limit/);
+assert.match(lead,/territoryAllowed/);
+assert.match(lead,/LEAD_RATE_SERVICE/);
+assert.match(lead,/SUPABASE_SERVICE_ROLE_KEY/);
+assert.match(lead,/resolution=ignore-duplicates/);
+assert.match(lead,/distributed:false/);
+assert.doesNotMatch(lead,/17695301406978/);
+const privacy=fs.readFileSync('functions/api/privacy.js','utf8');
+assert.doesNotMatch(privacy,/VUD|viteundevis/i);
+assert.match(privacy,/audit_log/);
+assert.match(privacy,/privacy_request/);
+const layout=fs.readFileSync('src/layouts/Base.astro','utf8');
+assert.match(layout,/canonical/);
+assert.match(layout,/mobile-menu/);
+const credits=fs.readFileSync('src/pages/credits.astro','utf8');
+assert.match(credits,/illustrations générées/i);
+assert.match(credits,/réalisation de l.exploitant/i);
+const images=JSON.parse(fs.readFileSync('src/data/image-prompts.json','utf8'));
+assert.equal(images.length,14,'14 visuels V2 attendus');
+for(const image of images){
+  assert.match(image.alt,/Illustration générée/i,`${image.slug}: alt non transparent`);
+  for(const suffix of ['.webp','-768.webp'])assert.ok(fs.statSync(`public/images/generated/${image.slug}${suffix}`).size>1000,`${image.slug}${suffix} absent`);
+}
+assert.ok(fs.statSync('public/favicon.svg').size>100);
+const legal=fs.readFileSync('src/pages/mentions-legales.astro','utf8');
+assert.doesNotMatch(legal,/TODO|À COMPLÉTER|placeholder/i);
+console.log('static, legal, generated-image registry and lead wiring contracts ok');
