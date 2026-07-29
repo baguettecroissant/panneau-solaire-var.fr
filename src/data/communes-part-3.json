@@ -1,0 +1,1122 @@
+[
+  {
+    "name": "Le Val",
+    "slug": "le-val",
+    "insee": "83143",
+    "postalCodes": [
+      "83143"
+    ],
+    "population": 4335,
+    "coordinates": {
+      "longitude": 6.0569,
+      "latitude": 43.4468
+    },
+    "zone": "Provence Verte, entre plaine agricole et premiers reliefs boisés",
+    "related": [
+      "bras",
+      "forcalqueiret",
+      "carces"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83143",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Le Val appartient au bassin de vie de la Provence Verte.",
+      "Le tissu communal associe centre ancien et habitat diffus.",
+      "Les reliefs boisés peuvent modifier l’ensoleillement à l’échelle d’une parcelle."
+    ],
+    "angles": [
+      "Comparer les pans de toiture avant de retenir celui qui paraît le plus au sud.",
+      "Vérifier les accès de chantier dans les rues du noyau ancien.",
+      "Croiser cadastre, urbanisme et risques pour la parcelle concernée."
+    ],
+    "intro": "À Le Val, une étude photovoltaïque utile commence par le terrain, pas par une moyenne départementale. Pour Le Val, la commune se caractérise par un bourg ancien resserré, des extensions pavillonnaires et des quartiers plus ouverts vers la campagne. Dans le cas de Le Val, cette organisation influence à la fois les orientations disponibles, les ombres et la façon d’accéder au toit. À l’échelle de Le Val, le premier rendez-vous doit donc rapprocher plan cadastral, photographie de la couverture et habitudes électriques du foyer. Sur cette parcelle de Le Val, dans ce secteur de Provence Verte, entre plaine agricole et premiers reliefs boisés, deux maisons proches peuvent présenter des résultats très différents.",
+    "habitat": "Le bâti de Le Val comprend des tuiles anciennes, des villas récentes, quelques dépendances et des parcelles bordées de pins. Pour Le Val, cette diversité impose une inspection visuelle puis, en cas de doute, un avis compétent sur la charpente et la couverture. Dans le cas de Le Val, les tuiles déplacées, réparations anciennes, noues, fenêtres de toit ou souches de cheminée réduisent parfois la surface réellement exploitable. À l’échelle de Le Val, il faut aussi repérer un chemin de câble court et maintenable, sans traversée improvisée des pièces. Sur cette parcelle de Le Val, une annexe mieux exposée n’est intéressante que si sa structure et sa liaison électrique conviennent.",
+    "urbanisme": "Pour une adresse à Le Val, l’urbanisme ne se résume pas à une règle communale unique. Pour Le Val, les points sensibles comprennent le rapport entre le noyau villageois, les vues sur les reliefs et les secteurs exposés au ruissellement. Dans le cas de Le Val, le propriétaire doit consulter le Géoportail de l’urbanisme, identifier la parcelle et lire les pièces effectivement opposables au moment du dépôt. À l’échelle de Le Val, selon la zone, l’aspect, la visibilité ou la destination du bâtiment peuvent modifier le dossier. Sur cette parcelle de Le Val, la carte ne remplace toutefois pas un échange avec le service instructeur lorsque le contexte paraît ambigu.",
+    "solarProfile": "Le profil solaire de Le Val doit être observé au niveau du toit, en particulier pour les masques proches créés par les collines, les arbres adultes et les différences de hauteur entre bâtiments. Pour Le Val, une application cartographique peut servir de prédiagnostic, mais elle simplifie souvent les arbres, cheminées et variations de relief. Dans le cas de Le Val, un relevé d’ombres, réalisé avec un horizon correctement positionné, permet de comparer les pans et les saisons. À l’échelle de Le Val, l’étude doit ensuite rapprocher cette ressource des consommations de journée : chauffe-eau, piscine, climatisation, atelier ou véhicule n’ont pas les mêmes horaires.",
+    "budget": "Le budget d’un projet à Le Val doit isoler l’accès parfois étroit au centre, la reprise éventuelle d’une couverture ancienne et l’élagage raisonné. Pour Le Val, ces postes locaux peuvent changer la comparaison entre deux implantations pourtant proches en surface. Dans le cas de Le Val, le devis gagnera à distinguer fourniture, fixation, protection électrique, accès, échafaudage, reprise de toiture et démarches comprises. À l’échelle de Le Val, les travaux incertains doivent apparaître comme options ou réserves, pas être cachés dans une ligne globale. Sur cette parcelle de Le Val, il faut également demander les références exactes du matériel, les garanties associées et les conditions de suivi."
+  },
+  {
+    "name": "Rians",
+    "slug": "rians",
+    "insee": "83104",
+    "postalCodes": [
+      "83560"
+    ],
+    "population": 4223,
+    "coordinates": {
+      "longitude": 5.734,
+      "latitude": 43.6026
+    },
+    "zone": "nord-ouest varois, au contact du Verdon et de la montagne Sainte-Victoire",
+    "related": [
+      "seillons-source-d-argens",
+      "barjols",
+      "bras"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83104",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Rians occupe une large dépression agricole du nord-ouest du Var.",
+      "L’habitat s’étend au-delà du village sur un territoire communal vaste.",
+      "Les usages agricoles et résidentiels créent des profils de consommation différents."
+    ],
+    "angles": [
+      "Étudier séparément toiture d’habitation et bâtiment agricole.",
+      "Mesurer les ombres saisonnières des haies et reliefs périphériques.",
+      "Prévoir une visite technique tenant compte des accès ruraux."
+    ],
+    "intro": "Le contexte de Rians invite à raisonner bâtiment par bâtiment. Pour Rians, on y rencontre un village établi près d’une vaste plaine agricole, complété par des hameaux et des maisons dispersées, ce qui interdit de déduire la qualité d’un projet de la seule adresse communale. Dans le cas de Rians, une toiture bien orientée peut rester pénalisée par un masque proche, tandis qu’un pan moins évident peut mieux coïncider avec les usages. À l’échelle de Rians, pour cadrer la réflexion, il faut réunir consommation récente, plan des bâtiments, état apparent du toit et contraintes d’accès. Sur cette parcelle de Rians, la situation dans nord-ouest varois, au contact du Verdon et de la montagne Sainte-Victoire devient alors un guide de visite, non une promesse de rendement.",
+    "habitat": "À Rians, l’examen du logement doit tenir compte de des maisons de village, des bastides, des hangars agricoles et des lotissements aux toitures variées. Pour Rians, l’âge apparent ne suffit pas pour juger une toiture : état des tuiles, entraxe des éléments porteurs, reprises antérieures et ventilation sous couverture méritent un contrôle. Dans le cas de Rians, sur une maison à plusieurs niveaux, la sécurité de pose et l’accès futur deviennent aussi importants que l’orientation. À l’échelle de Rians, garage, auvent ou dépendance peuvent constituer une solution plus simple, mais seulement après vérification de leur portance et du raccordement. Sur cette parcelle de Rians, un plan de calepinage crédible réserve les zones d’entretien et respecte les rives, obstacles et évacuations d’eau observés sur place.",
+    "urbanisme": "À Rians, l'instruction d'un projet photovoltaïque se prépare avec le cadastre et non avec le seul nom d'un hameau. Les grandes parcelles agricoles, le relief de la haute vallée et les vues vers le village peuvent placer deux maisons proches dans des cadres différents. Le porteur de projet télécharge le règlement et les servitudes associés à sa référence, puis demande au service compétent quelle formalité appliquer. Un relevé photographique depuis l'espace public permet d'anticiper la question de l'insertion. Enfin, la fiche Géorisques de l'adresse complète le dossier pour organiser accès, ruissellement et intervention en sécurité, sans transformer un signal cartographique en interdiction générale.",
+    "solarProfile": "La plaine de Rians offre souvent des horizons plus ouverts que les vallons et quartiers proches des reliefs, mais cette impression doit être confirmée depuis la toiture. Pour Rians, haies agricoles, grands arbres, hangars voisins et lignes de crête n’agissent pas aux mêmes heures. Dans le cas de Rians, le diagnostic gagnera à confronter habitation, garage et bâtiment rural, puis à écarter tout support dont la structure reste incertaine. À l’échelle de Rians, les besoins diurnes d’une activité agricole ne se lisent pas comme ceux d’un foyer absent en semaine. Sur cette parcelle de Rians, chaque scénario devrait préciser ses masques, ses paramètres météorologiques et sa concordance avec les usages, sans garantir un résultat annuel.",
+    "budget": "À Rians, la préparation financière doit tenir compte de les distances de raccordement internes, l’état des charpentes rurales et la logistique sur les chemins secondaires. Pour Rians, un prix ramené à la seule puissance masque facilement les différences de support, de sécurité et de raccordement intérieur. Dans le cas de Rians, trois offres sont plus lisibles si elles partagent le même calepinage, les mêmes limites et la même répartition des responsabilités. À l’échelle de Rians, le propriétaire devrait faire préciser la gestion des tuiles cassées, l’étanchéité, les essais, les documents remis et le nettoyage du chantier. Sur cette parcelle de Rians, une réserve pour défaut découvert après accès au toit peut être prudente."
+  },
+  {
+    "name": "Le Revest-les-Eaux",
+    "slug": "le-revest-les-eaux",
+    "insee": "83103",
+    "postalCodes": [
+      "83200"
+    ],
+    "population": 4074,
+    "coordinates": {
+      "longitude": 5.9453,
+      "latitude": 43.1878
+    },
+    "zone": "arrière-pays toulonnais, au pied du mont Caume et autour de la retenue de Dardennes",
+    "related": [
+      "sollies-ville",
+      "signes",
+      "neoules"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83103",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Le Revest-les-Eaux domine la vallée de Dardennes.",
+      "Le relief structure fortement les quartiers et leurs vues.",
+      "La retenue et les massifs voisins donnent au paysage une sensibilité particulière."
+    ],
+    "angles": [
+      "Faire un relevé d’ombres adapté au relief plutôt qu’une estimation régionale.",
+      "Anticiper levage et sécurisation sur les parcelles en restanques.",
+      "Examiner la visibilité du projet depuis les points hauts et les voies."
+    ],
+    "intro": "Préparer un projet solaire à Le Revest-les-Eaux suppose de lire le paysage construit avant de parler d’équipement. Pour Le Revest-les-Eaux, ici, un village perché et des quartiers en pente, proches de reliefs calcaires très marqués. Dans le cas de Le Revest-les-Eaux, les choix pertinents ne seront donc pas identiques dans le noyau ancien, un lotissement ou une parcelle isolée. À l’échelle de Le Revest-les-Eaux, l’analyse commence par les heures de consommation, se poursuit sur la toiture et se termine par les règles attachées au terrain. Sur cette parcelle de Le Revest-les-Eaux, le cadre de arrière-pays toulonnais, au pied du mont Caume et autour de la retenue de Dardennes apporte des points d’attention locaux, mais aucune conclusion automatique.",
+    "habitat": "Les formes d’habitat rencontrées à Le Revest-les-Eaux incluent des maisons étagées, des villas sur restanques et des couvertures visibles depuis les versants voisins. Pour Le Revest-les-Eaux, elles demandent de séparer trois questions souvent mélangées : la solidité du support, l’étanchéité de la couverture et la place disponible. Dans le cas de Le Revest-les-Eaux, un grand pan encombré peut être moins pratique qu’une surface modeste mais régulière. À l’échelle de Le Revest-les-Eaux, la visite doit documenter les tuiles, les changements de pente, les sorties en toiture et les zones fragiles. Sur cette parcelle de Le Revest-les-Eaux, elle doit également prévoir où passeront les câbles et où installer les équipements accessibles.",
+    "urbanisme": "Le dossier administratif d’un projet à Le Revest-les-Eaux mérite une lecture localisée de le paysage du village perché, les abords de la retenue et les prescriptions susceptibles d’accompagner les sites sensibles. Pour Le Revest-les-Eaux, commencer par le cadastre permet de confirmer l’unité foncière et les bâtiments concernés. Dans le cas de Le Revest-les-Eaux, le Géoportail de l’urbanisme indique ensuite les documents à consulter, mais la date et l’opposabilité doivent être vérifiées. À l’échelle de Le Revest-les-Eaux, une photographie lointaine peut être aussi utile qu’un gros plan lorsque la couverture participe au paysage du village. Sur cette parcelle de Le Revest-les-Eaux, enfin, Géorisques renseigne les aléas connus autour de l’adresse.",
+    "solarProfile": "Pour caractériser une toiture à Le Revest-les-Eaux, l’attention se porte sur les ombres rapides des reliefs, l’orientation des pentes et l’exposition au vent sur les points hauts. Pour Le Revest-les-Eaux, l’azimut et l’inclinaison ne racontent qu’une partie de l’histoire. Dans le cas de Le Revest-les-Eaux, la ventilation sous les modules, les obstacles proches et la répartition sur plusieurs pans influencent aussi le fonctionnement. À l’échelle de Le Revest-les-Eaux, une simulation sérieuse utilise des photos et mesures de site, puis teste les mêmes hypothèses de consommation pour chaque variante. Sur cette parcelle de Le Revest-les-Eaux, elle doit éviter de présenter une production future comme certaine.",
+    "budget": "Pour chiffrer à Le Revest-les-Eaux, il faut regarder au-delà des modules et intégrer la manutention sur terrain pentu, les accès en lacets et les éventuels renforcements de toiture. Pour Le Revest-les-Eaux, la solution la moins chère sur une brochure peut devenir moins intéressante si elle suppose une toiture non vérifiée ou un accès complexe. Dans le cas de Le Revest-les-Eaux, le devis doit séparer les opérations préalables, l’installation, les protections, la mise en service et l’entretien proposé. À l’échelle de Le Revest-les-Eaux, les exclusions sont aussi importantes que le total. Sur cette parcelle de Le Revest-les-Eaux, comparer les entreprises sur un périmètre identique évite de confondre économie réelle et prestation manquante."
+  },
+  {
+    "name": "Salernes",
+    "slug": "salernes",
+    "insee": "83121",
+    "postalCodes": [
+      "83690"
+    ],
+    "population": 4019,
+    "coordinates": {
+      "longitude": 6.2379,
+      "latitude": 43.5646
+    },
+    "zone": "haut pays de la Provence Verte, dans la vallée de la Bresque",
+    "related": [
+      "carces",
+      "le-thoronet",
+      "flassans-sur-issole"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83121",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Salernes est connue pour son histoire liée à la céramique.",
+      "La Bresque traverse un territoire encadré par des collines.",
+      "Le bâti mêle activités anciennes, centre villageois et extensions résidentielles."
+    ],
+    "angles": [
+      "Distinguer la rénovation de toiture du lot strictement photovoltaïque.",
+      "Contrôler les risques liés au cours d’eau sur la parcelle.",
+      "Adapter l’étude aux horaires d’activité d’un atelier éventuel."
+    ],
+    "intro": "À l’échelle de Salernes, le potentiel d’une couverture dépend surtout de sa situation précise. Pour Salernes, la commune réunit un bourg de vallée lié à la céramique, entouré de collines et de quartiers résidentiels. Dans le cas de Salernes, cette diversité oblige à vérifier l’orientation réelle, les obstacles, la structure et la destination du bâtiment. À l’échelle de Salernes, avant toute estimation, le propriétaire gagne à rassembler factures d’électricité, références cadastrales et projets futurs, comme une climatisation ou un véhicule. Sur cette parcelle de Salernes, dans haut pays de la Provence Verte, dans la vallée de la Bresque, l’environnement immédiat peut compter davantage qu’un classement climatique général.",
+    "habitat": "Le choix du support à Salernes se joue parmi des maisons anciennes, des ateliers, des villas et des toitures dont l’état varie fortement selon les époques. Pour Salernes, chaque catégorie appelle des vérifications différentes. Dans le cas de Salernes, une couverture ancienne peut nécessiter des réparations préalables; un bâtiment léger réclame une note sur sa capacité; une copropriété ajoute des parties communes et des décisions collectives. À l’échelle de Salernes, même une villa récente n’exonère pas du contrôle des fixations, de l’étanchéité et des obstacles. Sur cette parcelle de Salernes, le relevé doit inclure les dimensions utilisables, pas seulement la surface cadastrale du bâtiment.",
+    "urbanisme": "À Salernes, les précautions d’urbanisme concernent notamment le patrimoine du centre, les abords des cours d’eau et la lecture des zones de risque avant toute implantation. Pour Salernes, il est imprudent d’affirmer qu’un projet est libre ou refusé sans connaître la parcelle, la zone et les servitudes. Dans le cas de Salernes, le porteur de projet peut préparer un dossier avec plan de situation, plan de toiture, teinte, implantation et vues depuis l’espace public. À l’échelle de Salernes, cette base facilite une question précise à la mairie ou au service instructeur. Sur cette parcelle de Salernes, les informations de Géorisques complètent le travail pour les accès, équipements au sol et mesures de chantier.",
+    "solarProfile": "Le paysage autour de Salernes impose de regarder l’ouverture variable de la vallée, les versants boisés et les ombres portées par les bâtiments du bourg. Pour Salernes, selon la saison, un obstacle bas sur l’horizon peut peser davantage qu’un arbre proche au milieu de journée. Dans le cas de Salernes, le diagnostic doit donc couvrir plusieurs moments de l’année et chaque pan candidat. À l’échelle de Salernes, côté usages, la puissance pertinente dépend des appareils en service pendant les heures lumineuses, pas seulement du total facturé. Sur cette parcelle de Salernes, programmer certains équipements peut améliorer la concordance, mais cette possibilité doit être réaliste pour les occupants.",
+    "budget": "Le poste financier propre à Salernes dépend notamment de le diagnostic d’étanchéité, les accès entre ateliers et maisons serrées, ainsi que la complexité électrique existante. Pour Salernes, avant de solliciter des prix, mieux vaut arrêter un scénario de référence et une variante. Dans le cas de Salernes, chaque consultation précisera surface, bâtiment, accès, travaux de couverture connus et emplacement des équipements. À l’échelle de Salernes, les réponses pourront alors détailler main-d’œuvre, matériels, protections, démarches et options. Sur cette parcelle de Salernes, il est utile d’exiger une visite avant engagement définitif et de vérifier assurances et qualifications directement auprès des organismes concernés. Dans ce contexte propre à Salernes, une projection économique prudente teste plusieurs hypothèses de consommation et de tarif."
+  },
+  {
+    "name": "La Croix-Valmer",
+    "slug": "la-croix-valmer",
+    "insee": "83048",
+    "postalCodes": [
+      "83420"
+    ],
+    "population": 3855,
+    "coordinates": {
+      "longitude": 6.588,
+      "latitude": 43.1909
+    },
+    "zone": "presqu’île de Saint-Tropez, entre versants des Maures et façade littorale",
+    "related": [
+      "gassin",
+      "saint-tropez",
+      "le-plan-de-la-tour"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83048",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "La Croix-Valmer s’étend des reliefs intérieurs jusqu’au littoral.",
+      "Une part du bâti se trouve dans des quartiers arborés.",
+      "L’occupation saisonnière peut modifier la courbe de consommation d’un logement."
+    ],
+    "angles": [
+      "Confronter la production attendue aux périodes réelles d’occupation.",
+      "Examiner corrosion, vent et fixations dans les secteurs exposés.",
+      "Vérifier les protections paysagères applicables à l’adresse précise."
+    ],
+    "intro": "Le solaire résidentiel ne se décide pas de la même manière partout dans La Croix-Valmer. Pour La Croix-Valmer, le territoire comprend des quartiers résidentiels descendant vers la mer, avec villas, copropriétés et secteurs très végétalisés. Dans le cas de La Croix-Valmer, cette mosaïque crée des toitures, des accès et des profils d’usage très contrastés. À l’échelle de La Croix-Valmer, une première analyse doit repérer les surfaces disponibles, les ombres durables et le chemin entre panneaux, onduleur éventuel et tableau. Sur cette parcelle de La Croix-Valmer, elle doit aussi replacer la consommation dans l’année, surtout lorsqu’un logement n’est pas occupé en permanence.",
+    "habitat": "À propos des toitures de La Croix-Valmer, il faut composer avec des toitures en tuiles à faible pente, des maisons rénovées et des résidences parfois occupées surtout en saison. Pour La Croix-Valmer, la priorité est de connaître leur état avant de remplir chaque mètre carré disponible. Dans le cas de La Croix-Valmer, un couvreur ou un technicien qualifié peut signaler une faiblesse, une réfection proche ou une fixation inadaptée au support. À l’échelle de La Croix-Valmer, les cheminées, antennes, arbres et différences de niveau doivent figurer sur le relevé. Sur cette parcelle de La Croix-Valmer, il est également utile de comparer le toit principal avec les annexes, en intégrant le coût et la longueur de la liaison électrique.",
+    "urbanisme": "La préparation réglementaire à La Croix-Valmer doit croiser la visibilité depuis le littoral, les espaces naturels, les risques d’incendie et les règles propres à chaque unité foncière. Pour La Croix-Valmer, le premier réflexe consiste à rechercher la parcelle sur les portails du cadastre et de l’urbanisme, puis à télécharger les pièces applicables. Dans le cas de La Croix-Valmer, les contraintes peuvent porter sur l’aspect, l’implantation, la visibilité ou la destination du bâtiment; leur formulation exacte compte. À l’échelle de La Croix-Valmer, un échange écrit avec l’autorité compétente est préférable à une assurance orale trop large. Sur cette parcelle de La Croix-Valmer, le rapport de risques de l’adresse doit également être conservé au dossier.",
+    "solarProfile": "À La Croix-Valmer, une étude de ressource doit intégrer les pins, le relief côtier, les embruns et l’exposition au vent selon la position du bâtiment. Pour La Croix-Valmer, il convient de relever la course de l’horizon, de photographier la végétation et d’identifier les obstacles susceptibles d’évoluer. Dans le cas de La Croix-Valmer, les arbres ne peuvent pas être considérés comme supprimés sans droit ni décision du propriétaire. À l’échelle de La Croix-Valmer, après cette étape, les consommations sont réparties par période et par usage afin de tester l’autoconsommation. Sur cette parcelle de La Croix-Valmer, le calcul doit mentionner ses données d’entrée, ses pertes et ses limites.",
+    "budget": "À La Croix-Valmer, les écarts de devis peuvent provenir de les accès privés, la protection contre l’ambiance marine et la coordination avec une copropriété le cas échéant. Pour La Croix-Valmer, ils doivent être visibles afin de ne pas choisir sur un total incomplet. Dans le cas de La Croix-Valmer, une grille de comparaison peut reprendre marque et référence, système de fixation, protections, accès, travaux de toiture, monitoring, mise en service et service après-vente. À l’échelle de La Croix-Valmer, les modalités de paiement et conditions d’annulation méritent la même attention. Sur cette parcelle de La Croix-Valmer, si une rénovation est nécessaire, son coût doit rester séparé pour comprendre la dépense énergétique proprement dite."
+  },
+  {
+    "name": "Callian",
+    "slug": "callian",
+    "insee": "83029",
+    "postalCodes": [
+      "83440"
+    ],
+    "population": 3823,
+    "coordinates": {
+      "longitude": 6.7601,
+      "latitude": 43.6069
+    },
+    "zone": "Pays de Fayence, sur un relief dominant la plaine",
+    "related": [
+      "tourrettes",
+      "les-adrets-de-l-esterel",
+      "bagnols-en-foret"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83029",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Callian fait partie des villages perchés du Pays de Fayence.",
+      "La commune domine une plaine urbanisée et agricole.",
+      "La pente impose des orientations de toiture très diverses."
+    ],
+    "angles": [
+      "Tester plusieurs pans avec un horizon reconstitué sur site.",
+      "Préparer une insertion discrète pour une toiture visible du village.",
+      "Chiffrer séparément accès, échafaudage et travaux électriques."
+    ],
+    "intro": "Pour Callian, la bonne échelle d’analyse reste la parcelle et son horizon. Pour Callian, on observe un village perché compact, prolongé par des quartiers résidentiels et des secteurs plus ouverts en contrebas. Dans le cas de Callian, derrière ce constat se cachent des configurations électriques et architecturales très différentes. À l’échelle de Callian, le projet mérite donc un relevé du toit, une lecture des consommations et un examen des accès avant toute comparaison commerciale. Sur cette parcelle de Callian, le contexte de Pays de Fayence, sur un relief dominant la plaine aide à identifier les risques d’ombre, de vent ou de visibilité à contrôler. Dans ce contexte propre à Callian, il ne justifie aucune prévision automatique.",
+    "habitat": "L’habitat de Callian offre des maisons anciennes imbriquées, des villas avec terrasses et des bâtiments aux orientations dictées par la pente. Pour Callian, pour chacun, le diagnostic commence sous la toiture autant que dessus : charpente visible, traces d’humidité, isolation, réparations et accès aux combles donnent des indices précieux. Dans le cas de Callian, à l’extérieur, il faut mesurer les pans, localiser les obstacles et conserver les passages nécessaires. À l’échelle de Callian, les équipements ne devraient pas condamner une noue, une sortie technique ou une zone à reprendre prochainement. Sur cette parcelle de Callian, quand plusieurs bâtiments existent, un tableau comparatif simple peut noter exposition, structure, distance électrique et facilité d’entretien.",
+    "urbanisme": "Dans le cas de Callian, les vues vers et depuis la silhouette perchée, le patrimoine du centre et les documents opposables à la parcelle constituent des thèmes à vérifier avant de figer le dessin. Pour Callian, une carte générale du territoire reste insuffisante : la référence cadastrale, le zonage et les servitudes donnent le cadre utile. Dans le cas de Callian, le dossier gagnera à montrer la toiture entière, la disposition proposée et les vues depuis les espaces accessibles. À l’échelle de Callian, lorsque le contexte patrimonial ou paysager est sensible, une implantation régulière et peu visible peut être étudiée, sans présumer de l’avis final.",
+    "solarProfile": "Dans le secteur de Callian, le diagnostic solaire se concentre sur les différences d’altitude, les cyprès et pins, ainsi que les masques du relief en début ou fin de journée. Pour Callian, une mesure depuis le sol peut manquer un relief ou surestimer un arbre; l’horizon doit être reconstitué depuis la surface choisie. Dans le cas de Callian, les pans sont ensuite comparés selon les plages horaires utiles au bâtiment. À l’échelle de Callian, cette logique est importante lorsque la demande varie selon la saison ou l’occupation. Sur cette parcelle de Callian, le dossier devrait séparer données météorologiques de référence, observations locales et hypothèses d’usage. Dans ce contexte propre à Callian, il peut alors montrer plusieurs résultats possibles sans garantir une valeur unique.",
+    "budget": "Dans le budget solaire de Callian, il faut réserver une place à le levage dans les rues hautes, la multiplicité des pans et le cheminement du câble jusqu’au tableau. Pour Callian, l’objectif est d’obtenir un prix explicable, pas seulement bas. Dans le cas de Callian, le document contractuel devrait préciser qui prépare l’accès, répare une tuile, réalise la liaison électrique, dépose les demandes et remet les attestations. À l’échelle de Callian, les éventuelles prestations futures de maintenance doivent être décrites sans abonnement implicite. Sur cette parcelle de Callian, pour comparer, le propriétaire peut neutraliser temporairement aides et gains annoncés, puis les réintroduire avec leur source et leur date."
+  },
+  {
+    "name": "Flassans-sur-Issole",
+    "slug": "flassans-sur-issole",
+    "insee": "83057",
+    "postalCodes": [
+      "83340"
+    ],
+    "population": 3706,
+    "coordinates": {
+      "longitude": 6.2169,
+      "latitude": 43.372
+    },
+    "zone": "cœur du Var, dans la vallée de l’Issole",
+    "related": [
+      "besse-sur-issole",
+      "carces",
+      "le-thoronet"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83057",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Flassans-sur-Issole se situe dans la vallée centrale de l’Issole.",
+      "Vignes, boisements et quartiers résidentiels composent son paysage.",
+      "Les bâtiments annexes peuvent offrir des surfaces différentes de la maison principale."
+    ],
+    "angles": [
+      "Comparer maison, garage et dépendance sans supposer leur portance.",
+      "Repérer les lisières qui créeront des ombres en hiver.",
+      "Consulter risques et urbanisme avant de figer le calepinage."
+    ],
+    "intro": "À Flassans-sur-Issole, parler de photovoltaïque sans regarder le quartier conduirait vite à une réponse trop générale. Pour Flassans-sur-Issole, la réalité locale associe un village de plaine entouré de vignobles, de boisements et d’habitat pavillonnaire. Dans le cas de Flassans-sur-Issole, selon la position, l’horizon, le voisinage et l’occupation du logement changent sensiblement. À l’échelle de Flassans-sur-Issole, l’étude initiale doit partir des besoins électriques, puis tester chaque pan et chaque bâtiment disponible. Sur cette parcelle de Flassans-sur-Issole, dans cette partie de cœur du Var, dans la vallée de l’Issole, l’observation du relief et de la végétation complète les données cartographiques.",
+    "habitat": "Dans la commune de Flassans-sur-Issole, on rencontre des maisons de village, des villas, des bâtiments agricoles et des couvertures souvent dégagées hors du centre. Pour Flassans-sur-Issole, cette variété rend les solutions standard peu convaincantes. Dans le cas de Flassans-sur-Issole, le calepinage doit suivre la géométrie réelle, éviter les parties fragiles et laisser une intervention possible sur la couverture. À l’échelle de Flassans-sur-Issole, avant de retenir une dépendance, il convient d’en vérifier la destination, la charpente et la proximité du tableau. Sur cette parcelle de Flassans-sur-Issole, avant de retenir la maison, il faut examiner l’âge du toit et les travaux déjà envisagés.",
+    "urbanisme": "Pour Flassans-sur-Issole, l’analyse des règles doit partir de les abords de l’Issole, les interfaces avec la forêt et les servitudes à consulter avant le dessin définitif. Pour Flassans-sur-Issole, il faut vérifier la parcelle sur le Géoportail de l’urbanisme et ne pas se contenter d’un extrait ancien transmis lors d’une vente. Dans le cas de Flassans-sur-Issole, les prescriptions, annexes et servitudes évoluent; seule la version applicable au projet importe. À l’échelle de Flassans-sur-Issole, des plans lisibles et des photomontages honnêtes aident à présenter l’effet réel sur la couverture. Sur cette parcelle de Flassans-sur-Issole, le portail Géorisques apporte un second niveau d’information, utile pour concevoir accès et équipements.",
+    "solarProfile": "L’exposition d’un projet à Flassans-sur-Issole dépend de la topographie assez ouverte de la vallée, nuancée par les lisières, les haies et les collines proches. Pour Flassans-sur-Issole, ces facteurs rendent indispensable un contrôle sur place, même lorsqu’une vue aérienne paraît favorable. Dans le cas de Flassans-sur-Issole, le technicien doit repérer les ombres, mesurer les surfaces et noter les zones chaudes ou très ventilées. À l’échelle de Flassans-sur-Issole, ensuite, la courbe électrique du bâtiment sert à tester différentes tailles et, si nécessaire, plusieurs orientations. Sur cette parcelle de Flassans-sur-Issole, les économies ne doivent pas être déduites d’un tarif figé sur une longue durée.",
+    "budget": "La réalité de chantier à Flassans-sur-Issole comprend les déplacements sur parcelle, la résistance des charpentes annexes et la séparation entre usages domestiques et agricoles. Pour Flassans-sur-Issole, ces éléments méritent une visite contradictoire avant la signature, car une photographie aérienne ne les chiffre pas. Dans le cas de Flassans-sur-Issole, le devis final distinguera fournitures, pose, sécurité, électricité, démarches, adaptation du support et prestations exclues. À l’échelle de Flassans-sur-Issole, il précisera aussi le traitement d’un imprévu de couverture et les conditions d’intervention après réception. Sur cette parcelle de Flassans-sur-Issole, les comparaisons économiques doivent employer la même durée, le même profil de consommation et des tarifs clairement datés."
+  },
+  {
+    "name": "Saint-Tropez",
+    "slug": "saint-tropez",
+    "insee": "83119",
+    "postalCodes": [
+      "83990"
+    ],
+    "population": 3582,
+    "coordinates": {
+      "longitude": 6.6638,
+      "latitude": 43.2619
+    },
+    "zone": "golfe de Saint-Tropez, entre port historique, collines et littoral",
+    "related": [
+      "gassin",
+      "la-croix-valmer",
+      "le-plan-de-la-tour"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83119",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Saint-Tropez possède un centre portuaire ancien et un territoire de collines littorales.",
+      "La fréquentation et l’occupation des bâtiments varient fortement selon la saison.",
+      "Le contexte marin exige une attention particulière aux matériaux extérieurs."
+    ],
+    "angles": [
+      "Planifier le chantier hors des périodes les plus contraintes pour le site.",
+      "Documenter soigneusement l’insertion depuis l’espace public.",
+      "Dimensionner selon les usages réels, y compris les longues périodes creuses."
+    ],
+    "intro": "À Saint-Tropez, une analyse photovoltaïque utile commence par le terrain, pas par une moyenne départementale. Pour Saint-Tropez, la commune se caractérise par un centre ancien dense, des quartiers de villas et des propriétés végétalisées aux usages très saisonniers. Dans le cas de Saint-Tropez, cette organisation influence à la fois les orientations disponibles, les masques solaires et la façon d’accéder au toit. À l’échelle de Saint-Tropez, le premier rendez-vous devrait donc rapprocher plan cadastral, photographie de la couverture et habitudes électriques du foyer. Dans ce secteur de golfe de Saint-Tropez, entre port historique, collines et littoral, deux maisons proches pourraient présenter des résultats très différents.",
+    "habitat": "Le bâti de Saint-Tropez comprend des couvertures patrimoniales, des toits peu visibles depuis la rue et des constructions contemporains parfois fortement équipés. Pour Saint-Tropez, cette diversité impose une inspection visuelle puis, en cas de doute, un avis compétent sur la charpente et la couverture. Dans le cas de Saint-Tropez, les tuiles déplacées, réparations anciennes, noues, fenêtres de toit ou souches de cheminée réduisent parfois la zone réellement exploitable. À l’échelle de Saint-Tropez, il faut aussi repérer un chemin de câble court et maintenable, sans traversée improvisée des pièces. Sur cette parcelle de Saint-Tropez, une annexe mieux exposée n’est intéressante que si sa structure et sa liaison électrique conviennent.",
+    "urbanisme": "Pour une adresse à Saint-Tropez, l’urbanisme ne se résume pas à une règle communale unique. Pour Saint-Tropez, les points sensibles comprennent la qualité architecturale du centre, les covisibilités, le littoral et les autorisations liées à une copropriété ou à un secteur protégé. Dans le cas de Saint-Tropez, le commanditaire devrait consulter le Géoportail de l’urbanisme, identifier la parcelle et lire les pièces effectivement opposables au moment du dépôt. À l’échelle de Saint-Tropez, selon la zone, l’aspect, la visibilité ou la destination du construction pourraient modifier le document. Sur cette parcelle de Saint-Tropez, la carte ne remplace toutefois pas un échange avec le service instructeur lorsque le contexte paraît ambigu.",
+    "solarProfile": "Le profil solaire de Saint-Tropez devrait être observé au niveau du toit, en particulier pour les masques solaires du tissu dense, les grands pins, l’air marin et les profils de demande concentrées durant certaines périodes. Pour Saint-Tropez, une application cartographique pourrait servir de prédiagnostic, mais elle simplifie souvent les arbres, cheminées et variations de relief. Dans le cas de Saint-Tropez, un relevé d’masques solaires, réalisé avec un horizon correctement positionné, aide à de mettre en parallèle les faces du toit et les saisons. À l’échelle de Saint-Tropez, l’analyse devrait ensuite rapprocher cette ressource des profils de demande de journée : chauffe-eau, piscine, climatisation, atelier ou véhicule n’ont pas les mêmes horaires.",
+    "budget": "Le budget d’un installation à Saint-Tropez devrait isoler la logistique en zone fréquentée, la protection des finitions, les accès privés et le niveau de détail d’intégration demandé. Pour Saint-Tropez, ces postes locaux pourraient changer la mise en parallèle entre deux implantations pourtant proches en zone. Dans le cas de Saint-Tropez, le devis gagnera à distinguer fourniture, fixation, protection électrique, accès, échafaudage, reprise de couverture et démarches comprises. À l’échelle de Saint-Tropez, les prestations incertains devraient apparaître comme options ou réserves, pas être cachés dans une ligne globale. Sur cette parcelle de Saint-Tropez, il faut aussi demander les références exactes du matériel, les garanties associées et les conditions de suivi."
+  },
+  {
+    "name": "Carcès",
+    "slug": "carces",
+    "insee": "83032",
+    "postalCodes": [
+      "83570"
+    ],
+    "population": 3540,
+    "coordinates": {
+      "longitude": 6.1752,
+      "latitude": 43.4738
+    },
+    "zone": "Provence Verte, au confluent des bassins du Caramy et de l’Argens",
+    "related": [
+      "flassans-sur-issole",
+      "salernes",
+      "le-thoronet"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83032",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Carcès se trouve dans un secteur de confluence entre le Caramy et l’Argens.",
+      "Le village est entouré d’un relief boisé et agricole.",
+      "Les quartiers de versant présentent des horizons solaires très variables."
+    ],
+    "angles": [
+      "Vérifier les informations de risque liées aux cours d’eau.",
+      "Comparer l’horizon réel de chaque versant avant le choix du pan.",
+      "Inclure dans le devis les liaisons entre dépendance et tableau principal."
+    ],
+    "intro": "Le contexte de Carcès invite à raisonner construction par construction. Pour Carcès, on y rencontre un bourg entouré de collines, de terres agricoles et de quartiers résidentiels qui gagnent les versants, ce qui interdit de déduire la qualité d’un installation de la seule adresse communale. Dans le cas de Carcès, une couverture bien orientée pourrait rester pénalisée par un masque proche, tandis qu’un face du toit moins évident pourrait mieux coïncider avec les usages. À l’échelle de Carcès, pour cadrer la réflexion, il faut réunir profil de demande récente, plan des constructions, état apparent du toit et contraintes d’accès.",
+    "habitat": "À Carcès, l’examen du logement devrait tenir compte de des maisons anciennes, des villas en pente, des garages et quelques constructions ruraux aux charpentes hétérogènes. Pour Carcès, l’âge apparent ne suffit pas pour juger une couverture : état des tuiles, entraxe des éléments porteurs, reprises antérieures et ventilation sous couverture méritent un contrôle. Dans le cas de Carcès, sur une maison à plusieurs niveaux, la sécurité de pose et l’accès futur deviennent aussi importants que l’orientation. À l’échelle de Carcès, garage, auvent ou dépendance pourraient constituer une solution plus simple, mais seulement après contrôle de leur portance et du raccordement. Sur cette parcelle de Carcès, un plan de calepinage crédible réserve les zones d’entretien et respecte les rives, obstacles et évacuations d’eau observés sur place.",
+    "urbanisme": "À Carcès, l'étude administrative commence par la parcelle : proximité de l'Argens et du Caramy, relief boisé, vues sur le village et accès peuvent appeler des vérifications différentes. Le règlement d'urbanisme et ses annexes sont consultés dans leur version opposable, sans extrapoler depuis une rue voisine. Une photographie d'insertion aide à apprécier la visibilité des modules lorsque le bâti ancien ou le paysage est concerné. Le rapport Géorisques complète ce travail en signalant les questions à poser au concepteur. Avant tout acompte, le propriétaire conserve les références cadastrales, les échanges avec le service instructeur et les limites retenues pour le calepinage.",
+    "solarProfile": "À Carcès, les facteurs déterminants sont les orientations changeantes autour du bourg, les arbres de jardin et l’horizon découpé par les collines. Pour Carcès, ils devraient être mesurés plutôt que compensés par une orientation théorique jugée parfaite. Dans le cas de Carcès, le relevé précisera les heures où chaque obstacle coupe le soleil et distinguera une ombre hivernale d’un masque permanent. À l’échelle de Carcès, il faut ensuite examiner les courbes d’usage du logement, si le compteur les rend disponibles, en retirant les périodes atypiques. Sur cette parcelle de Carcès, un foyer présent en journée, une résidence intermittente ou un local actif n’appellent pas le même calibrage.",
+    "budget": "À Carcès, la préparation financière devrait tenir compte de la reprise d’un toit ancien, les tranchées internes éventuelles et l’accès aux parcelles éloignées. Pour Carcès, un prix ramené à la seule puissance masque facilement les différences de support, de sécurité et de raccordement intérieur. Dans le cas de Carcès, trois offres sont plus lisibles si elles partagent le même calepinage, les mêmes limites et la même répartition des responsabilités. À l’échelle de Carcès, le commanditaire devrait faire expliquer la gestion des tuiles cassées, l’étanchéité, les essais, les documents remis et le nettoyage du chantier. Sur cette parcelle de Carcès, une réserve pour défaut découvert après accès au toit pourrait être prudente."
+  },
+  {
+    "name": "Forcalqueiret",
+    "slug": "forcalqueiret",
+    "insee": "83059",
+    "postalCodes": [
+      "83136"
+    ],
+    "population": 3389,
+    "coordinates": {
+      "longitude": 6.0884,
+      "latitude": 43.3357
+    },
+    "zone": "vallée de l’Issole, entre plaine habitée et collines de la Provence Verte",
+    "related": [
+      "neoules",
+      "besse-sur-issole",
+      "la-roquebrussanne"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83059",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Forcalqueiret s’inscrit dans le bassin de l’Issole.",
+      "Le village est dominé par des reliefs boisés et un site castral.",
+      "Les extensions pavillonnaires offrent des configurations de toiture multiples."
+    ],
+    "angles": [
+      "Relever l’horizon depuis le toit et non depuis la seule route.",
+      "Étudier garage et habitation comme deux scénarios distincts.",
+      "Contrôler les prescriptions attachées au secteur cadastral."
+    ],
+    "intro": "Préparer un installation solaire à Forcalqueiret suppose de lire le paysage construit avant de parler d’équipement. Pour Forcalqueiret, ici, un village et des lotissements proches de terres agricoles, sous des reliefs boisés. Dans le cas de Forcalqueiret, les arbitrage pertinents ne seront donc pas identiques dans le noyau ancien, un lotissement ou une parcelle isolée. À l’échelle de Forcalqueiret, l’analyse commence par les heures de profil de demande, se poursuit sur la couverture et se termine par les règles attachées au terrain. Sur cette parcelle de Forcalqueiret, le cadre de vallée de l’Issole, entre plaine habitée et collines de la Provence Verte apporte des points d’attention locaux, mais aucune conclusion automatique.",
+    "habitat": "Les formes d’habitat rencontrées à Forcalqueiret incluent des villas récentes, des maisons plus anciennes et des annexes dont la couverture n’a pas toujours la même orientation. Pour Forcalqueiret, elles demandent de séparer trois questions souvent mélangées : la solidité du support, l’étanchéité de la couverture et la place disponible. Dans le cas de Forcalqueiret, un grand face du toit encombré pourrait être moins pratique qu’une zone modeste mais régulière. À l’échelle de Forcalqueiret, la visite devrait documenter les tuiles, les changements de pente, les sorties en couverture et les zones fragiles. Sur cette parcelle de Forcalqueiret, elle devrait aussi prévoir où passeront les câbles et où installer les dispositifs accessibles.",
+    "urbanisme": "Le document administratif d’un installation à Forcalqueiret mérite une lecture localisée de la présence du relief castral, les limites d’urbanisation et les risques naturels à examiner sur le portail officiel. Pour Forcalqueiret, commencer par le cadastre aide à de confirmer l’unité foncière et les constructions concernés. Dans le cas de Forcalqueiret, le Géoportail de l’urbanisme indique ensuite les documents à consulter, mais la date et l’opposabilité devraient être vérifiées. À l’échelle de Forcalqueiret, une photographie lointaine pourrait être aussi utile qu’un gros plan lorsque la couverture participe au paysage du village. Sur cette parcelle de Forcalqueiret, enfin, Géorisques renseigne les aléas connus autour de l’adresse.",
+    "solarProfile": "Pour caractériser une couverture à Forcalqueiret, l’attention se porte sur les masques solaires des collines et de la végétation, avec des situations plus ouvertes dans la plaine. Pour Forcalqueiret, l’azimut et l’inclinaison ne racontent qu’une partie de l’histoire. Dans le cas de Forcalqueiret, la ventilation sous les modules, les obstacles proches et la répartition sur plusieurs faces du toit influencent aussi le fonctionnement. À l’échelle de Forcalqueiret, une simulation sérieuse utilise des photos et mesures de site, puis teste les mêmes paramètres de profil de demande pour chaque variante. Sur cette parcelle de Forcalqueiret, elle devrait éviter de présenter une production future comme certaine.",
+    "budget": "Pour chiffrer à Forcalqueiret, il faut regarder au-delà des modules et intégrer l’accès des engins, les différents niveaux de couverture et la mise à niveau éventuelle du tableau électrique. Pour Forcalqueiret, la solution la moins chère sur une brochure pourrait devenir moins intéressante si elle suppose une couverture non vérifiée ou un accès complexe. Dans le cas de Forcalqueiret, le devis devrait séparer les opérations préalables, l’installation, les protections, la mise en service et l’entretien proposé. À l’échelle de Forcalqueiret, les exclusions sont aussi importantes que le total. Sur cette parcelle de Forcalqueiret, mettre en parallèle les entreprises sur un périmètre identique évite de confondre économie réelle et prestation manquante."
+  },
+  {
+    "name": "Bagnols-en-Forêt",
+    "slug": "bagnols-en-foret",
+    "insee": "83008",
+    "postalCodes": [
+      "83600"
+    ],
+    "population": 3194,
+    "coordinates": {
+      "longitude": 6.7089,
+      "latitude": 43.5328
+    },
+    "zone": "pays de Fayence, sur les contreforts boisés dominant la plaine de Fréjus",
+    "related": [
+      "tourrettes",
+      "callian",
+      "les-adrets-de-l-esterel"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83008",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Bagnols-en-Forêt occupe des reliefs boisés au nord de Fréjus.",
+      "L’habitat est réparti entre village et quartiers plus diffus.",
+      "Les arbres proches peuvent peser davantage que l’orientation théorique du toit."
+    ],
+    "angles": [
+      "Produire un relevé d’ombres intégrant la croissance et la gestion des arbres.",
+      "Sécuriser l’accès chantier sur les parcelles en pente.",
+      "Consulter les obligations et risques incendie sans les confondre avec le dimensionnement."
+    ],
+    "intro": "À l’échelle de Bagnols-en-Forêt, le potentiel d’une couverture dépend surtout de sa situation précise. Pour Bagnols-en-Forêt, la commune réunit un village entouré de collines, avec habitat dispersé, restanques et grands couverts forestiers. Dans le cas de Bagnols-en-Forêt, cette diversité oblige à contrôler l’orientation réelle, les obstacles, la structure et la destination du construction. À l’échelle de Bagnols-en-Forêt, avant toute estimation, le commanditaire gagne à rassembler factures d’électricité, références cadastrales et projets futurs, comme une climatisation ou un véhicule. Sur cette parcelle de Bagnols-en-Forêt, dans pays de Fayence, sur les contreforts boisés dominant la plaine de Fréjus, l’environnement immédiat pourrait compter davantage qu’un classement climatique général.",
+    "habitat": "Le arbitrage du support à Bagnols-en-Forêt se joue parmi des maisons sur terrain pentu, des villas isolées et des couvertures souvent proches de pins matures. Pour Bagnols-en-Forêt, chaque catégorie appelle des vérifications différentes. Dans le cas de Bagnols-en-Forêt, une couverture ancienne pourrait nécessiter des réparations préalables; un construction léger réclame une note sur sa capacité; une copropriété ajoute des parties communes et des décisions collectives. À l’échelle de Bagnols-en-Forêt, même une villa récente n’exonère pas du contrôle des fixations, de l’étanchéité et des obstacles. Sur cette parcelle de Bagnols-en-Forêt, le relevé devrait inclure les dimensions utilisables, pas seulement la zone cadastrale du construction.",
+    "urbanisme": "À Bagnols-en-Forêt, les précautions d’urbanisme concernent notamment le risque de feu de forêt, les paysages rocheux et les accès parfois éloignés des réseaux et voies larges. Pour Bagnols-en-Forêt, il est imprudent d’affirmer qu’un installation est libre ou refusé sans connaître la parcelle, la zone et les servitudes. Dans le cas de Bagnols-en-Forêt, le porteur de installation pourrait préparer un document avec plan de situation, plan de couverture, teinte, implantation et vues depuis l’espace public. À l’échelle de Bagnols-en-Forêt, cette base facilite une question précise à la mairie ou au service instructeur. Sur cette parcelle de Bagnols-en-Forêt, les informations de Géorisques complètent le travail pour les accès, dispositifs au sol et mesures de chantier.",
+    "solarProfile": "Le paysage autour de Bagnols-en-Forêt impose de regarder les masques des arbres et du relief, l’exposition au vent sur les crêtes et la chaleur autour des couvertures. Pour Bagnols-en-Forêt, selon la saison, un obstacle bas sur l’horizon pourrait peser davantage qu’un arbre proche au milieu de journée. Dans le cas de Bagnols-en-Forêt, le diagnostic devrait donc couvrir plusieurs moments de l’année et chaque face du toit candidat. À l’échelle de Bagnols-en-Forêt, côté usages, la puissance pertinente dépend des appareils en service pendant les heures lumineuses, pas seulement du total facturé. Sur cette parcelle de Bagnols-en-Forêt, programmer certains dispositifs pourrait améliorer la concordance, mais cette possibilité devrait être réaliste pour les occupants.",
+    "budget": "Le poste financier propre à Bagnols-en-Forêt dépend notamment de le débroussaillement réglementaire à distinguer du chantier, le levage en pente et les longueurs de câble. Pour Bagnols-en-Forêt, avant de solliciter des prix, mieux vaut arrêter un scénario de référence et une variante. Dans le cas de Bagnols-en-Forêt, chaque consultation précisera zone, construction, accès, prestations de couverture connus et emplacement des dispositifs. À l’échelle de Bagnols-en-Forêt, les réponses pourront alors détailler main-d’œuvre, matériels, protections, démarches et options. Sur cette parcelle de Bagnols-en-Forêt, il est utile d’exiger une visite avant engagement définitif et de contrôler assurances et qualifications directement auprès des organismes concernés. Dans ce contexte propre à Bagnols-en-Forêt, une projection économique prudente teste plusieurs paramètres de profil de demande et de tarif."
+  },
+  {
+    "name": "Signes",
+    "slug": "signes",
+    "insee": "83127",
+    "postalCodes": [
+      "83870"
+    ],
+    "population": 3126,
+    "coordinates": {
+      "longitude": 5.8498,
+      "latitude": 43.2759
+    },
+    "zone": "plateau de la Sainte-Baume, entre reliefs calcaires et espaces forestiers",
+    "related": [
+      "plan-d-aups-sainte-baume",
+      "le-revest-les-eaux",
+      "la-roquebrussanne"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83127",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Signes s’étend sur le plateau et les reliefs de la Sainte-Baume.",
+      "La commune accueille habitat, espaces naturels et activités économiques.",
+      "Altitude et exposition créent des conditions différentes du littoral varois."
+    ],
+    "angles": [
+      "Ne pas transposer une étude côtière à ce contexte de plateau.",
+      "Faire contrôler portance et sécurité pour tout bâtiment professionnel.",
+      "Mesurer l’horizon dans les secteurs proches des massifs."
+    ],
+    "intro": "Le solaire résidentiel ne se décide pas de la même manière partout dans Signes. Pour Signes, le territoire comprend un village intérieur, des hameaux et des zones d’activité répartis sur un vaste territoire. Dans le cas de Signes, cette mosaïque crée des couvertures, des accès et des profils d’usage très contrastés. À l’échelle de Signes, une première analyse devrait repérer les zones disponibles, les masques solaires durables et le chemin entre panneaux, onduleur éventuel et tableau. Sur cette parcelle de Signes, elle devrait aussi replacer la profil de demande dans l’année, surtout lorsqu’un logement n’est pas occupé en permanence. Dans ce contexte propre à Signes, l’appartenance à plateau de la Sainte-Baume, entre reliefs calcaires et espaces forestiers sert à préparer les bonnes questions.",
+    "habitat": "À propos des couvertures de Signes, il faut composer avec des maisons traditionnelles, des villas, des locaux professionnels et des couvertures exposées à des conditions plus continentales. Pour Signes, la priorité est de connaître leur état avant de remplir chaque mètre carré disponible. Dans le cas de Signes, un couvreur ou un technicien qualifié pourrait signaler une faiblesse, une réfection proche ou une fixation inadaptée au support. À l’échelle de Signes, les cheminées, antennes, arbres et différences de niveau devraient figurer sur le relevé. Sur cette parcelle de Signes, il est aussi utile de mettre en parallèle le toit principal avec les annexes, en intégrant le coût et la longueur de la liaison électrique.",
+    "urbanisme": "La préparation réglementaire à Signes devrait croiser les massifs, les risques de feu, les secteurs naturels et les contraintes d’activité ou de grande couverture. Pour Signes, le premier réflexe consiste à rechercher la parcelle sur les portails du cadastre et de l’urbanisme, puis à télécharger les pièces applicables. Dans le cas de Signes, les contraintes pourraient porter sur l’aspect, l’implantation, la visibilité ou la destination du construction; leur formulation exacte compte. À l’échelle de Signes, un échange écrit avec l’autorité compétente est préférable à une assurance orale trop large. Sur cette parcelle de Signes, le rapport de risques de l’adresse devrait aussi être conservé au document.",
+    "solarProfile": "À Signes, une analyse de ressource devrait intégrer les horizons calcaires, le vent, les gelées possibles et les masques solaires de forêt selon l’altitude. Pour Signes, il convient de relever la course de l’horizon, de photographier la végétation et d’identifier les obstacles susceptibles d’évoluer. Dans le cas de Signes, les arbres ne pourraient pas être considérés comme supprimés sans droit ni décision du commanditaire. À l’échelle de Signes, après cette étape, les profils de demande sont réparties par période et par usage afin de tester l’autoconsommation. Sur cette parcelle de Signes, le calcul devrait mentionner ses mesures d’entrée, ses pertes et ses limites.",
+    "budget": "À Signes, les écarts de devis pourraient provenir de la portance d’une grande couverture, la sécurité incendie d’un local et les distances au point de livraison. Pour Signes, ils devraient être visibles afin de ne pas choisir sur un total incomplet. Dans le cas de Signes, une grille de mise en parallèle pourrait reprendre marque et référence, système de fixation, protections, accès, prestations de couverture, monitoring, mise en service et service après-vente. À l’échelle de Signes, les modalités de paiement et conditions d’annulation méritent la même attention. Sur cette parcelle de Signes, si une rénovation est nécessaire, son coût devrait rester séparé pour comprendre la dépense énergétique proprement dite."
+  },
+  {
+    "name": "Besse-sur-Issole",
+    "slug": "besse-sur-issole",
+    "insee": "83018",
+    "postalCodes": [
+      "83890"
+    ],
+    "population": 3125,
+    "coordinates": {
+      "longitude": 6.1839,
+      "latitude": 43.339
+    },
+    "zone": "cœur du Var, autour de la vallée de l’Issole et de son lac",
+    "related": [
+      "flassans-sur-issole",
+      "forcalqueiret",
+      "carces"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83018",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Besse-sur-Issole s’organise autour d’un village ancien et d’un paysage de vallée.",
+      "Un lac se trouve à proximité du centre.",
+      "Les coteaux boisés contrastent avec des secteurs agricoles plus ouverts."
+    ],
+    "angles": [
+      "Étudier le risque et l’écoulement des eaux à l’échelle de la parcelle.",
+      "Comparer les ombres du lac et du village avec celles des coteaux.",
+      "Réserver une ligne budgétaire aux défauts découverts après inspection du toit."
+    ],
+    "intro": "Pour Besse-sur-Issole, la bonne échelle d’analyse reste la parcelle et son horizon. Pour Besse-sur-Issole, on observe un village ancien entouré de quartiers résidentiels, de vignes et de collines boisées. Dans le cas de Besse-sur-Issole, derrière ce constat se cachent des configurations électriques et architecturales très différentes. À l’échelle de Besse-sur-Issole, le installation mérite donc un relevé du toit, une lecture des profils de demande et un examen des accès avant toute mise en parallèle commerciale. Sur cette parcelle de Besse-sur-Issole, le contexte de cœur du Var, autour de la vallée de l’Issole et de son lac aide à identifier les risques d’ombre, de vent ou de visibilité à contrôler. Dans ce contexte propre à Besse-sur-Issole, il ne justifie aucune prévision automatique.",
+    "habitat": "L’habitat de Besse-sur-Issole offre des maisons mitoyennes au centre, des villas plus aérées et des annexes implantées sur des parcelles arborées. Pour Besse-sur-Issole, pour chacun, le diagnostic commence sous la couverture autant que dessus : charpente visible, traces d’humidité, isolation, réparations et accès aux combles donnent des indices précieux. Dans le cas de Besse-sur-Issole, à l’extérieur, il faut mesurer les faces du toit, localiser les obstacles et conserver les passages nécessaires. À l’échelle de Besse-sur-Issole, les dispositifs ne devraient pas condamner une noue, une sortie technique ou une zone à reprendre prochainement. Sur cette parcelle de Besse-sur-Issole, quand plusieurs constructions existent, un tableau comparatif simple pourrait noter exposition, structure, distance électrique et facilité d’entretien.",
+    "urbanisme": "Dans le cas de Besse-sur-Issole, le patrimoine villageois, les abords de l’eau, le ruissellement et l’interface entre habitat et forêt constituent des thèmes à contrôler avant de figer le dessin. Pour Besse-sur-Issole, une carte générale du territoire reste insuffisante : la référence cadastrale, le zonage et les servitudes donnent le cadre utile. Dans le cas de Besse-sur-Issole, le document gagnera à montrer la couverture entière, la disposition proposée et les vues depuis les espaces accessibles. À l’échelle de Besse-sur-Issole, lorsque le contexte patrimonial ou paysager est sensible, une implantation régulière et peu visible pourrait être étudiée, sans présumer de l’avis final.",
+    "solarProfile": "Dans le secteur de Besse-sur-Issole, le diagnostic solaire se concentre sur les grands arbres, les collines proches et les différences d’ouverture entre fond de vallée et coteaux. Pour Besse-sur-Issole, une mesure depuis le sol pourrait manquer un relief ou surestimer un arbre; l’horizon devrait être reconstitué depuis la zone choisie. Dans le cas de Besse-sur-Issole, les faces du toit sont ensuite comparés selon les plages horaires utiles au construction. À l’échelle de Besse-sur-Issole, cette logique est importante lorsque la demande varie selon la saison ou l’occupation. Sur cette parcelle de Besse-sur-Issole, le document devrait séparer mesures météorologiques de référence, observations locales et paramètres d’usage. Dans ce contexte propre à Besse-sur-Issole, il pourrait alors montrer plusieurs résultats possibles sans garantir une valeur unique.",
+    "budget": "Dans le budget solaire de Besse-sur-Issole, il faut réserver une place à les reprises de couverture, l’accès au centre et le arbitrage entre couverture principale ou annexe. Pour Besse-sur-Issole, l’objectif est d’obtenir un prix explicable, pas seulement bas. Dans le cas de Besse-sur-Issole, le document contractuel devrait expliquer qui prépare l’accès, répare une tuile, réalise la liaison électrique, dépose les demandes et remet les attestations. À l’échelle de Besse-sur-Issole, les éventuelles prestations futures de maintenance devraient être décrites sans abonnement implicite. Sur cette parcelle de Besse-sur-Issole, pour mettre en parallèle, le commanditaire pourrait neutraliser temporairement aides et gains annoncés, puis les réintroduire avec leur source et leur date."
+  },
+  {
+    "name": "Le Plan-de-la-Tour",
+    "slug": "le-plan-de-la-tour",
+    "insee": "83094",
+    "postalCodes": [
+      "83120"
+    ],
+    "population": 3125,
+    "coordinates": {
+      "longitude": 6.5462,
+      "latitude": 43.337
+    },
+    "zone": "massif des Maures, dans l’arrière-pays du golfe de Saint-Tropez",
+    "related": [
+      "gassin",
+      "saint-tropez",
+      "la-croix-valmer"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83094",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Le Plan-de-la-Tour réunit un bourg et plusieurs hameaux dans les Maures.",
+      "Vignes et boisements occupent une part importante du paysage.",
+      "Les vallons rendent l’ensoleillement très dépendant de l’adresse."
+    ],
+    "angles": [
+      "Cartographier les ombres du vallon durant plusieurs saisons.",
+      "Comparer autoconsommation de la maison et usages d’une dépendance.",
+      "Prévoir l’accès d’entretien dès le plan de pose."
+    ],
+    "intro": "À Le Plan-de-la-Tour, parler de photovoltaïque sans regarder le quartier conduirait vite à une réponse trop générale. Pour Le Plan-de-la-Tour, la réalité locale associe un village entouré de hameaux, de vignes et de vallons boisés où l’habitat reste dispersé. Dans le cas de Le Plan-de-la-Tour, selon la position, l’horizon, le voisinage et l’occupation du logement changent sensiblement. À l’échelle de Le Plan-de-la-Tour, l’analyse initiale devrait partir des besoins électriques, puis tester chaque face du toit et chaque construction disponible. Sur cette parcelle de Le Plan-de-la-Tour, dans cette partie de massif des Maures, dans l’arrière-pays du golfe de Saint-Tropez, l’observation du relief et de la végétation complète les mesures cartographiques.",
+    "habitat": "Dans la commune de Le Plan-de-la-Tour, on rencontre des maisons de village, des propriétés rurales, des villas et des dépendances séparées par des chemins privés. Pour Le Plan-de-la-Tour, cette variété rend les solutions standard peu convaincantes. Dans le cas de Le Plan-de-la-Tour, le calepinage devrait suivre la géométrie réelle, éviter les parties fragiles et laisser une intervention possible sur la couverture. À l’échelle de Le Plan-de-la-Tour, avant de retenir une dépendance, il convient d’en contrôler la destination, la charpente et la proximité du tableau. Sur cette parcelle de Le Plan-de-la-Tour, avant de retenir la maison, il faut examiner l’âge du toit et les prestations déjà envisagés.",
+    "urbanisme": "Pour Le Plan-de-la-Tour, l’analyse des règles devrait partir de les espaces boisés, le risque incendie, la visibilité depuis les hameaux et les règles attachées aux zones agricoles ou naturelles. Pour Le Plan-de-la-Tour, il faut contrôler la parcelle sur le Géoportail de l’urbanisme et ne pas se contenter d’un extrait ancien transmis lors d’une vente. Dans le cas de Le Plan-de-la-Tour, les prescriptions, annexes et servitudes évoluent; seule la version applicable au installation importe. À l’échelle de Le Plan-de-la-Tour, des plans lisibles et des photomontages honnêtes aident à présenter l’effet réel sur la couverture. Sur cette parcelle de Le Plan-de-la-Tour, le portail Géorisques apporte un second niveau d’information, utile pour concevoir accès et dispositifs.",
+    "solarProfile": "L’exposition d’un installation à Le Plan-de-la-Tour dépend de les vallons, les chênes et pins, ainsi que les orientations très contrastées d’une pente à l’autre. Pour Le Plan-de-la-Tour, ces facteurs rendent indispensable un contrôle sur place, même lorsqu’une vue aérienne paraît favorable. Dans le cas de Le Plan-de-la-Tour, le technicien devrait repérer les masques solaires, mesurer les zones et noter les zones chaudes ou très ventilées. À l’échelle de Le Plan-de-la-Tour, ensuite, la courbe électrique du construction sert à tester différentes tailles et, si nécessaire, plusieurs orientations. Sur cette parcelle de Le Plan-de-la-Tour, les économies ne devraient pas être déduites d’un tarif figé sur une longue durée.",
+    "budget": "La réalité de chantier à Le Plan-de-la-Tour comprend les accès longs, la liaison entre constructions, le levage et l’entretien futur autour des arbres. Pour Le Plan-de-la-Tour, ces éléments méritent une visite contradictoire avant la signature, car une photographie aérienne ne les chiffre pas. Dans le cas de Le Plan-de-la-Tour, le devis final distinguera fournitures, pose, sécurité, électricité, démarches, adaptation du support et prestations exclues. À l’échelle de Le Plan-de-la-Tour, il précisera aussi le traitement d’un imprévu de couverture et les conditions d’intervention après réception. Sur cette parcelle de Le Plan-de-la-Tour, les comparaisons économiques devraient employer la même durée, le même profil de profil de demande et des tarifs clairement datés."
+  },
+  {
+    "name": "La Motte",
+    "slug": "la-motte",
+    "insee": "83085",
+    "postalCodes": [
+      "83920"
+    ],
+    "population": 3071,
+    "coordinates": {
+      "longitude": 6.5506,
+      "latitude": 43.5091
+    },
+    "zone": "Dracénie, dans la plaine de l’Argens au pied des reliefs",
+    "related": [
+      "figanieres",
+      "seillans",
+      "bagnols-en-foret"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83085",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "La Motte se situe dans le bassin de la Dracénie et de l’Argens.",
+      "La plaine associe habitat, vignoble et espaces boisés.",
+      "Les secteurs proches des cours d’eau appellent une lecture précise des risques."
+    ],
+    "angles": [
+      "Consulter la carte des risques avant de choisir l’emplacement des équipements bas.",
+      "Évaluer les haies et ripisylves dans le relevé d’ombres.",
+      "Séparer les besoins résidentiels de ceux d’une exploitation."
+    ],
+    "intro": "À La Motte, une diagnostic photovoltaïque utile commence par le terrain, pas par une moyenne départementale. Pour La Motte, la commune se caractérise par un village et des quartiers résidentiels insérés entre vignes, boisements et espaces de plaine. Dans le cas de La Motte, cette organisation influence à la fois les orientations disponibles, les zones ombrées et la façon d’accéder au toit. À l’échelle de La Motte, le premier rendez-vous gagnerait à donc rapprocher plan cadastral, photographie de la couverture et habitudes électriques du foyer. Sur cette parcelle de La Motte, dans ce secteur de Dracénie, dans la plaine de l’Argens au pied des reliefs, deux maisons proches sont susceptibles de présenter des résultats très différents.",
+    "habitat": "Le bâti de La Motte comprend des villas, des maisons anciennes et des édifices agricoles sur des terrains généralement plus ouverts. Pour La Motte, cette diversité impose une inspection visuelle puis, en cas de doute, un avis compétent sur la charpente et la couverture. Dans le cas de La Motte, les tuiles déplacées, réparations anciennes, noues, fenêtres de toit ou souches de cheminée réduisent parfois la partie réellement exploitable. À l’échelle de La Motte, il faut aussi repérer un chemin de câble court et maintenable, sans traversée improvisée des pièces. Sur cette parcelle de La Motte, une annexe mieux exposée n’est intéressante que si sa structure et sa liaison électrique conviennent.",
+    "urbanisme": "Pour une adresse à La Motte, l’urbanisme ne se résume pas à une règle communale unique. Pour La Motte, les points sensibles comprennent les zones inondables ou de ruissellement, les terres agricoles et les servitudes visibles dans les documents officiels. Dans le cas de La Motte, le porteur du projet gagnerait à consulter le Géoportail de l’urbanisme, identifier la parcelle et lire les pièces effectivement opposables au moment du dépôt. À l’échelle de La Motte, selon la zone, l’aspect, la visibilité ou la destination du édifice sont susceptibles de modifier le ensemble de pièces. Sur cette parcelle de La Motte, la carte ne remplace toutefois pas un échange avec le service instructeur lorsque le contexte paraît ambigu.",
+    "solarProfile": "Le profil solaire de La Motte gagnerait à être observé au niveau du toit, en particulier pour un horizon souvent dégagé, mais ponctué de ripisylves, de haies et de reliefs vers les limites communales. Pour La Motte, une application cartographique est susceptible de servir de prédiagnostic, mais elle simplifie souvent les arbres, cheminées et variations de relief. Dans le cas de La Motte, un relevé d’zones ombrées, réalisé avec un horizon correctement positionné, sert à de confronter les versants de couverture et les saisons. À l’échelle de La Motte, l’diagnostic gagnerait à ensuite rapprocher cette ressource des usages énergétiques de journée : chauffe-eau, piscine, climatisation, atelier ou véhicule n’ont pas les mêmes horaires.",
+    "budget": "Le budget d’un démarche à La Motte gagnerait à isoler la examen des annexes, les longueurs de cheminement et la coordination avec une éventuelle activité agricole. Pour La Motte, ces postes locaux sont susceptibles de changer la confrontation entre deux implantations pourtant proches en partie. Dans le cas de La Motte, le chiffrage gagnera à distinguer fourniture, fixation, protection électrique, accès, échafaudage, reprise de toit et démarches comprises. À l’échelle de La Motte, les opérations incertains gagneraient à apparaître comme options ou réserves, pas être cachés dans une ligne globale. Sur cette parcelle de La Motte, il faut par ailleurs demander les références exactes du matériel, les garanties associées et les conditions de suivi."
+  },
+  {
+    "name": "Barjols",
+    "slug": "barjols",
+    "insee": "83012",
+    "postalCodes": [
+      "83670"
+    ],
+    "population": 2984,
+    "coordinates": {
+      "longitude": 5.973,
+      "latitude": 43.5484
+    },
+    "zone": "Provence Verte, entre vallons, sources et reliefs calcaires",
+    "related": [
+      "bras",
+      "seillons-source-d-argens",
+      "le-val"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83012",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Barjols est connue pour ses fontaines et son histoire de tanneries.",
+      "Le bourg occupe un site de vallons et de dénivelés.",
+      "Le tissu ancien présente des toitures proches les unes des autres."
+    ],
+    "angles": [
+      "Faire contrôler charpente et tableau avant toute offre définitive.",
+      "Simuler les ombres des bâtiments voisins dans le centre.",
+      "Préparer un dossier d’insertion adapté au patrimoine visible."
+    ],
+    "intro": "Le contexte de Barjols invite à raisonner édifice par édifice. Pour Barjols, on y rencontre un bourg dense marqué par l’eau et un passé artisanal, puis des quartiers qui montent sur les coteaux, ce qui interdit de déduire la qualité d’un démarche de la seule adresse communale. Dans le cas de Barjols, une toit bien orientée est susceptible de rester pénalisée par un masque proche, tandis qu’un versant de couverture moins évident est susceptible de mieux coïncider avec les usages. À l’échelle de Barjols, pour cadrer la réflexion, il faut réunir usage énergétique récente, plan des édifices, état apparent du toit et contraintes d’accès.",
+    "habitat": "À Barjols, l’examen du logement gagnerait à tenir compte de des toits anciennes imbriquées, d’anciens locaux d’activité et des villas aux accès plus simples en périphérie. Pour Barjols, l’âge apparent ne suffit pas pour juger une toit : état des tuiles, entraxe des éléments porteurs, reprises antérieures et ventilation sous couverture méritent un contrôle. Dans le cas de Barjols, sur une maison à plusieurs niveaux, la sécurité de pose et l’accès futur deviennent aussi importants que l’orientation. À l’échelle de Barjols, garage, auvent ou dépendance sont susceptibles de constituer une solution plus simple, mais seulement après examen de leur portance et du raccordement.",
+    "urbanisme": "À Barjols, toute conception devrait intégrer dès le départ le patrimoine des fontaines et anciennes tanneries, les pentes, les écoulements et la visibilité depuis le bourg. Pour Barjols, une recherche par référence cadastrale évite de tirer une conclusion depuis le seul nom du quartier. Dans le cas de Barjols, le document d’urbanisme, ses annexes et les servitudes disponibles sur le portail officiel gagneraient à être lus dans leur version en vigueur. À l’échelle de Barjols, si le toit est visible depuis un lieu sensible, des vues d’insertion sobres faciliteront l’examen. Sur cette parcelle de Barjols, en parallèle, le rapport Géorisques de l’adresse aide à préparer les questions de sécurité.",
+    "solarProfile": "À Barjols, la lecture solaire change entre les rues serrées du bourg, les anciennes emprises artisanales et les maisons gagnant les coteaux. Pour Barjols, une cheminée voisine ou une façade plus haute peut couper une plage utile que la vue aérienne ne révèle pas. Dans le cas de Barjols, sur les pentes, ce sont plutôt le relief, les arbres et l’orientation du versant qui dessinent l’horizon. À l’échelle de Barjols, le relevé doit donc être fait depuis chaque couverture candidate et rapproché des horaires réels du logement ou du local. Sur cette parcelle de Barjols, une restitution prudente distinguera mesures de terrain, météo de référence et scénarios d’usage, sans présenter une production future comme certaine.",
+    "budget": "À Barjols, la préparation financière gagnerait à tenir compte de l’échafaudage en centre ancien, l’état de la charpente et l’adaptation d’installations électriques parfois anciennes. Pour Barjols, un prix ramené à la seule puissance masque facilement les différences de support, de sécurité et de raccordement intérieur. Dans le cas de Barjols, trois offres sont plus lisibles si elles partagent le même calepinage, les mêmes limites et la même répartition des responsabilités. À l’échelle de Barjols, le porteur du projet devrait faire indiquer la gestion des tuiles cassées, l’étanchéité, les essais, les documents remis et le nettoyage du chantier. Sur cette parcelle de Barjols, une réserve pour défaut découvert après accès au toit est susceptible de être prudente."
+  },
+  {
+    "name": "Néoules",
+    "slug": "neoules",
+    "insee": "83088",
+    "postalCodes": [
+      "83136"
+    ],
+    "population": 2976,
+    "coordinates": {
+      "longitude": 6.0267,
+      "latitude": 43.2912
+    },
+    "zone": "Provence Verte, dans un bassin intérieur bordé de collines boisées",
+    "related": [
+      "la-roquebrussanne",
+      "forcalqueiret",
+      "sollies-ville"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83088",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Néoules appartient au bassin de la Provence Verte.",
+      "Le territoire combine vignoble, habitat et collines boisées.",
+      "Les parcelles pavillonnaires peuvent comporter plusieurs bâtiments candidats."
+    ],
+    "angles": [
+      "Comparer objectivement toit principal et garage.",
+      "Intégrer les boisements au relevé solaire et à l’entretien futur.",
+      "Lire le zonage à la parcelle avant de dessiner le projet."
+    ],
+    "intro": "Préparer un démarche solaire à Néoules suppose de lire le paysage construit avant de parler d’équipement. Pour Néoules, ici, un village entouré de quartiers pavillonnaires, de vignes et de boisements. Dans le cas de Néoules, les décision pertinents ne seront donc pas identiques dans le noyau ancien, un lotissement ou une parcelle isolée. À l’échelle de Néoules, l’analyse commence par les heures de usage énergétique, se poursuit sur la toit et se termine par les règles attachées au terrain. Sur cette parcelle de Néoules, le cadre de Provence Verte, dans un bassin intérieur bordé de collines boisées apporte des points d’attention locaux, mais aucune conclusion automatique.",
+    "habitat": "Les formes d’habitat rencontrées à Néoules incluent des maisons anciennes, des villas sur parcelles généreuses et des garages parfois mieux dégagés que le toit principal. Pour Néoules, elles demandent de séparer trois questions souvent mélangées : la solidité du support, l’étanchéité de la couverture et la place disponible. Dans le cas de Néoules, un grand versant de couverture encombré est susceptible de être moins pratique qu’une partie modeste mais régulière. À l’échelle de Néoules, la visite gagnerait à documenter les tuiles, les changements de pente, les sorties en toit et les zones fragiles. Sur cette parcelle de Néoules, elle gagnerait à par ailleurs prévoir où passeront les câbles et où installer les appareils accessibles.",
+    "urbanisme": "Le ensemble de pièces administratif d’un démarche à Néoules mérite une lecture localisée de les interfaces forêt-habitat, le ruissellement, les vues depuis le village et le zonage exact du terrain. Pour Néoules, commencer par le cadastre sert à de confirmer l’unité foncière et les édifices concernés. Dans le cas de Néoules, le Géoportail de l’urbanisme indique ensuite les documents à consulter, mais la date et l’opposabilité gagneraient à être vérifiées. À l’échelle de Néoules, une photographie lointaine est susceptible de être aussi utile qu’un gros plan lorsque la couverture participe au paysage du village. Sur cette parcelle de Néoules, enfin, Géorisques renseigne les aléas connus autour de l’adresse.",
+    "solarProfile": "Pour caractériser une toit à Néoules, l’attention se porte sur les pins et chênes proches, la course du soleil derrière les collines et l’exposition des quartiers ouverts. Pour Néoules, l’azimut et l’inclinaison ne racontent qu’une partie de l’histoire. Dans le cas de Néoules, la ventilation sous les modules, les obstacles proches et la répartition sur plusieurs versants de couverture influencent aussi le fonctionnement. À l’échelle de Néoules, une simulation sérieuse utilise des photos et mesures de site, puis teste les mêmes postulats de usage énergétique pour chaque variante. Sur cette parcelle de Néoules, elle gagnerait à éviter de présenter une production future comme certaine.",
+    "budget": "Pour chiffrer à Néoules, il faut regarder au-delà des modules et intégrer la taille des échafaudages, l’élagage autorisé, les liaisons entre garage et maison et la qualité de la couverture. Pour Néoules, la solution la moins chère sur une brochure est susceptible de devenir moins intéressante si elle suppose une toit non vérifiée ou un accès complexe. Dans le cas de Néoules, le chiffrage gagnerait à séparer les opérations préalables, l’installation, les protections, la mise en service et l’entretien proposé. À l’échelle de Néoules, les exclusions sont aussi importantes que le total. Sur cette parcelle de Néoules, confronter les entreprises sur un périmètre identique évite de confondre économie réelle et prestation manquante."
+  },
+  {
+    "name": "Tourrettes",
+    "slug": "tourrettes",
+    "insee": "83138",
+    "postalCodes": [
+      "83440"
+    ],
+    "population": 2972,
+    "coordinates": {
+      "longitude": 6.7252,
+      "latitude": 43.609
+    },
+    "zone": "Pays de Fayence, entre village perché et plaine",
+    "related": [
+      "callian",
+      "bagnols-en-foret",
+      "les-adrets-de-l-esterel"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83138",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Tourrettes est un village perché du Pays de Fayence.",
+      "Son territoire descend vers une plaine partagée entre plusieurs usages.",
+      "Les vues lointaines rendent certaines couvertures particulièrement visibles."
+    ],
+    "angles": [
+      "Photographier les covisibilités avant de finaliser le calepinage.",
+      "Vérifier les servitudes au-delà du seul règlement de zone.",
+      "Comparer les coûts logistiques d’un toit haut et d’une annexe accessible."
+    ],
+    "intro": "À l’échelle de Tourrettes, le potentiel d’une couverture dépend surtout de sa situation précise. Pour Tourrettes, la commune réunit une silhouette villageoise en hauteur, des quartiers résidentiels et des espaces plus ouverts vers la plaine. Dans le cas de Tourrettes, cette diversité oblige à examiner l’orientation réelle, les obstacles, la structure et la destination du édifice. À l’échelle de Tourrettes, avant toute estimation, le porteur du projet gagne à rassembler factures d’électricité, références cadastrales et projets futurs, comme une climatisation ou un véhicule. Sur cette parcelle de Tourrettes, dans Pays de Fayence, entre village perché et plaine, l’environnement immédiat est susceptible de compter davantage qu’un classement climatique général.",
+    "habitat": "Le décision du support à Tourrettes se joue parmi des maisons anciennes serrées, des villas contemporaines et des toits guidées par la pente ou les vues. Pour Tourrettes, chaque catégorie appelle des vérifications différentes. Dans le cas de Tourrettes, une couverture ancienne est susceptible de nécessiter des réparations préalables; un édifice léger réclame une note sur sa capacité; une copropriété ajoute des parties communes et des décisions collectives. À l’échelle de Tourrettes, même une villa récente n’exonère pas du contrôle des fixations, de l’étanchéité et des obstacles. Sur cette parcelle de Tourrettes, le relevé gagnerait à inclure les dimensions utilisables, pas seulement la partie cadastrale du édifice.",
+    "urbanisme": "À Tourrettes, les précautions d’urbanisme concernent notamment la covisibilité avec le village perché, le patrimoine, les servitudes et les contraintes éventuelles près des grands appareils de la plaine. Pour Tourrettes, il est imprudent d’affirmer qu’un démarche est libre ou refusé sans connaître la parcelle, la zone et les servitudes. Dans le cas de Tourrettes, le porteur de démarche est susceptible de préparer un ensemble de pièces avec plan de situation, plan de toit, teinte, implantation et vues depuis l’espace public. À l’échelle de Tourrettes, cette base facilite une question précise à la mairie ou au service instructeur. Sur cette parcelle de Tourrettes, les informations de Géorisques complètent le travail pour les accès, appareils au sol et mesures de chantier.",
+    "solarProfile": "Le paysage autour de Tourrettes impose de regarder les reliefs de l’ouest, les arbres d’ornement et la différence d’horizon entre coteau et terrain plat. Pour Tourrettes, selon la saison, un obstacle bas sur l’horizon est susceptible de peser davantage qu’un arbre proche au milieu de journée. Dans le cas de Tourrettes, le diagnostic gagnerait à donc couvrir plusieurs moments de l’année et chaque versant de couverture candidat. À l’échelle de Tourrettes, côté usages, la puissance pertinente dépend des appareils en service pendant les heures lumineuses, pas seulement du total facturé. Sur cette parcelle de Tourrettes, programmer certains appareils est susceptible de améliorer la concordance, mais cette possibilité gagnerait à être réaliste pour les occupants.",
+    "budget": "Le poste financier propre à Tourrettes dépend notamment de la manutention en rue étroite, le décision d’une fixation adaptée et les éventuelles études liées au site. Pour Tourrettes, avant de solliciter des prix, mieux vaut arrêter un scénario de référence et une variante. Dans le cas de Tourrettes, chaque consultation précisera partie, édifice, accès, opérations de couverture connus et emplacement des appareils. À l’échelle de Tourrettes, les réponses pourront alors détailler main-d’œuvre, matériels, protections, démarches et options. Sur cette parcelle de Tourrettes, il est utile d’exiger une visite avant engagement définitif et de examiner assurances et qualifications directement auprès des organismes concernés. Dans ce contexte propre à Tourrettes, une projection économique prudente teste plusieurs postulats de usage énergétique et de tarif."
+  },
+  {
+    "name": "Seillans",
+    "slug": "seillans",
+    "insee": "83124",
+    "postalCodes": [
+      "83440"
+    ],
+    "population": 2941,
+    "coordinates": {
+      "longitude": 6.6024,
+      "latitude": 43.6326
+    },
+    "zone": "Pays de Fayence, sur des coteaux dominant la plaine",
+    "related": [
+      "tourrettes",
+      "figanieres",
+      "la-motte"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83124",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Seillans occupe un site perché du Pays de Fayence.",
+      "Le centre ancien domine des coteaux résidentiels et agricoles.",
+      "Restanques et végétation créent des situations très différentes à courte distance."
+    ],
+    "angles": [
+      "Choisir le pan après un relevé depuis chaque niveau de toiture.",
+      "Soigner les vues lointaines dans le dossier administratif.",
+      "Faire apparaître protections de couverture et accès dans le devis."
+    ],
+    "intro": "Le solaire résidentiel ne se décide pas de la même manière partout dans Seillans. Pour Seillans, le territoire comprend un village perché au tissu ancien, entouré de quartiers résidentiels, d’oliveraies et de boisements. Dans le cas de Seillans, cette mosaïque crée des toits, des accès et des profils d’usage très contrastés. À l’échelle de Seillans, une première analyse gagnerait à repérer les parties disponibles, les zones ombrées durables et le chemin entre panneaux, onduleur éventuel et tableau. Sur cette parcelle de Seillans, elle gagnerait à aussi replacer la usage énergétique dans l’année, surtout lorsqu’un logement n’est pas occupé en permanence. Dans ce contexte propre à Seillans, l’appartenance à Pays de Fayence, sur des coteaux dominant la plaine sert à préparer les bonnes questions.",
+    "habitat": "À propos des toits de Seillans, il faut composer avec des toits anciens aux formes complexes, des villas en restanques et des annexes dissimulées dans la végétation. Pour Seillans, la priorité est de connaître leur état avant de remplir chaque mètre carré disponible. Dans le cas de Seillans, un couvreur ou un technicien qualifié est susceptible de signaler une faiblesse, une réfection proche ou une fixation inadaptée au support. À l’échelle de Seillans, les cheminées, antennes, arbres et différences de niveau gagneraient à figurer sur le relevé. Sur cette parcelle de Seillans, il est par ailleurs utile de confronter le toit principal avec les annexes, en intégrant le coût et la longueur de la liaison électrique.",
+    "urbanisme": "La préparation réglementaire à Seillans gagnerait à croiser la silhouette patrimoniale, les vues panoramiques, les pentes et les prescriptions applicables aux abords sensibles. Pour Seillans, le premier réflexe consiste à rechercher la parcelle sur les portails du cadastre et de l’urbanisme, puis à télécharger les pièces applicables. Dans le cas de Seillans, les contraintes sont susceptibles de porter sur l’aspect, l’implantation, la visibilité ou la destination du édifice; leur formulation exacte compte. À l’échelle de Seillans, un échange écrit avec l’autorité compétente est préférable à une assurance orale trop large. Sur cette parcelle de Seillans, le rapport de risques de l’adresse gagnerait à par ailleurs être conservé au ensemble de pièces.",
+    "solarProfile": "À Seillans, une diagnostic de ressource gagnerait à intégrer l’horizon montagneux, les arbres de coteau et les zones ombrées créées par les différents niveaux du bâti. Pour Seillans, il convient de relever la course de l’horizon, de photographier la végétation et d’identifier les obstacles susceptibles d’évoluer. Dans le cas de Seillans, les arbres ne sont susceptibles de pas être considérés comme supprimés sans droit ni décision du porteur du projet. À l’échelle de Seillans, après cette étape, les usages énergétiques sont réparties par période et par usage afin de tester l’autoconsommation. Sur cette parcelle de Seillans, le calcul gagnerait à mentionner ses éléments mesurés d’entrée, ses pertes et ses limites.",
+    "budget": "À Seillans, les écarts de chiffrage sont susceptibles de provenir de les accès escarpés, la protection des tuiles anciennes et la complexité d’un chantier visible. Pour Seillans, ils gagneraient à être visibles afin de ne pas choisir sur un total incomplet. Dans le cas de Seillans, une grille de confrontation est susceptible de reprendre marque et référence, système de fixation, protections, accès, opérations de toit, monitoring, mise en service et service après-vente. À l’échelle de Seillans, les modalités de paiement et conditions d’annulation méritent la même attention. Sur cette parcelle de Seillans, si une rénovation est nécessaire, son coût gagnerait à rester séparé pour comprendre la dépense énergétique proprement dite."
+  },
+  {
+    "name": "Seillons-Source-d'Argens",
+    "slug": "seillons-source-d-argens",
+    "insee": "83125",
+    "postalCodes": [
+      "83470"
+    ],
+    "population": 2818,
+    "coordinates": {
+      "longitude": 5.8775,
+      "latitude": 43.5156
+    },
+    "zone": "ouest de la Provence Verte, sur les hauteurs proches de la source de l’Argens",
+    "related": [
+      "bras",
+      "barjols",
+      "rians"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83125",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Seillons-Source-d’Argens se trouve près de la source de l’Argens.",
+      "Le village domine des espaces agricoles et boisés.",
+      "L’habitat se répartit entre noyau ancien et secteurs plus diffus."
+    ],
+    "angles": [
+      "Protéger les équipements bas des écoulements identifiés sur le terrain.",
+      "Comparer la proximité électrique des différents bâtiments.",
+      "Conserver une lecture paysagère sobre depuis les coteaux."
+    ],
+    "intro": "Pour Seillons-Source-d'Argens, la bonne échelle d’analyse reste la parcelle et son horizon. Pour Seillons-Source-d'Argens, on observe un village de coteau, des terres agricoles et des quartiers diffus ouverts vers les plaines voisines. Dans le cas de Seillons-Source-d'Argens, derrière ce constat se cachent des configurations électriques et architecturales très différentes. À l’échelle de Seillons-Source-d'Argens, le démarche mérite donc un relevé du toit, une lecture des usages énergétiques et un examen des accès avant toute confrontation commerciale. Sur cette parcelle de Seillons-Source-d'Argens, le contexte de ouest de la Provence Verte, sur les hauteurs proches de la source de l’Argens aide à identifier les risques d’ombre, de vent ou de visibilité à contrôler. Dans ce contexte propre à Seillons-Source-d'Argens, il ne justifie aucune prévision automatique.",
+    "habitat": "L’habitat de Seillons-Source-d'Argens offre des maisons de village, des villas, des hangars et des dépendances aux orientations assez libres hors du noyau. Pour Seillons-Source-d'Argens, pour chacun, le diagnostic commence sous la toit autant que dessus : charpente visible, traces d’humidité, isolation, réparations et accès aux combles donnent des indices précieux. Dans le cas de Seillons-Source-d'Argens, à l’extérieur, il faut mesurer les versants de couverture, localiser les obstacles et conserver les passages nécessaires. À l’échelle de Seillons-Source-d'Argens, les appareils ne devraient pas condamner une noue, une sortie technique ou une zone à reprendre prochainement. Sur cette parcelle de Seillons-Source-d'Argens, quand plusieurs édifices existent, un tableau comparatif simple est susceptible de noter exposition, structure, distance électrique et facilité d’entretien.",
+    "urbanisme": "Dans le cas de Seillons-Source-d'Argens, les paysages de la source, les espaces agricoles, le ruissellement de coteau et les règles du secteur concerné constituent des thèmes à examiner avant de figer le dessin. Pour Seillons-Source-d'Argens, une carte générale du territoire reste insuffisante : la référence cadastrale, le zonage et les servitudes donnent le cadre utile. Dans le cas de Seillons-Source-d'Argens, le ensemble de pièces gagnera à montrer la toit entière, la disposition proposée et les vues depuis les espaces accessibles. À l’échelle de Seillons-Source-d'Argens, lorsque le contexte patrimonial ou paysager est sensible, une implantation régulière et peu visible est susceptible de être étudiée, sans présumer de l’avis final.",
+    "solarProfile": "Dans le secteur de Seillons-Source-d'Argens, le diagnostic solaire se concentre sur les horizons souvent larges, interrompus par les boisements, les haies et le relief au voisinage immédiat. Pour Seillons-Source-d'Argens, une mesure depuis le sol est susceptible de manquer un relief ou surestimer un arbre; l’horizon gagnerait à être reconstitué depuis la partie choisie. Dans le cas de Seillons-Source-d'Argens, les versants de couverture sont ensuite comparés selon les plages horaires utiles au édifice. À l’échelle de Seillons-Source-d'Argens, cette logique est importante lorsque la demande varie selon la saison ou l’occupation. Sur cette parcelle de Seillons-Source-d'Argens, le ensemble de pièces devrait séparer éléments mesurés météorologiques de référence, observations locales et postulats d’usage.",
+    "budget": "Dans le budget solaire de Seillons-Source-d'Argens, il faut réserver une place à la portance des annexes, les accès ruraux et la distance entre production, compteur et usages. Pour Seillons-Source-d'Argens, l’objectif est d’obtenir un prix explicable, pas seulement bas. Dans le cas de Seillons-Source-d'Argens, le document contractuel devrait indiquer qui prépare l’accès, répare une tuile, réalise la liaison électrique, dépose les demandes et remet les attestations. À l’échelle de Seillons-Source-d'Argens, les éventuelles prestations futures de maintenance gagneraient à être décrites sans abonnement implicite. Sur cette parcelle de Seillons-Source-d'Argens, pour confronter, le porteur du projet est susceptible de neutraliser temporairement aides et gains annoncés, puis les réintroduire avec leur source et leur date."
+  },
+  {
+    "name": "La Roquebrussanne",
+    "slug": "la-roquebrussanne",
+    "insee": "83108",
+    "postalCodes": [
+      "83136"
+    ],
+    "population": 2817,
+    "coordinates": {
+      "longitude": 5.9787,
+      "latitude": 43.3384
+    },
+    "zone": "Provence Verte, au pied du massif de la Loube",
+    "related": [
+      "neoules",
+      "forcalqueiret",
+      "le-val"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83108",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "La Roquebrussanne se situe au pied du massif de la Loube.",
+      "Vignes, boisements et habitat composent le fond de vallée.",
+      "Le relief peut réduire certaines plages d’ensoleillement sans condamner toute la toiture."
+    ],
+    "angles": [
+      "Mesurer séparément l’horizon oriental et occidental.",
+      "Étudier l’annexe si elle évite les ombres de la maison.",
+      "Consulter risques naturels et prescriptions de secteur ensemble."
+    ],
+    "intro": "À La Roquebrussanne, parler de photovoltaïque sans regarder le quartier conduirait vite à une réponse trop générale. Pour La Roquebrussanne, la réalité locale associe un village de vallée adossé à des reliefs, avec vignes, quartiers pavillonnaires et lisières boisées. Dans le cas de La Roquebrussanne, selon la position, l’horizon, le voisinage et l’occupation du logement changent sensiblement. À l’échelle de La Roquebrussanne, l’diagnostic initiale gagnerait à partir des besoins électriques, puis tester chaque versant de couverture et chaque édifice disponible. Sur cette parcelle de La Roquebrussanne, dans cette partie de Provence Verte, au pied du massif de la Loube, l’observation du relief et de la végétation complète les éléments mesurés cartographiques.",
+    "habitat": "Dans la commune de La Roquebrussanne, on rencontre des maisons anciennes, des villas récentes et des annexes parfois orientées plus favorablement que l’habitation. Pour La Roquebrussanne, cette variété rend les solutions standard peu convaincantes. Dans le cas de La Roquebrussanne, le calepinage gagnerait à suivre la géométrie réelle, éviter les parties fragiles et laisser une intervention possible sur la couverture. À l’échelle de La Roquebrussanne, avant de retenir une dépendance, il convient d’en examiner la destination, la charpente et la proximité du tableau. Sur cette parcelle de La Roquebrussanne, avant de retenir la maison, il faut examiner l’âge du toit et les opérations déjà envisagés.",
+    "urbanisme": "Pour La Roquebrussanne, l’analyse des règles gagnerait à partir de les vues vers la Loube, les secteurs naturels, le ruissellement et le risque de feu à proximité des bois. Pour La Roquebrussanne, il faut examiner la parcelle sur le Géoportail de l’urbanisme et ne pas se contenter d’un extrait ancien transmis lors d’une vente. Dans le cas de La Roquebrussanne, les prescriptions, annexes et servitudes évoluent; seule la version applicable au démarche importe. À l’échelle de La Roquebrussanne, des plans lisibles et des photomontages honnêtes aident à présenter l’effet réel sur la couverture. Sur cette parcelle de La Roquebrussanne, le portail Géorisques apporte un second niveau d’information, utile pour concevoir accès et appareils.",
+    "solarProfile": "L’exposition d’un démarche à La Roquebrussanne dépend de l’ombre matinale ou tardive des reliefs, les arbres de lisière et l’ouverture de la plaine. Pour La Roquebrussanne, ces facteurs rendent indispensable un contrôle sur place, même lorsqu’une vue aérienne paraît favorable. Dans le cas de La Roquebrussanne, le technicien gagnerait à repérer les zones ombrées, mesurer les parties et noter les zones chaudes ou très ventilées. À l’échelle de La Roquebrussanne, ensuite, la courbe électrique du édifice sert à tester différentes tailles et, si nécessaire, plusieurs orientations. Sur cette parcelle de La Roquebrussanne, les économies ne gagneraient à pas être déduites d’un tarif figé sur une longue durée.",
+    "budget": "La réalité de chantier à La Roquebrussanne comprend les adaptations de charpente, l’accès en lotissement et les cheminements si le garage est retenu. Pour La Roquebrussanne, ces éléments méritent une visite contradictoire avant la signature, car une photographie aérienne ne les chiffre pas. Dans le cas de La Roquebrussanne, le chiffrage final distinguera fournitures, pose, sécurité, électricité, démarches, adaptation du support et prestations exclues. À l’échelle de La Roquebrussanne, il précisera aussi le traitement d’un imprévu de couverture et les conditions d’intervention après réception. Sur cette parcelle de La Roquebrussanne, les comparaisons économiques gagneraient à employer la même durée, le même profil de usage énergétique et des tarifs clairement datés."
+  },
+  {
+    "name": "Les Adrets-de-l'Estérel",
+    "slug": "les-adrets-de-l-esterel",
+    "insee": "83001",
+    "postalCodes": [
+      "83600"
+    ],
+    "population": 2775,
+    "coordinates": {
+      "longitude": 6.8177,
+      "latitude": 43.5385
+    },
+    "zone": "massif de l’Estérel, sur les hauteurs entre Var intérieur et littoral",
+    "related": [
+      "callian",
+      "bagnols-en-foret",
+      "tourrettes"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83001",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Les Adrets-de-l’Estérel occupent les reliefs boisés de l’Estérel.",
+      "La pente et la forêt structurent la plupart des quartiers.",
+      "Les accès et les ombres peuvent varier fortement entre deux parcelles proches."
+    ],
+    "angles": [
+      "Exiger une visite de toit et un relevé d’ombres détaillé.",
+      "Intégrer sécurité incendie et accès des secours à l’analyse du site.",
+      "Prévoir un entretien compatible avec le couvert végétal."
+    ],
+    "intro": "À Les Adrets-de-l'Estérel, une évaluation photovoltaïque utile commence par le terrain, pas par une moyenne départementale. Pour Les Adrets-de-l'Estérel, la commune se caractérise par des quartiers résidentiels très pentus, dispersés dans un couvert forestier dense et rocheux. Dans le cas de Les Adrets-de-l'Estérel, cette organisation influence à la fois les directions disponibles, les masques et la façon d’accéder au toit. À l’échelle de Les Adrets-de-l'Estérel, le premier rendez-vous a intérêt à donc rapprocher plan cadastral, photographie de la couverture et habitudes électriques du foyer. Sur cette parcelle de Les Adrets-de-l'Estérel, dans ce secteur de massif de l’Estérel, sur les hauteurs entre Var intérieur et littoral, deux maisons proches risquent de présenter des résultats très différents.",
+    "habitat": "Le bâti de Les Adrets-de-l'Estérel comprend des villas sur plusieurs niveaux, des supports de pose proches des pins et des accès privés en forte pente. Pour Les Adrets-de-l'Estérel, cette diversité impose une inspection visuelle puis, en cas de doute, un avis compétent sur la charpente et la couverture. Dans le cas de Les Adrets-de-l'Estérel, les tuiles déplacées, réparations anciennes, noues, fenêtres de toit ou souches de cheminée réduisent parfois la emprise réellement exploitable. À l’échelle de Les Adrets-de-l'Estérel, il faut aussi repérer un chemin de câble court et maintenable, sans traversée improvisée des pièces. Sur cette parcelle de Les Adrets-de-l'Estérel, une annexe mieux exposée n’est intéressante que si sa structure et sa liaison électrique conviennent.",
+    "urbanisme": "Pour une adresse à Les Adrets-de-l'Estérel, l’urbanisme ne se résume pas à une règle communale unique. Pour Les Adrets-de-l'Estérel, les points sensibles comprennent le risque incendie, les espaces naturels, les mouvements de terrain éventuels et la forte visibilité depuis les versants. Dans le cas de Les Adrets-de-l'Estérel, le maître d’ouvrage a intérêt à consulter le Géoportail de l’urbanisme, identifier la parcelle et lire les pièces effectivement opposables au moment du dépôt. À l’échelle de Les Adrets-de-l'Estérel, selon la zone, l’aspect, la visibilité ou la destination du ouvrage risquent de modifier le jeu de documents. Sur cette parcelle de Les Adrets-de-l'Estérel, la carte ne remplace toutefois pas un échange avec le service instructeur lorsque le contexte paraît ambigu.",
+    "solarProfile": "Le profil solaire de Les Adrets-de-l'Estérel a intérêt à être observé au niveau du toit, en particulier pour les masques forestiers, l’direction de la pente, le vent de crête et la chaleur estivale autour du toit. Pour Les Adrets-de-l'Estérel, une application cartographique risque de servir de prédiagnostic, mais elle simplifie souvent les arbres, cheminées et variations de relief. Dans le cas de Les Adrets-de-l'Estérel, un relevé d’masques, réalisé avec un horizon correctement positionné, contribue à de mettre en regard les pans et les saisons. À l’échelle de Les Adrets-de-l'Estérel, l’évaluation a intérêt à ensuite rapprocher cette ressource des besoins électriques de journée : chauffe-eau, piscine, climatisation, atelier ou véhicule n’ont pas les mêmes horaires.",
+    "budget": "Le budget d’un opération à Les Adrets-de-l'Estérel a intérêt à isoler le levage en pente, la sécurisation du chantier, les fixations exposées et l’entretien lié aux aiguilles et feuilles. Pour Les Adrets-de-l'Estérel, ces postes locaux risquent de changer la mise en regard entre deux implantations pourtant proches en emprise. Dans le cas de Les Adrets-de-l'Estérel, le proposition chiffrée gagnera à distinguer fourniture, fixation, protection électrique, accès, échafaudage, reprise de support de pose et démarches comprises. À l’échelle de Les Adrets-de-l'Estérel, les interventions incertains ont intérêt à apparaître comme options ou réserves, pas être cachés dans une ligne globale. Sur cette parcelle de Les Adrets-de-l'Estérel, il faut en complément demander les références exactes du matériel, les garanties associées et les conditions de suivi."
+  },
+  {
+    "name": "Figanières",
+    "slug": "figanieres",
+    "insee": "83056",
+    "postalCodes": [
+      "83830"
+    ],
+    "population": 2762,
+    "coordinates": {
+      "longitude": 6.4915,
+      "latitude": 43.5642
+    },
+    "zone": "Dracénie intérieure, entre collines boisées et bassins agricoles",
+    "related": [
+      "la-motte",
+      "seillans",
+      "bagnols-en-foret"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83056",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Figanières se trouve dans l’arrière-pays de la Dracénie.",
+      "Le paysage associe village, oliveraies et collines boisées.",
+      "Les restanques influencent implantation des maisons et accès."
+    ],
+    "angles": [
+      "Comparer la toiture la mieux exposée avec la plus proche du tableau.",
+      "Documenter les vues depuis le village ancien.",
+      "Inclure les contraintes de chemin et de tranchée dans le budget."
+    ],
+    "intro": "Le contexte de Figanières invite à raisonner ouvrage par ouvrage. Pour Figanières, on y rencontre un village ancien entouré de coteaux, d’oliveraies et de quartiers de maisons individuelles, ce qui interdit de déduire la qualité d’un opération de la seule adresse communale. Dans le cas de Figanières, une support de pose bien orientée risque de rester pénalisée par un masque proche, tandis qu’un pan moins évident risque de mieux coïncider avec les usages. À l’échelle de Figanières, pour cadrer la réflexion, il faut réunir demande électrique récente, plan des ouvrages, état apparent du toit et contraintes d’accès. Sur cette parcelle de Figanières, la situation dans Dracénie intérieure, entre collines boisées et bassins agricoles devient alors un guide de visite, non une promesse de rendement.",
+    "habitat": "À Figanières, l’examen du logement a intérêt à tenir compte de des supports de pose traditionnelles, des villas sur terrain irrégulier et des dépendances rurales parfois éloignées du compteur. Pour Figanières, l’âge apparent ne suffit pas pour juger une support de pose : état des tuiles, entraxe des éléments porteurs, reprises antérieures et ventilation sous couverture méritent un contrôle. Dans le cas de Figanières, sur une maison à plusieurs niveaux, la sécurité de pose et l’accès futur deviennent aussi importants que l’direction. À l’échelle de Figanières, garage, auvent ou dépendance risquent de constituer une solution plus simple, mais seulement après revue de leur portance et du raccordement.",
+    "urbanisme": "À Figanières, le dossier d'urbanisme doit relier le projet à son terrain précis, entre noyau villageois, pentes boisées et espaces à vocation agricole ou naturelle. La référence cadastrale permet d'ouvrir le bon règlement et d'identifier les servitudes publiées, sans appliquer mécaniquement la situation d'une propriété voisine. Lorsque les modules peuvent être aperçus depuis un point remarquable, le pétitionnaire prépare des photomontages simples montrant teinte, alignement et recul. Les informations de Géorisques servent ensuite à questionner accès, ruissellement et sécurité du chantier. La mairie reste l'interlocuteur pour confirmer la procédure et les pièces nécessaires avant engagement commercial.",
+    "solarProfile": "À Figanières, les facteurs déterminants sont les horizons de collines, les arbres cultivés ou spontanés et les directions dictées par les restanques. Pour Figanières, ils ont intérêt à être mesurés plutôt que compensés par une direction théorique jugée parfaite. Dans le cas de Figanières, le relevé précisera les heures où chaque obstacle coupe le soleil et distinguera une ombre hivernale d’un masque permanent. À l’échelle de Figanières, il faut ensuite examiner les courbes d’usage du logement, si le compteur les rend disponibles, en retirant les périodes atypiques. Sur cette parcelle de Figanières, un foyer présent en journée, une résidence intermittente ou un local actif n’appellent pas le même dimensionnement.",
+    "budget": "À Figanières, la préparation financière a intérêt à tenir compte de les tranchées, la revue des ouvrages anciens et la manutention sur les chemins de coteau. Pour Figanières, un montant ramené à la seule puissance masque facilement les différences de support, de sécurité et de raccordement intérieur. Dans le cas de Figanières, trois offres sont plus lisibles si elles partagent le même calepinage, les mêmes limites et la même répartition des responsabilités. À l’échelle de Figanières, le maître d’ouvrage devrait faire détailler la gestion des tuiles cassées, l’étanchéité, les essais, les documents remis et le nettoyage du chantier. Sur cette parcelle de Figanières, une réserve pour défaut découvert après accès au toit risque de être prudente."
+  },
+  {
+    "name": "Gassin",
+    "slug": "gassin",
+    "insee": "83065",
+    "postalCodes": [
+      "83580"
+    ],
+    "population": 2687,
+    "coordinates": {
+      "longitude": 6.5876,
+      "latitude": 43.2385
+    },
+    "zone": "presqu’île de Saint-Tropez, entre village perché, plaine et littoral",
+    "related": [
+      "la-croix-valmer",
+      "saint-tropez",
+      "le-plan-de-la-tour"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83065",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Gassin possède un village perché dominant le golfe de Saint-Tropez.",
+      "La commune réunit espaces littoraux, agricoles et résidentiels.",
+      "Une occupation saisonnière peut décaler consommation et production."
+    ],
+    "angles": [
+      "Établir la courbe d’usage réelle avant de choisir la puissance.",
+      "Traiter les covisibilités depuis le village perché.",
+      "Vérifier accord collectif et parties communes en copropriété."
+    ],
+    "intro": "Préparer un opération solaire à Gassin suppose de lire le paysage construit avant de parler d’équipement. Pour Gassin, ici, un village haut très visible, des quartiers résidentiels, des espaces viticoles et des secteurs proches du golfe. Dans le cas de Gassin, les option retenue pertinents ne seront donc pas identiques dans le noyau ancien, un lotissement ou une parcelle isolée. À l’échelle de Gassin, l’analyse commence par les heures de demande électrique, se poursuit sur la support de pose et se termine par les règles attachées au terrain. Sur cette parcelle de Gassin, le cadre de presqu’île de Saint-Tropez, entre village perché, plaine et littoral apporte des points d’attention locaux, mais aucune conclusion automatique.",
+    "habitat": "Les formes d’habitat rencontrées à Gassin incluent des maisons anciennes, des villas paysagées, des copropriétés et des ouvrages aux usages saisonniers. Pour Gassin, elles demandent de séparer trois questions souvent mélangées : la solidité du support, l’étanchéité de la couverture et la place disponible. Dans le cas de Gassin, un grand pan encombré risque de être moins pratique qu’une emprise modeste mais régulière. À l’échelle de Gassin, la visite a intérêt à documenter les tuiles, les changements de pente, les sorties en support de pose et les zones fragiles. Sur cette parcelle de Gassin, elle a intérêt à en complément prévoir où passeront les câbles et où installer les matériels accessibles.",
+    "urbanisme": "Le jeu de documents administratif d’un opération à Gassin mérite une lecture localisée de la silhouette du village, les paysages littoraux, les secteurs agricoles et les autorisations propres aux ensembles collectifs. Pour Gassin, commencer par le cadastre contribue à de confirmer l’unité foncière et les ouvrages concernés. Dans le cas de Gassin, le Géoportail de l’urbanisme indique ensuite les documents à consulter, mais la date et l’opposabilité ont intérêt à être vérifiées. À l’échelle de Gassin, une photographie lointaine risque de être aussi utile qu’un gros plan lorsque la couverture participe au paysage du village. Sur cette parcelle de Gassin, enfin, Géorisques renseigne les aléas connus autour de l’adresse.",
+    "solarProfile": "Pour caractériser une support de pose à Gassin, l’attention se porte sur les pins parasols, les pentes, l’air marin et les variations de demande électrique entre saison active et périodes calmes. Pour Gassin, l’azimut et l’inclinaison ne racontent qu’une partie de l’histoire. Dans le cas de Gassin, la ventilation sous les modules, les obstacles proches et la répartition sur plusieurs pans influencent aussi le fonctionnement. À l’échelle de Gassin, une simulation sérieuse utilise des photos et mesures de site, puis teste les mêmes paramètres supposés de demande électrique pour chaque variante. Sur cette parcelle de Gassin, elle a intérêt à éviter de présenter une production future comme certaine.",
+    "budget": "Pour chiffrer à Gassin, il faut regarder au-delà des modules et intégrer les accès privés, la coordination de copropriété, les finitions résistantes au milieu marin et la discrétion recherchée. Pour Gassin, la solution la moins chère sur une brochure risque de devenir moins intéressante si elle suppose une support de pose non vérifiée ou un accès complexe. Dans le cas de Gassin, le proposition chiffrée a intérêt à séparer les opérations préalables, l’installation, les protections, la mise en service et l’entretien proposé. À l’échelle de Gassin, les exclusions sont aussi importantes que le total. Sur cette parcelle de Gassin, mettre en regard les entreprises sur un périmètre identique évite de confondre économie réelle et prestation manquante."
+  },
+  {
+    "name": "Bras",
+    "slug": "bras",
+    "insee": "83021",
+    "postalCodes": [
+      "83149"
+    ],
+    "population": 2637,
+    "coordinates": {
+      "longitude": 5.9558,
+      "latitude": 43.4723
+    },
+    "zone": "ouest de la Provence Verte, dans le bassin de l’Argens",
+    "related": [
+      "barjols",
+      "seillons-source-d-argens",
+      "le-val"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83021",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Bras appartient au territoire de la Provence Verte.",
+      "Le paysage communal mêle espaces agricoles et boisements.",
+      "Les bâtiments ruraux et résidentiels n’ont pas les mêmes contraintes structurelles."
+    ],
+    "angles": [
+      "Faire diagnostiquer toute charpente agricole avant de la privilégier.",
+      "Relever les ombres des lisières aux saisons défavorables.",
+      "Positionner les équipements hors des zones de ruissellement identifiées."
+    ],
+    "intro": "À l’échelle de Bras, le potentiel d’une couverture dépend surtout de sa situation précise. Pour Bras, la commune réunit un village entouré de terres agricoles, de bois et de quartiers résidentiels peu denses. Dans le cas de Bras, cette diversité oblige à s’assurer de l’direction réelle, les obstacles, la structure et la destination du ouvrage. À l’échelle de Bras, avant toute estimation, le maître d’ouvrage gagne à rassembler factures d’électricité, références cadastrales et projets futurs, comme une climatisation ou un véhicule. Sur cette parcelle de Bras, dans ouest de la Provence Verte, dans le bassin de l’Argens, l’environnement immédiat risque de compter davantage qu’un classement climatique général.",
+    "habitat": "Le option retenue du support à Bras se joue parmi des maisons de village, des villas, des hangars et des dépendances avec des états de couverture contrastés. Pour Bras, chaque catégorie appelle des vérifications différentes. Dans le cas de Bras, une couverture ancienne risque de nécessiter des réparations préalables; un ouvrage léger réclame une note sur sa capacité; une copropriété ajoute des parties communes et des décisions collectives. À l’échelle de Bras, même une villa récente n’exonère pas du contrôle des fixations, de l’étanchéité et des obstacles. Sur cette parcelle de Bras, le relevé a intérêt à inclure les dimensions utilisables, pas seulement la emprise cadastrale du ouvrage.",
+    "urbanisme": "À Bras, les précautions d’urbanisme concernent notamment les cours d’eau, les zones agricoles, les lisières forestières et les documents opposables à l’unité foncière. Pour Bras, il est imprudent d’affirmer qu’un opération est libre ou refusé sans connaître la parcelle, la zone et les servitudes. Dans le cas de Bras, le porteur de opération risque de préparer un jeu de documents avec plan de situation, plan de support de pose, teinte, implantation et vues depuis l’espace public. À l’échelle de Bras, cette base facilite une question précise à la mairie ou au service instructeur. Sur cette parcelle de Bras, les informations de Géorisques complètent le travail pour les accès, matériels au sol et mesures de chantier.",
+    "solarProfile": "Le paysage autour de Bras impose de regarder des secteurs ouverts autour des cultures, mais aussi des vallons et arbres susceptibles de couper les heures basses. Pour Bras, selon la saison, un obstacle bas sur l’horizon risque de peser davantage qu’un arbre proche au milieu de journée. Dans le cas de Bras, le diagnostic a intérêt à donc couvrir plusieurs moments de l’année et chaque pan candidat. À l’échelle de Bras, côté usages, la puissance pertinente dépend des appareils en service pendant les heures lumineuses, pas seulement du total facturé. Sur cette parcelle de Bras, programmer certains matériels risque de améliorer la concordance, mais cette possibilité a intérêt à être réaliste pour les occupants.",
+    "budget": "Le poste financier propre à Bras dépend notamment de la distance au tableau, le contrôle des charpentes rurales et l’organisation du chantier sur chemin non revêtu. Pour Bras, avant de solliciter des montant, mieux vaut arrêter un scénario de référence et une variante. Dans le cas de Bras, chaque consultation précisera emprise, ouvrage, accès, interventions de couverture connus et emplacement des matériels. À l’échelle de Bras, les réponses pourront alors détailler main-d’œuvre, matériels, protections, démarches et options. Sur cette parcelle de Bras, il est utile d’exiger une visite avant engagement définitif et de s’assurer de assurances et qualifications directement auprès des organismes concernés. Dans ce contexte propre à Bras, une projection économique prudente teste plusieurs paramètres supposés de demande électrique et de tarif."
+  },
+  {
+    "name": "Le Thoronet",
+    "slug": "le-thoronet",
+    "insee": "83136",
+    "postalCodes": [
+      "83340"
+    ],
+    "population": 2631,
+    "coordinates": {
+      "longitude": 6.2905,
+      "latitude": 43.4585
+    },
+    "zone": "centre Var, dans un paysage boisé de vallons proche de l’Argens",
+    "related": [
+      "flassans-sur-issole",
+      "carces",
+      "salernes"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83136",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Le Thoronet est associé à une abbaye cistercienne majeure.",
+      "La commune comprend plusieurs hameaux dans un territoire boisé.",
+      "Le relief de vallons rend toute estimation globale insuffisante."
+    ],
+    "angles": [
+      "Vérifier si la parcelle relève d’un périmètre patrimonial.",
+      "Mesurer les masques forestiers depuis la toiture exacte.",
+      "Comparer le coût du raccordement interne pour chaque bâtiment candidat."
+    ],
+    "intro": "Le solaire résidentiel ne se décide pas de la même manière partout dans Le Thoronet. Pour Le Thoronet, le territoire comprend un territoire étendu de hameaux et d’habitat diffus, connu pour son abbaye cistercienne. Dans le cas de Le Thoronet, cette mosaïque crée des supports de pose, des accès et des profils d’usage très contrastés. À l’échelle de Le Thoronet, une première analyse a intérêt à repérer les emprises disponibles, les masques durables et le chemin entre panneaux, onduleur éventuel et tableau. Sur cette parcelle de Le Thoronet, elle a intérêt à aussi replacer la demande électrique dans l’année, surtout lorsqu’un logement n’est pas occupé en permanence.",
+    "habitat": "À propos des supports de pose de Le Thoronet, il faut composer avec des maisons rurales, des villas dans les bois, des dépendances et des supports de pose éloignées les unes des autres. Pour Le Thoronet, la priorité est de connaître leur état avant de remplir chaque mètre carré disponible. Dans le cas de Le Thoronet, un couvreur ou un technicien qualifié risque de signaler une faiblesse, une réfection proche ou une fixation inadaptée au support. À l’échelle de Le Thoronet, les cheminées, antennes, arbres et différences de niveau ont intérêt à figurer sur le relevé.",
+    "urbanisme": "La préparation réglementaire à Le Thoronet a intérêt à croiser les abords patrimoniaux de l’abbaye selon le secteur, les zones naturelles, le feu de forêt et les accès. Pour Le Thoronet, le premier réflexe consiste à rechercher la parcelle sur les portails du cadastre et de l’urbanisme, puis à télécharger les pièces applicables. Dans le cas de Le Thoronet, les contraintes risquent de porter sur l’aspect, l’implantation, la visibilité ou la destination du ouvrage; leur formulation exacte compte. À l’échelle de Le Thoronet, un échange écrit avec l’autorité compétente est préférable à une assurance orale trop large. Sur cette parcelle de Le Thoronet, le rapport de risques de l’adresse a intérêt à en complément être conservé au jeu de documents.",
+    "solarProfile": "À Le Thoronet, une évaluation de ressource a intérêt à intégrer les chênes et pins, les vallons encaissés et les horizons qui changent rapidement d’un hameau à l’autre. Pour Le Thoronet, il convient de relever la course de l’horizon, de photographier la végétation et d’identifier les obstacles susceptibles d’évoluer. Dans le cas de Le Thoronet, les arbres ne risquent de pas être considérés comme supprimés sans droit ni décision du maître d’ouvrage. À l’échelle de Le Thoronet, après cette étape, les besoins électriques sont réparties par période et par usage afin de tester l’autoconsommation. Sur cette parcelle de Le Thoronet, le calcul a intérêt à mentionner ses informations d’entrée, ses pertes et ses limites.",
+    "budget": "À Le Thoronet, les écarts de proposition chiffrée risquent de provenir de la longueur des câbles, les chemins privés, l’élagage encadré et la protection d’une couverture ancienne. Pour Le Thoronet, ils ont intérêt à être visibles afin de ne pas choisir sur un total incomplet. Dans le cas de Le Thoronet, une grille de mise en regard risque de reprendre marque et référence, système de fixation, protections, accès, interventions de support de pose, monitoring, mise en service et service après-vente. À l’échelle de Le Thoronet, les modalités de paiement et conditions d’annulation méritent la même attention. Sur cette parcelle de Le Thoronet, si une rénovation est nécessaire, son coût a intérêt à rester séparé pour comprendre la dépense énergétique proprement dite."
+  },
+  {
+    "name": "Plan-d'Aups-Sainte-Baume",
+    "slug": "plan-d-aups-sainte-baume",
+    "insee": "83093",
+    "postalCodes": [
+      "83640"
+    ],
+    "population": 2527,
+    "coordinates": {
+      "longitude": 5.7472,
+      "latitude": 43.3336
+    },
+    "zone": "massif de la Sainte-Baume, sur un plateau d’altitude",
+    "related": [
+      "signes",
+      "seillons-source-d-argens",
+      "la-roquebrussanne"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83093",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Plan-d’Aups-Sainte-Baume se situe sur le plateau du massif de la Sainte-Baume.",
+      "La haute falaise et la forêt dominent le paysage communal.",
+      "Le climat d’altitude diffère nettement de celui du littoral varois."
+    ],
+    "angles": [
+      "Modéliser l’ombre saisonnière de la falaise.",
+      "Faire vérifier charges climatiques et fixation par un professionnel compétent.",
+      "Consulter les protections naturelles et paysagères de la parcelle."
+    ],
+    "intro": "Pour Plan-d'Aups-Sainte-Baume, la bonne échelle d’analyse reste la parcelle et son horizon. Pour Plan-d'Aups-Sainte-Baume, on observe un village de plateau au contact immédiat de la forêt et des hautes falaises calcaires. Dans le cas de Plan-d'Aups-Sainte-Baume, derrière ce constat se cachent des configurations électriques et architecturales très différentes. À l’échelle de Plan-d'Aups-Sainte-Baume, le opération mérite donc un relevé du toit, une lecture des besoins électriques et un examen des accès avant toute mise en regard commerciale. Sur cette parcelle de Plan-d'Aups-Sainte-Baume, le contexte de massif de la Sainte-Baume, sur un plateau d’altitude aide à identifier les risques d’ombre, de vent ou de visibilité à contrôler. Dans ce contexte propre à Plan-d'Aups-Sainte-Baume, il ne justifie aucune prévision automatique.",
+    "habitat": "L’habitat de Plan-d'Aups-Sainte-Baume offre des maisons adaptées à un climat intérieur, des chalets ou villas et des supports de pose exposées au vent et au froid. Pour Plan-d'Aups-Sainte-Baume, pour chacun, le diagnostic commence sous la support de pose autant que dessus : charpente visible, traces d’humidité, isolation, réparations et accès aux combles donnent des indices précieux. Dans le cas de Plan-d'Aups-Sainte-Baume, à l’extérieur, il faut mesurer les pans, localiser les obstacles et conserver les passages nécessaires. À l’échelle de Plan-d'Aups-Sainte-Baume, les matériels ne devraient pas condamner une noue, une sortie pratique ou une zone à reprendre prochainement. Sur cette parcelle de Plan-d'Aups-Sainte-Baume, quand plusieurs ouvrages existent, un tableau comparatif simple risque de noter exposition, structure, distance électrique et facilité d’entretien.",
+    "urbanisme": "Dans le cas de Plan-d'Aups-Sainte-Baume, le site naturel et spirituel de la Sainte-Baume, les espaces protégés, le feu de forêt et les prescriptions locales constituent des thèmes à s’assurer de avant de figer le dessin. Pour Plan-d'Aups-Sainte-Baume, une carte générale du territoire reste insuffisante : la référence cadastrale, le zonage et les servitudes donnent le cadre utile. Dans le cas de Plan-d'Aups-Sainte-Baume, le jeu de documents gagnera à montrer la support de pose entière, la disposition proposée et les vues depuis les espaces accessibles. À l’échelle de Plan-d'Aups-Sainte-Baume, lorsque le contexte patrimonial ou paysager est sensible, une implantation régulière et peu visible risque de être étudiée, sans présumer de l’avis final.",
+    "solarProfile": "Dans le secteur de Plan-d'Aups-Sainte-Baume, le diagnostic solaire se concentre sur l’ombre de la falaise selon la saison, l’altitude, le vent, le givre et les épisodes neigeux possibles. Pour Plan-d'Aups-Sainte-Baume, une mesure depuis le sol risque de manquer un relief ou surestimer un arbre; l’horizon a intérêt à être reconstitué depuis la emprise choisie. Dans le cas de Plan-d'Aups-Sainte-Baume, les pans sont ensuite comparés selon les plages horaires utiles au ouvrage. À l’échelle de Plan-d'Aups-Sainte-Baume, cette logique est importante lorsque la demande varie selon la saison ou l’occupation. Sur cette parcelle de Plan-d'Aups-Sainte-Baume, le jeu de documents devrait séparer informations météorologiques de référence, observations locales et paramètres supposés d’usage.",
+    "budget": "Dans le budget solaire de Plan-d'Aups-Sainte-Baume, il faut réserver une place à des fixations adaptées, un accès hivernal sûr, la structure de support de pose et une maintenance compatible avec le climat. Pour Plan-d'Aups-Sainte-Baume, l’objectif est d’obtenir un montant explicable, pas seulement bas. Dans le cas de Plan-d'Aups-Sainte-Baume, le document contractuel devrait détailler qui prépare l’accès, répare une tuile, réalise la liaison électrique, dépose les demandes et remet les attestations. À l’échelle de Plan-d'Aups-Sainte-Baume, les éventuelles prestations futures de maintenance ont intérêt à être décrites sans abonnement implicite. Sur cette parcelle de Plan-d'Aups-Sainte-Baume, pour mettre en regard, le maître d’ouvrage risque de neutraliser temporairement aides et gains annoncés, puis les réintroduire avec leur source et leur date."
+  },
+  {
+    "name": "Solliès-Ville",
+    "slug": "sollies-ville",
+    "insee": "83132",
+    "postalCodes": [
+      "83210"
+    ],
+    "population": 2504,
+    "coordinates": {
+      "longitude": 6.0232,
+      "latitude": 43.1804
+    },
+    "zone": "vallée du Gapeau, sur les hauteurs dominant Solliès-Pont",
+    "related": [
+      "le-revest-les-eaux",
+      "neoules",
+      "la-roquebrussanne"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83132",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://cadastre.data.gouv.fr/"
+    ],
+    "facts": [
+      "Solliès-Ville est implantée en hauteur au-dessus de la vallée du Gapeau.",
+      "Le village et ses coteaux sont visibles depuis la plaine.",
+      "Pente et relief conditionnent les heures utiles selon le quartier."
+    ],
+    "angles": [
+      "Reconstituer l’horizon depuis le pan réellement disponible.",
+      "Préparer des vues d’insertion depuis la vallée.",
+      "Détailler dans le devis accès, échafaudage et état des tuiles."
+    ],
+    "intro": "À Solliès-Ville, parler de photovoltaïque sans regarder le quartier conduirait vite à une réponse trop générale. Pour Solliès-Ville, la réalité locale associe un village perché et des quartiers en coteau tournés vers la plaine et les reliefs environnants. Dans le cas de Solliès-Ville, selon la position, l’horizon, le voisinage et l’occupation du logement changent sensiblement. À l’échelle de Solliès-Ville, l’évaluation initiale a intérêt à partir des besoins électriques, puis tester chaque pan et chaque ouvrage disponible. Sur cette parcelle de Solliès-Ville, dans cette partie de vallée du Gapeau, sur les hauteurs dominant Solliès-Pont, l’observation du relief et de la végétation complète les informations cartographiques.",
+    "habitat": "Dans la commune de Solliès-Ville, on rencontre des maisons anciennes, des villas sur pente et des supports de pose très visibles depuis la vallée. Pour Solliès-Ville, cette variété rend les solutions standard peu convaincantes. Dans le cas de Solliès-Ville, le calepinage a intérêt à suivre la géométrie réelle, éviter les parties fragiles et laisser une intervention possible sur la couverture. À l’échelle de Solliès-Ville, avant de retenir une dépendance, il convient d’en s’assurer de la destination, la charpente et la proximité du tableau. Sur cette parcelle de Solliès-Ville, avant de retenir la maison, il faut examiner l’âge du toit et les interventions déjà envisagés.",
+    "urbanisme": "Pour Solliès-Ville, l’analyse des règles a intérêt à partir de la silhouette du village, les vues depuis la plaine, le ruissellement de coteau et les secteurs boisés. Pour Solliès-Ville, il faut s’assurer de la parcelle sur le Géoportail de l’urbanisme et ne pas se contenter d’un extrait ancien transmis lors d’une vente. Dans le cas de Solliès-Ville, les prescriptions, annexes et servitudes évoluent; seule la version applicable au opération importe. À l’échelle de Solliès-Ville, des plans lisibles et des photomontages honnêtes aident à présenter l’effet réel sur la couverture. Sur cette parcelle de Solliès-Ville, le portail Géorisques apporte un second niveau d’information, utile pour concevoir accès et matériels.",
+    "solarProfile": "L’exposition d’un opération à Solliès-Ville dépend de les directions de pente, les masques du relief au sud ou à l’ouest et l’exposition au vent sur les crêtes. Pour Solliès-Ville, ces facteurs rendent indispensable un contrôle sur place, même lorsqu’une vue aérienne paraît favorable. Dans le cas de Solliès-Ville, le technicien a intérêt à repérer les masques, mesurer les emprises et noter les zones chaudes ou très ventilées. À l’échelle de Solliès-Ville, ensuite, la courbe électrique du ouvrage sert à tester différentes tailles et, si nécessaire, plusieurs directions. Sur cette parcelle de Solliès-Ville, les économies ne ont intérêt à pas être déduites d’un tarif figé sur une longue durée.",
+    "budget": "La réalité de chantier à Solliès-Ville comprend l’échafaudage sur terrain déclive, les accès étroits et la reprise éventuelle d’une couverture traditionnelle. Pour Solliès-Ville, ces éléments méritent une visite contradictoire avant la signature, car une photographie aérienne ne les chiffre pas. Dans le cas de Solliès-Ville, le proposition chiffrée final distinguera fournitures, pose, sécurité, électricité, démarches, adaptation du support et prestations exclues. À l’échelle de Solliès-Ville, il précisera aussi le traitement d’un imprévu de couverture et les conditions d’intervention après réception. Sur cette parcelle de Solliès-Ville, les comparaisons économiques ont intérêt à employer la même durée, le même profil de demande électrique et des tarifs clairement datés."
+  }
+]

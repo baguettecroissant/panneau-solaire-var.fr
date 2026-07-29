@@ -1,0 +1,4 @@
+---
+import Base from '../../layouts/Base.astro';import {GUIDES} from '../../data/site.js';
+---
+<Base title="Guides photovoltaïques dans le Var" description="Guides pratiques sur le prix, l'autoconsommation, les batteries, les aides et le choix d'un installateur dans le Var."><section class="local-hero"><div class="container"><p class="breadcrumbs"><a href="/">Accueil</a> / Guides</p><h1>Guides solaires du Var</h1><p class="lead">Des repères pratiques, datés et prudents pour préparer votre projet.</p></div></section><section class="section"><div class="container grid grid-3">{GUIDES.map(g=><article class="card"><span class="pill">Guide 2026</span><h2>{g.title}</h2><p>{g.description}</p><a class="button" href={`/guides/${g.slug}`}>Lire</a></article>)}</div></section></Base>

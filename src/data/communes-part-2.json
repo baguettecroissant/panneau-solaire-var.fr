@@ -1,0 +1,1206 @@
+[
+  {
+    "name": "Puget-sur-Argens",
+    "slug": "puget-sur-argens",
+    "insee": "83099",
+    "postalCodes": [
+      "83480"
+    ],
+    "population": 8602,
+    "coordinates": [
+      6.6861,
+      43.4712
+    ],
+    "zone": "Plaine de l’Argens et bassin de Fréjus",
+    "related": [
+      "fayence",
+      "les-arcs",
+      "montauroux"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83099?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83099-puget-sur-argens",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Puget-sur-Argens est 83099 et la commune utilise le code postal 83480.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 8 602 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.4712 de latitude et 6.6861 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Puget-sur-Argens les masques liés à la relation au fleuve, les horizons montagneux et les grandes toitures commerciales, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83099.",
+      "Construire à Puget-sur-Argens le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Pour cadrer un projet à Puget-sur-Argens, il faut partir du territoire réel : la basse vallée de l’Argens entre reliefs des Maures et bassin fréjusien. Cette géographie produit des toitures et des contraintes très différentes selon le quartier à Puget-sur-Argens. Entre centre, extensions et secteurs plus ouverts, les masques et les formes urbaines changent rapidement à Puget-sur-Argens. Le propriétaire dispose alors d’une base concrète pour interroger les entreprises à Puget-sur-Argens. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à Puget-sur-Argens. En revanche, ces repères permettent d’identifier les bons interlocuteurs et de comparer des propositions portant sur un périmètre identique à Puget-sur-Argens.",
+      "habitat": "Le bâti local réunit un noyau villageois, des quartiers pavillonnaires et des secteurs d’activité proches des grands axes. Chaque catégorie appelle un relevé distinct de la charpente, de la couverture et des équipements en toiture à Puget-sur-Argens. Cheminées, fenêtres de toit, antennes, terrasses techniques et reculs de sécurité fragmentent l’espace à Puget-sur-Argens. Les ombres de cheminées ou d’arbres doivent être suivies au fil des saisons à Puget-sur-Argens. Les volumes anciens peuvent présenter des géométries irrégulières ; les constructions récentes ne dispensent pas du contrôle documentaire à Puget-sur-Argens. Le choix se fait alors sur des éléments observables plutôt que sur une capacité théorique calculée trop tôt à Puget-sur-Argens.",
+      "urbanisme": "L’instruction d’un dossier doit intégrer la relation au fleuve, les horizons montagneux et les grandes toitures commerciales. Le document applicable et les servitudes doivent être consultés pour l’adresse exacte sur le Géoportail de l’urbanisme ou auprès de la commune à Puget-sur-Argens. Le zonage, les servitudes et les éventuels périmètres de protection sont donc à vérifier sur des sources à jour à Puget-sur-Argens. Une insertion sobre peut comparer plusieurs positions sur le toit à Puget-sur-Argens. Les contraintes de sécurité du chantier relèvent d’une autre analyse à Puget-sur-Argens. Les délais doivent être intégrés au planning sans annoncer d’issue à l’avance à Puget-sur-Argens.",
+      "solarProfile": "Le profil solaire ne se résume pas à une orientation : la relation au fleuve, les horizons montagneux et les grandes toitures commerciales peuvent changer le résultat. Un relevé d’horizon sur le toit permet de distinguer une ombre brève d’un masque durable à Puget-sur-Argens. Une photographie panoramique, la hauteur des obstacles et la géométrie des pans permettent de construire des hypothèses transparentes à Puget-sur-Argens. Une estimation issue de PVGIS reste un outil de prévision, pas une mesure future à Puget-sur-Argens. Les chiffres transmis au propriétaire devraient être accompagnés de leurs sources et marges d’incertitude à Puget-sur-Argens. Aucun profil municipal ne peut annoncer la production d’une adresse ; il peut seulement orienter les contrôles qui rendent l’estimation défendable à Puget-sur-Argens.",
+      "budget": "À Puget-sur-Argens, un budget crédible doit refléter la relation au fleuve, les horizons montagneux et les grandes toitures commerciales. Le devis devrait séparer matériel, pose, accès, travaux de toiture, adaptation électrique et démarches incluses à Puget-sur-Argens. Les écarts peuvent venir d’un cheminement plus long ou d’une préparation de couverture, pas seulement du choix des modules à Puget-sur-Argens. Un calendrier réaliste réserve du temps aux autorisations et au raccordement à Puget-sur-Argens. Le calcul économique utilisera des hypothèses datées de consommation et de contrat, avec un scénario prudent à Puget-sur-Argens. Une rentabilité annoncée sans hypothèses détaillées n’est pas exploitable à Puget-sur-Argens."
+    }
+  },
+  {
+    "name": "Bormes-les-Mimosas",
+    "slug": "bormes-les-mimosas",
+    "insee": "83019",
+    "postalCodes": [
+      "83230"
+    ],
+    "population": 8545,
+    "coordinates": [
+      6.3615,
+      43.1575
+    ],
+    "zone": "Littoral et massif des Maures",
+    "related": [
+      "le-lavandou",
+      "cavalaire-sur-mer",
+      "pierrefeu-du-var"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83019?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83019-bormes-les-mimosas",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Bormes-les-Mimosas est 83019 et la commune utilise le code postal 83230.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 8 545 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.1575 de latitude et 6.3615 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Bormes-les-Mimosas les masques liés à la visibilité depuis le vieux bourg, l’ombrage boisé et l’exposition marine, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83019.",
+      "Construire à Bormes-les-Mimosas le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "À Bormes-les-Mimosas, une étude sérieuse commence par la lecture du paysage local : le versant méridional du massif des Maures jusqu’au littoral. Le territoire ne peut pas être réduit à une moyenne d’ensoleillement à Bormes-les-Mimosas. L’objectif n’est pas d’annoncer une production abstraite, mais de hiérarchiser les vérifications : état du toit, ombres annuelles, capacité électrique et règles attachées à la parcelle à Bormes-les-Mimosas. Il convient de relever la forme du toit, les équipements déjà présents et les périodes de consommation à Bormes-les-Mimosas. Aucune estimation sérieuse ne peut être déduite de la population ou du code postal à Bormes-les-Mimosas. Cette méthode privilégie les décisions vérifiables et laisse de côté les chiffres commerciaux impossibles à confirmer sans étude d’adresse à Bormes-les-Mimosas.",
+      "habitat": "Le parc immobilier de Bormes-les-Mimosas combine un village perché, des hameaux, des villas en pente et des quartiers côtiers. La surface visible sur une vue aérienne n’est pas nécessairement exploitable à Bormes-les-Mimosas. Il faut accéder aux combles lorsque cela est possible, identifier le type de couverture et vérifier la tenue du support avec le professionnel compétent à Bormes-les-Mimosas. Les bâtiments entourés de jardins demandent un relevé des arbres sans présumer qu’ils seront taillés à Bormes-les-Mimosas. Si plusieurs bâtiments occupent la parcelle, leur consommation et leur statut doivent être distingués à Bormes-les-Mimosas. Où se situent les protections électriques et les passages nécessaires à l’entretien? à Bormes-les-Mimosas",
+      "urbanisme": "Sur le plan réglementaire, la visibilité depuis le vieux bourg, l’ombrage boisé et l’exposition marine imposent une lecture située. Une parcelle peut relever de prescriptions qui ne se lisent pas à l’échelle communale à Bormes-les-Mimosas. Ni l’ancienneté d’une maison ni la présence de panneaux voisins ne prouvent qu’un projet identique sera accepté à Bormes-les-Mimosas. Un photomontage honnête, pris depuis les espaces pertinents, aide à expliquer la proposition à Bormes-les-Mimosas. Présenter une implantation cohérente et ses alternatives rend l’échange plus constructif à Bormes-les-Mimosas. Si le bâtiment appartient à une copropriété ou à plusieurs propriétaires, l’autorisation privée doit aussi être traitée indépendamment de l’accord administratif à Bormes-les-Mimosas.",
+      "solarProfile": "À Bormes-les-Mimosas, la visibilité depuis le vieux bourg, l’ombrage boisé et l’exposition marine méritent autant d’attention que la surface disponible. La simulation commence après les mesures, non avant à Bormes-les-Mimosas. Le meilleur pan n’est pas forcément celui qui paraît le plus grand depuis la rue : obstacles, pente, accès et ombre annuelle peuvent inverser le classement à Bormes-les-Mimosas. Une modélisation peut comparer orientations ou inclinaisons, mais elle ne valide ni la structure ni l’étanchéité à Bormes-les-Mimosas. Si plusieurs scénarios sont proposés, leurs hypothèses doivent rester identiques pour être comparables à Bormes-les-Mimosas. Les valeurs issues d’un logiciel doivent rester rattachées à une version, des paramètres et une adresse, afin que le propriétaire puisse comprendre les écarts entre offres à Bormes-les-Mimosas.",
+      "budget": "Le chiffrage gagne à isoler les conséquences de la visibilité depuis le vieux bourg, l’ombrage boisé et l’exposition marine. Une comparaison utile aligne puissance proposée, équipements, protections, échafaudage, raccordement et remise en état à Bormes-les-Mimosas. Le chiffrage mentionnera notamment les moyens d’accès, les renforcements confirmés, les protections électriques et la gestion des équipements déposés à Bormes-les-Mimosas. Les variantes peuvent alors porter sur l’implantation ou le dimensionnement plutôt que sur des omissions à Bormes-les-Mimosas. Les offres seront comparées toutes taxes et prestations comprises, en signalant les réserves à Bormes-les-Mimosas. Cette présentation évite de confondre remise commerciale, soutien public et économie projetée à Bormes-les-Mimosas."
+    }
+  },
+  {
+    "name": "Bandol",
+    "slug": "bandol",
+    "insee": "83009",
+    "postalCodes": [
+      "83150"
+    ],
+    "population": 8267,
+    "coordinates": [
+      5.7488,
+      43.147
+    ],
+    "zone": "Littoral ouest varois",
+    "related": [
+      "la-cadiere-d-azur",
+      "le-castellet",
+      "saint-mandrier-sur-mer"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83009?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83009-bandol",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Bandol est 83009 et la commune utilise le code postal 83150.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 8 267 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.1470 de latitude et 5.7488 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Bandol les masques liés à les masques entre bâtiments, le vent marin et l’intégration sur des toits très visibles, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83009.",
+      "Construire à Bandol le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Le contexte de Bandol se comprend d’abord par une baie littorale resserrée par des coteaux urbanisés. Cette implantation explique pourquoi deux adresses proches peuvent appeler des solutions différentes à Bandol. Une maison dégagée, une copropriété et un local professionnel ne se traitent ni avec le même calendrier ni avec les mêmes responsabilités à Bandol. Elle doit être complétée par l’adresse exacte, les plans disponibles, des vues de toiture et le profil de consommation à Bandol. Il relie ensuite ces constats aux besoins du logement ou de l’activité à Bandol. Elle rend aussi visibles les sujets qui nécessitent l’avis d’un couvreur, d’un électricien, du service urbanisme ou du gestionnaire de réseau à Bandol.",
+      "habitat": "À Bandol, les supports possibles vont de des copropriétés proches du centre, des villas et des maisons installées sur les pentes. Cette variété interdit de dimensionner à partir d’une photographie de façade à Bandol. La réfection éventuelle du toit doit être envisagée avant la pose, afin d’éviter une dépose prématurée des équipements à Bandol. Il est également utile de photographier le tableau, le compteur et le parcours probable des câbles avant consultation à Bandol. Qui détient la toiture et quels usages fonctionnent aux heures de production? à Bandol Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à Bandol.",
+      "urbanisme": "Le premier filtre d’urbanisme concerne les masques entre bâtiments, le vent marin et l’intégration sur des toits très visibles. La bonne pratique consiste à identifier la parcelle, télécharger les pièces opposables et demander confirmation de la procédure à Bandol. Les prescriptions d’aspect peuvent orienter la trame, la couleur, la visibilité ou l’emplacement, mais elles doivent être lues et non supposées à Bandol. Une toiture peu visible n’est pas automatiquement libre de prescriptions ; inversement, un contexte patrimonial n’interdit pas par principe tout équipement à Bandol. Il est prudent de conserver la référence des pages consultées et la date à Bandol. Cette méthode réduit les allers-retours tout en respectant le rôle de chaque interlocuteur à Bandol.",
+      "solarProfile": "L’évaluation énergétique doit mettre en regard les masques entre bâtiments, le vent marin et l’intégration sur des toits très visibles. Il convient de tester au moins une implantation principale et une variante plus compacte à Bandol. Les parties de toit sont ensuite classées selon leur accès, leur continuité et leur proximité du point électrique à Bandol. Le plan électrique vérifie ensuite où raccorder et protéger l’installation à Bandol. Ce diagnostic peut conduire à préférer une surface plus petite mais mieux dégagée à Bandol. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à Bandol.",
+      "budget": "Comparer des devis suppose de faire préciser le traitement de les masques entre bâtiments, le vent marin et l’intégration sur des toits très visibles. Il faut distinguer les dépenses indispensables des options de confort ou d’évolution à Bandol. Une toiture à reprendre, une tranchée ou une mise à niveau électrique doivent apparaître séparément à Bandol. Sur une copropriété, études et décisions collectives peuvent modifier le calendrier à Bandol. Les éventuels mécanismes d’aide sont traités à part, après vérification officielle à Bandol. Les conditions de paiement suivent enfin des étapes contrôlables du projet à Bandol."
+    }
+  },
+  {
+    "name": "Cavalaire-sur-Mer",
+    "slug": "cavalaire-sur-mer",
+    "insee": "83036",
+    "postalCodes": [
+      "83240"
+    ],
+    "population": 8121,
+    "coordinates": [
+      6.5215,
+      43.1797
+    ],
+    "zone": "Golfe de Saint-Tropez et corniche des Maures",
+    "related": [
+      "le-lavandou",
+      "grimaud",
+      "bormes-les-mimosas"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83036?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83036-cavalaire-sur-mer",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Cavalaire-sur-Mer est 83036 et la commune utilise le code postal 83240.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 8 121 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.1797 de latitude et 6.5215 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Cavalaire-sur-Mer les masques liés à la salinité, les pentes de toiture et les ombres portées par le relief ou les pins, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83036.",
+      "Construire à Cavalaire-sur-Mer le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Avant de parler de panneaux à Cavalaire-sur-Mer, le bon point de départ reste la baie de Cavalaire, au pied des premiers reliefs des Maures. Le paysage local oriente les choix sans fournir de réponse automatique à Cavalaire-sur-Mer. L’analyse communale sert surtout à ne pas oublier un enjeu local avant la visite à Cavalaire-sur-Mer. Un diagnostic prudent observe le toit à plusieurs heures, note les obstacles et vérifie l’état du support à Cavalaire-sur-Mer. Cette discipline aide à demander des variantes comparables plutôt qu’une solution standard à Cavalaire-sur-Mer. Un projet utile commence ainsi par une carte, des photographies datées et l’observation des usages électriques du bâtiment à Cavalaire-sur-Mer.",
+      "habitat": "L’habitat observable à l’échelle communale associe un front urbain côtier, des résidences collectives et des villas remontant sur les coteaux. Un inventaire utile sépare couverture, structure, étanchéité, réseau électrique et usages à Cavalaire-sur-Mer. Le mode de fixation, les charges, l’étanchéité et la circulation future doivent être explicités à Cavalaire-sur-Mer. Une rénovation est-elle prévue ? à Cavalaire-sur-Mer Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à Cavalaire-sur-Mer. L’âge apparent ne suffit pas : seuls les documents disponibles et une inspection compétente permettent de qualifier le support à Cavalaire-sur-Mer.",
+      "urbanisme": "À Cavalaire-sur-Mer, la préparation administrative gagne à examiner la salinité, les pentes de toiture et les ombres portées par le relief ou les pins. Avant devis définitif, le porteur de projet devrait relever le zonage et les servitudes attachés à son unité foncière à Cavalaire-sur-Mer. La demande doit correspondre au bâtiment réel et à la solution envisagée à Cavalaire-sur-Mer. Les cartes nationales sont précieuses pour repérer un enjeu, mais seule la lecture du dossier applicable permet de le qualifier à Cavalaire-sur-Mer. Les données de risques servent à anticiper l’accès et les protections, non à déclarer une toiture apte à Cavalaire-sur-Mer. Mieux vaut obtenir une position écrite avant de commander du matériel ou de figer le calendrier à Cavalaire-sur-Mer.",
+      "solarProfile": "Le diagnostic de toiture commence par la salinité, les pentes de toiture et les ombres portées par le relief ou les pins. Le contrôle des ombres doit couvrir les périodes où le soleil est plus bas, et pas seulement une visite estivale à Cavalaire-sur-Mer. Les données climatiques servent à simuler, tandis que la visite révèle les obstacles absents du modèle à Cavalaire-sur-Mer. Le profil de consommation indique si un usage diurne est régulier, occasionnel ou surtout estival à Cavalaire-sur-Mer. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à Cavalaire-sur-Mer. La décision compare plusieurs implantations en tenant compte de la maintenance, de la sécurité et des équipements déjà présents à Cavalaire-sur-Mer.",
+      "budget": "Le coût final dépend moins d’un tarif communal que de la salinité, les pentes de toiture et les ombres portées par le relief ou les pins. Demander un tableau poste par poste permet d’identifier ce qui reste à la charge du propriétaire à Cavalaire-sur-Mer. Sur un bâtiment professionnel, les interruptions d’activité et procédures de sécurité méritent une ligne spécifique à Cavalaire-sur-Mer. Il faut aussi préciser qui réalise les démarches, qui coordonne le raccordement et quels documents seront remis à Cavalaire-sur-Mer. Il convient de vérifier la qualification et l’assurance de l’entreprise pour les travaux concernés, sans se fier à une simple mention publicitaire à Cavalaire-sur-Mer. Garanties, maintenance et responsabilités doivent être lues avant signature à Cavalaire-sur-Mer."
+    }
+  },
+  {
+    "name": "Les Arcs",
+    "slug": "les-arcs",
+    "insee": "83004",
+    "postalCodes": [
+      "83460"
+    ],
+    "population": 8109,
+    "coordinates": [
+      6.4862,
+      43.4533
+    ],
+    "zone": "Dracénie et vallée de l’Argens",
+    "related": [
+      "trans-en-provence",
+      "le-cannet-des-maures",
+      "flayosc"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83004?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83004-les-arcs",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Les Arcs est 83004 et la commune utilise le code postal 83460.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 8 109 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.4533 de latitude et 6.4862 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Les Arcs les masques liés à la covisibilité du village, les zones basses et les différences de gabarit entre bâtiments, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83004.",
+      "Construire à Les Arcs le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Les Arcs présente un cadre précis : la vallée de l’Argens, sous un centre ancien établi en hauteur. Ce cadre mêle plusieurs réalités bâties, parfois à faible distance à Les Arcs. Les différences de pente, d’altitude relative, de végétation et de densité bâtie modifient la conception à Les Arcs. Elle sépare les éléments certains, comme l’identité administrative, des hypothèses sur l’ombre ou la consommation à Les Arcs. Les données administratives confirment l’identité du lieu, tandis que le relevé sur place éclaire la faisabilité technique à Les Arcs. La décision finale doit rester fondée sur une toiture mesurée, un horizon observé et des documents réglementaires consultés dans leur version applicable à Les Arcs.",
+      "habitat": "Les situations de toiture reflètent un bourg historique, des extensions pavillonnaires et des espaces économiques dans la plaine. Les contraintes ne sont pas les mêmes sur une petite tuile, une toiture-terrasse ou un grand rampant à Les Arcs. Quel est l’âge de la couverture ? à Les Arcs Pour les grandes toitures, les zones non porteuses et les dispositifs de sécurité sont à cartographier à Les Arcs. Pour un bâtiment d’activité, il faut localiser lanterneaux, zones fragiles et cheminements de maintenance à Les Arcs. Dans les résidences permanentes, les usages diurnes peuvent être décrits à partir de factures, sans extrapolation à Les Arcs.",
+      "urbanisme": "Le contexte invite à vérifier la covisibilité du village, les zones basses et les différences de gabarit entre bâtiments avant d’arrêter le dessin. Le Géoportail de l’urbanisme fournit un point d’entrée, à compléter par les indications de la mairie lorsque le dossier publié ne suffit pas à Les Arcs. Elle porte sur la zone, les règles d’aspect, les servitudes et les risques pouvant affecter l’organisation des travaux à Les Arcs. Les règles peuvent varier entre centre, hameaux et extensions ; aucune conclusion ne doit être transposée d’un quartier à l’autre à Les Arcs. Les risques recensés par l’État complètent cette lecture sans remplacer les prescriptions locales à Les Arcs.",
+      "solarProfile": "Dans ce secteur, la covisibilité du village, les zones basses et les différences de gabarit entre bâtiments structurent le scénario photovoltaïque. La méthode la plus robuste relie trois jeux d’informations : géométrie du toit, horizon environnant et courbe des besoins à Les Arcs. Elle teste la disposition des modules sans condamner les accès de toiture à Les Arcs. La ventilation sous les modules et la tenue des composants aux conditions locales font partie de la conception à Les Arcs. Les pertes retenues doivent rester explicites à Les Arcs. Demander au devis les hypothèses de calcul, le plan des chaînes et le traitement des zones ombragées facilite une comparaison technique sérieuse à Les Arcs.",
+      "budget": "Pour budgéter sans raccourci, il faut documenter la covisibilité du village, les zones basses et les différences de gabarit entre bâtiments. Le budget doit couvrir la vie pratique du chantier : accès, protection des occupants, manutention, nettoyage et réception documentaire à Les Arcs. Chacune doit chiffrer la même implantation, les mêmes travaux préparatoires et le même niveau de finition à Les Arcs. Les hypothèses de consommation employées dans le bilan financier seront annexées à Les Arcs. Il est prudent de garder une réserve pour les travaux révélés par la visite, sans inventer un pourcentage standard à Les Arcs. Les dispositifs publics doivent être contrôlés sur une source officielle et à la date de décision, sans les intégrer comme acquis dans le financement à Les Arcs."
+    }
+  },
+  {
+    "name": "Montauroux",
+    "slug": "montauroux",
+    "insee": "83081",
+    "postalCodes": [
+      "83440"
+    ],
+    "population": 7183,
+    "coordinates": [
+      6.7993,
+      43.5936
+    ],
+    "zone": "Pays de Fayence",
+    "related": [
+      "fayence",
+      "puget-sur-argens",
+      "trans-en-provence"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83081?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83081-montauroux",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Montauroux est 83081 et la commune utilise le code postal 83440.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 7 183 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.5936 de latitude et 6.7993 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Montauroux les masques liés à les horizons irréguliers, les pins proches et les accès parfois pentus, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83081.",
+      "Construire à Montauroux le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Dans la commune de Montauroux, le projet doit composer avec le Pays de Fayence, entre coteaux, plateaux habités et abords du lac de Saint-Cassien. La commune offre donc un contexte, pas un rendement garanti à Montauroux. L’approche pertinente croise cartographie, visite et documents du propriétaire à Montauroux. Le profil communal sert à préparer les questions, jamais à conclure pour une parcelle à Montauroux. La décision finale doit rester fondée sur une toiture mesurée, un horizon observé et des documents réglementaires consultés dans leur version applicable à Montauroux. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Montauroux.",
+      "habitat": "La morphologie bâtie de Montauroux rassemble un village ancien, des lotissements diffus et des maisons entourées d’une végétation souvent haute et appelle un questionnaire propre au bâtiment. Ce mélange de formes bâties demande un questionnaire précis à Montauroux. Les secteurs diffus peuvent ajouter une longueur de câble ou un accès complexe ; les rues plus serrées peuvent imposer une logistique différente à Montauroux. Sur un collectif, l’accès, les parties communes et la décision de copropriété s’ajoutent au diagnostic à Montauroux. Dans les logements occupés une partie de l’année, le profil électrique mérite une attention particulière à Montauroux. Pour les locaux professionnels, horaires d’activité, sécurité d’accès et continuité d’exploitation entrent dans le cahier des charges à Montauroux.",
+      "urbanisme": "La faisabilité formelle dépend notamment de les horizons irréguliers, les pins proches et les accès parfois pentus. La vérification réglementaire précède utilement la signature à Montauroux. Le service urbanisme pourra alors répondre sur une proposition concrète plutôt que sur une question générale à Montauroux. Il faut décrire l’aspect prévu, la position des panneaux et leur visibilité dans le dossier adapté à Montauroux. En cas de doute, un échange préalable avec le service instructeur évite de transformer une hypothèse en règle à Montauroux. Conserver les réponses et versions consultées facilite le suivi du dossier à Montauroux.",
+      "solarProfile": "Pour estimer le potentiel sans le surpromettre, observons les horizons irréguliers, les pins proches et les accès parfois pentus. Une étude utile documente les masques proches et lointains, puis explique comment ils sont intégrés au calcul à Montauroux. Dans un environnement contrasté, la mesure de l’horizon évite les raccourcis fondés sur une orientation théorique à Montauroux. PVGIS peut fournir un scénario de référence, à condition de saisir la position et les paramètres du projet à Montauroux. Des usages saisonniers peuvent déplacer l’intérêt d’une configuration sans garantir sa rentabilité à Montauroux. L’autoconsommation s’analyse à partir des factures et, si disponible, d’une courbe de charge, en séparant clairement les usages existants des projets d’équipement à Montauroux.",
+      "budget": "La bonne enveloppe se construit après avoir qualifié les horizons irréguliers, les pins proches et les accès parfois pentus. Une enveloppe fiable vient d’un diagnostic partagé par les entreprises consultées à Montauroux. Pour les grandes surfaces, l’étude structurelle ou les dispositifs de circulation peuvent constituer des postes autonomes à Montauroux. Les aides éventuelles, règles fiscales ou conditions de vente peuvent évoluer : elles doivent être vérifiées au moment du projet sur les portails publics compétents à Montauroux. Le propriétaire peut demander une variante avec et sans travaux annexes pour comprendre les arbitrages à Montauroux. Comparer aussi les exclusions, les assurances et le service après-vente évite qu’un montant initialement bas masque un périmètre incomplet à Montauroux."
+    }
+  },
+  {
+    "name": "Trans-en-Provence",
+    "slug": "trans-en-provence",
+    "insee": "83141",
+    "postalCodes": [
+      "83720"
+    ],
+    "population": 6905,
+    "coordinates": [
+      6.4869,
+      43.5025
+    ],
+    "zone": "Dracénie et vallée de la Nartuby",
+    "related": [
+      "les-arcs",
+      "flayosc",
+      "puget-sur-argens"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83141?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83141-trans-en-provence",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Trans-en-Provence est 83141 et la commune utilise le code postal 83720.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 6 905 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.5025 de latitude et 6.4869 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Trans-en-Provence les masques liés à la topographie de vallée, les ruissellements et la présence du bâti ancien, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83141.",
+      "Construire à Trans-en-Provence le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "La diversité de Trans-en-Provence tient à le couloir de la Nartuby à proximité immédiate de Draguignan. Le point important est la variété des situations à l’intérieur du même code communal à Trans-en-Provence. Une visite doit donc distinguer relief, végétation, accès et voisinage immédiat à Trans-en-Provence. Ce portrait aide à organiser un premier rendez-vous : repérer le bâtiment, comprendre son occupation, relever les obstacles et identifier les démarches à prévoir à Trans-en-Provence. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Trans-en-Provence. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à Trans-en-Provence.",
+      "habitat": "Pour le résidentiel comme pour l’activité, on rencontre un village compact, des quartiers résidentiels en hauteur et des activités dans les secteurs plus ouverts. La première visite doit produire un dossier simple : mesures, photos, nature de couverture, état visible, obstacles et cheminement électrique à Trans-en-Provence. Sur une maison, combles, ventilation et tableau électrique sont déterminants à Trans-en-Provence. Le relevé doit aussi noter les pièces de couverture à reprendre et la façon d’acheminer les câbles sans dégrader l’enveloppe à Trans-en-Provence. En copropriété, le statut du toit et les consommations communes conditionnent la discussion à Trans-en-Provence. Cette lecture du bâti donne des devis plus comparables et limite les oublis de chantier à Trans-en-Provence.",
+      "urbanisme": "Pour éviter une conception déconnectée du site, il faut regarder la topographie de vallée, les ruissellements et la présence du bâti ancien. La préparation gagne à réunir plan cadastral, vues du toit, coupe éventuelle et notice claire à Trans-en-Provence. La présence d’un centre ancien ne permet pas de déduire une règle uniforme à Trans-en-Provence. Le plan de toiture doit montrer les équipements existants, l’alignement proposé et les parties visibles à Trans-en-Provence. Les informations de Géorisques signalent aussi les sujets à approfondir pour le chantier, notamment accès ou ruissellement, sans constituer une étude structurelle à Trans-en-Provence. Cette séparation entre autorisation, technique et prévention évite des conclusions trop rapides à Trans-en-Provence.",
+      "solarProfile": "La qualité du projet dépend ici d’un examen de la topographie de vallée, les ruissellements et la présence du bâti ancien. Le potentiel se vérifie par étapes : lever de toiture, relevé des obstacles, scénario PVGIS, contrôle électrique et confrontation aux usages à Trans-en-Provence. L’orientation et l’inclinaison doivent ensuite être croisées avec les consommations horaires, pas seulement avec une production annuelle simulée à Trans-en-Provence. Le choix de puissance doit aussi regarder ce qui est consommé lorsque le soleil est disponible à Trans-en-Provence. Elle doit mentionner ses paramètres à Trans-en-Provence. Cette transparence vaut davantage qu’une promesse de résultat attachée à la commune à Trans-en-Provence.",
+      "budget": "À Trans-en-Provence, la topographie de vallée, les ruissellements et la présence du bâti ancien peuvent déplacer l’équilibre du devis. Le devis détaillé doit faire apparaître les contraintes de levage, la sécurisation, les reprises de couverture et le parcours électrique à Trans-en-Provence. Une option ne se compare correctement que si son périmètre est explicite à Trans-en-Provence. Aucun prix moyen communal ne remplace cette décomposition à Trans-en-Provence. Les économies futures ne doivent pas être présentées comme certaines : elles dépendent des usages, du contrat et du fonctionnement réel à Trans-en-Provence. Pour les subventions ou primes, seule l’éligibilité confirmée par les organismes compétents peut être retenue, jamais une annonce commerciale non vérifiée à Trans-en-Provence."
+    }
+  },
+  {
+    "name": "Le Lavandou",
+    "slug": "le-lavandou",
+    "insee": "83070",
+    "postalCodes": [
+      "83980"
+    ],
+    "population": 6646,
+    "coordinates": [
+      6.4015,
+      43.1669
+    ],
+    "zone": "Corniche des Maures",
+    "related": [
+      "bormes-les-mimosas",
+      "cavalaire-sur-mer",
+      "grimaud"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83070?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83070-le-lavandou",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Le Lavandou est 83070 et la commune utilise le code postal 83980.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 6 646 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.1669 de latitude et 6.4015 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Le Lavandou les masques liés à l’air salin, les vents, les ombres du relief et la forte visibilité depuis la mer, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83070.",
+      "Construire à Le Lavandou le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Pour cadrer un projet à Le Lavandou, il faut partir du territoire réel : une étroite bande littorale adossée au massif des Maures. Cette géographie produit des toitures et des contraintes très différentes selon le quartier à Le Lavandou. L’objectif n’est pas d’annoncer une production abstraite, mais de hiérarchiser les vérifications : état du toit, ombres annuelles, capacité électrique et règles attachées à la parcelle à Le Lavandou. Elle doit être complétée par l’adresse exacte, les plans disponibles, des vues de toiture et le profil de consommation à Le Lavandou. Cette discipline aide à demander des variantes comparables plutôt qu’une solution standard à Le Lavandou.",
+      "habitat": "Le bâti local réunit des immeubles côtiers, des villas étagées et plusieurs quartiers séparés par des caps. Chaque catégorie appelle un relevé distinct de la charpente, de la couverture et des équipements en toiture à Le Lavandou. Il faut accéder aux combles lorsque cela est possible, identifier le type de couverture et vérifier la tenue du support avec le professionnel compétent à Le Lavandou. Il est également utile de photographier le tableau, le compteur et le parcours probable des câbles avant consultation à Le Lavandou. Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à Le Lavandou. Dans les résidences permanentes, les usages diurnes peuvent être décrits à partir de factures, sans extrapolation à Le Lavandou.",
+      "urbanisme": "L’instruction d’un dossier doit intégrer l’air salin, les vents, les ombres du relief et la forte visibilité depuis la mer. Le document applicable et les servitudes doivent être consultés pour l’adresse exacte sur le Géoportail de l’urbanisme ou auprès de la commune à Le Lavandou. Ni l’ancienneté d’une maison ni la présence de panneaux voisins ne prouvent qu’un projet identique sera accepté à Le Lavandou. Une toiture peu visible n’est pas automatiquement libre de prescriptions ; inversement, un contexte patrimonial n’interdit pas par principe tout équipement à Le Lavandou. Les données de risques servent à anticiper l’accès et les protections, non à déclarer une toiture apte à Le Lavandou.",
+      "solarProfile": "Le profil solaire ne se résume pas à une orientation : l’air salin, les vents, les ombres du relief et la forte visibilité depuis la mer peuvent changer le résultat. Un relevé d’horizon sur le toit permet de distinguer une ombre brève d’un masque durable à Le Lavandou. Le meilleur pan n’est pas forcément celui qui paraît le plus grand depuis la rue : obstacles, pente, accès et ombre annuelle peuvent inverser le classement à Le Lavandou. Le plan électrique vérifie ensuite où raccorder et protéger l’installation à Le Lavandou. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à Le Lavandou.",
+      "budget": "À Le Lavandou, un budget crédible doit refléter l’air salin, les vents, les ombres du relief et la forte visibilité depuis la mer. Le devis devrait séparer matériel, pose, accès, travaux de toiture, adaptation électrique et démarches incluses à Le Lavandou. Le chiffrage mentionnera notamment les moyens d’accès, les renforcements confirmés, les protections électriques et la gestion des équipements déposés à Le Lavandou. Sur une copropriété, études et décisions collectives peuvent modifier le calendrier à Le Lavandou. Il convient de vérifier la qualification et l’assurance de l’entreprise pour les travaux concernés, sans se fier à une simple mention publicitaire à Le Lavandou."
+    }
+  },
+  {
+    "name": "Solliès-Toucas",
+    "slug": "sollies-toucas",
+    "insee": "83131",
+    "postalCodes": [
+      "83210"
+    ],
+    "population": 6269,
+    "coordinates": [
+      5.9836,
+      43.2097
+    ],
+    "zone": "Vallée du Gapeau",
+    "related": [
+      "rocbaron",
+      "gareoult",
+      "saint-mandrier-sur-mer"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83131?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83131-sollies-toucas",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Solliès-Toucas est 83131 et la commune utilise le code postal 83210.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 6 269 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2097 de latitude et 5.9836 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Solliès-Toucas les masques liés à les masques montagneux, la végétation et les écoulements à examiner parcelle par parcelle, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83131.",
+      "Construire à Solliès-Toucas le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "À Solliès-Toucas, une étude sérieuse commence par la lecture du paysage local : la vallée encaissée du Gapeau et ses versants boisés. Le territoire ne peut pas être réduit à une moyenne d’ensoleillement à Solliès-Toucas. Une maison dégagée, une copropriété et un local professionnel ne se traitent ni avec le même calendrier ni avec les mêmes responsabilités à Solliès-Toucas. Un diagnostic prudent observe le toit à plusieurs heures, note les obstacles et vérifie l’état du support à Solliès-Toucas. Les données administratives confirment l’identité du lieu, tandis que le relevé sur place éclaire la faisabilité technique à Solliès-Toucas. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Solliès-Toucas.",
+      "habitat": "Le parc immobilier de Solliès-Toucas combine un bourg linéaire, des maisons de vallée et des quartiers résidentiels gagnant les pentes. La surface visible sur une vue aérienne n’est pas nécessairement exploitable à Solliès-Toucas. La réfection éventuelle du toit doit être envisagée avant la pose, afin d’éviter une dépose prématurée des équipements à Solliès-Toucas. Une rénovation est-elle prévue ? à Solliès-Toucas Pour un bâtiment d’activité, il faut localiser lanterneaux, zones fragiles et cheminements de maintenance à Solliès-Toucas. Pour les locaux professionnels, horaires d’activité, sécurité d’accès et continuité d’exploitation entrent dans le cahier des charges à Solliès-Toucas.",
+      "urbanisme": "Sur le plan réglementaire, les masques montagneux, la végétation et les écoulements à examiner parcelle par parcelle imposent une lecture située. Une parcelle peut relever de prescriptions qui ne se lisent pas à l’échelle communale à Solliès-Toucas. Les prescriptions d’aspect peuvent orienter la trame, la couleur, la visibilité ou l’emplacement, mais elles doivent être lues et non supposées à Solliès-Toucas. Les cartes nationales sont précieuses pour repérer un enjeu, mais seule la lecture du dossier applicable permet de le qualifier à Solliès-Toucas. Les risques recensés par l’État complètent cette lecture sans remplacer les prescriptions locales à Solliès-Toucas. Conserver les réponses et versions consultées facilite le suivi du dossier à Solliès-Toucas.",
+      "solarProfile": "À Solliès-Toucas, les masques montagneux, la végétation et les écoulements à examiner parcelle par parcelle méritent autant d’attention que la surface disponible. La simulation commence après les mesures, non avant à Solliès-Toucas. Les parties de toit sont ensuite classées selon leur accès, leur continuité et leur proximité du point électrique à Solliès-Toucas. Le profil de consommation indique si un usage diurne est régulier, occasionnel ou surtout estival à Solliès-Toucas. Les pertes retenues doivent rester explicites à Solliès-Toucas. L’autoconsommation s’analyse à partir des factures et, si disponible, d’une courbe de charge, en séparant clairement les usages existants des projets d’équipement à Solliès-Toucas.",
+      "budget": "Le chiffrage gagne à isoler les conséquences de les masques montagneux, la végétation et les écoulements à examiner parcelle par parcelle. Une comparaison utile aligne puissance proposée, équipements, protections, échafaudage, raccordement et remise en état à Solliès-Toucas. Une toiture à reprendre, une tranchée ou une mise à niveau électrique doivent apparaître séparément à Solliès-Toucas. Il faut aussi préciser qui réalise les démarches, qui coordonne le raccordement et quels documents seront remis à Solliès-Toucas. Il est prudent de garder une réserve pour les travaux révélés par la visite, sans inventer un pourcentage standard à Solliès-Toucas. Comparer aussi les exclusions, les assurances et le service après-vente évite qu’un montant initialement bas masque un périmètre incomplet à Solliès-Toucas."
+    }
+  },
+  {
+    "name": "Fayence",
+    "slug": "fayence",
+    "insee": "83055",
+    "postalCodes": [
+      "83440"
+    ],
+    "population": 6157,
+    "coordinates": [
+      6.6762,
+      43.6118
+    ],
+    "zone": "Pays de Fayence",
+    "related": [
+      "montauroux",
+      "puget-sur-argens",
+      "trans-en-provence"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83055?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83055-fayence",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Fayence est 83055 et la commune utilise le code postal 83440.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 6 157 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.6118 de latitude et 6.6762 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Fayence les masques liés à la covisibilité du village, les restanques et les ombres d’arbres matures, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83055.",
+      "Construire à Fayence le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Le contexte de Fayence se comprend d’abord par un balcon du Pays de Fayence dominant des plaines et collines intérieures. Cette implantation explique pourquoi deux adresses proches peuvent appeler des solutions différentes à Fayence. L’analyse communale sert surtout à ne pas oublier un enjeu local avant la visite à Fayence. Elle sépare les éléments certains, comme l’identité administrative, des hypothèses sur l’ombre ou la consommation à Fayence. La décision finale doit rester fondée sur une toiture mesurée, un horizon observé et des documents réglementaires consultés dans leur version applicable à Fayence. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à Fayence.",
+      "habitat": "À Fayence, les supports possibles vont de un centre perché, des maisons anciennes serrées et un habitat diffus sur de grandes parcelles. Cette variété interdit de dimensionner à partir d’une photographie de façade à Fayence. Le mode de fixation, les charges, l’étanchéité et la circulation future doivent être explicités à Fayence. Pour les grandes toitures, les zones non porteuses et les dispositifs de sécurité sont à cartographier à Fayence. Dans les logements occupés une partie de l’année, le profil électrique mérite une attention particulière à Fayence. Cette lecture du bâti donne des devis plus comparables et limite les oublis de chantier à Fayence.",
+      "urbanisme": "Le premier filtre d’urbanisme concerne la covisibilité du village, les restanques et les ombres d’arbres matures. La bonne pratique consiste à identifier la parcelle, télécharger les pièces opposables et demander confirmation de la procédure à Fayence. La demande doit correspondre au bâtiment réel et à la solution envisagée à Fayence. Les règles peuvent varier entre centre, hameaux et extensions ; aucune conclusion ne doit être transposée d’un quartier à l’autre à Fayence. En cas de doute, un échange préalable avec le service instructeur évite de transformer une hypothèse en règle à Fayence. Cette séparation entre autorisation, technique et prévention évite des conclusions trop rapides à Fayence.",
+      "solarProfile": "L’évaluation énergétique doit mettre en regard la covisibilité du village, les restanques et les ombres d’arbres matures. Il convient de tester au moins une implantation principale et une variante plus compacte à Fayence. Les données climatiques servent à simuler, tandis que la visite révèle les obstacles absents du modèle à Fayence. La ventilation sous les modules et la tenue des composants aux conditions locales font partie de la conception à Fayence. Des usages saisonniers peuvent déplacer l’intérêt d’une configuration sans garantir sa rentabilité à Fayence. Cette transparence vaut davantage qu’une promesse de résultat attachée à la commune à Fayence.",
+      "budget": "Comparer des devis suppose de faire préciser le traitement de la covisibilité du village, les restanques et les ombres d’arbres matures. Il faut distinguer les dépenses indispensables des options de confort ou d’évolution à Fayence. Sur un bâtiment professionnel, les interruptions d’activité et procédures de sécurité méritent une ligne spécifique à Fayence. Les hypothèses de consommation employées dans le bilan financier seront annexées à Fayence. Le propriétaire peut demander une variante avec et sans travaux annexes pour comprendre les arbitrages à Fayence. Pour les subventions ou primes, seule l’éligibilité confirmée par les organismes compétents peut être retenue, jamais une annonce commerciale non vérifiée à Fayence."
+    }
+  },
+  {
+    "name": "Pierrefeu-du-Var",
+    "slug": "pierrefeu-du-var",
+    "insee": "83091",
+    "postalCodes": [
+      "83390"
+    ],
+    "population": 6084,
+    "coordinates": [
+      6.1798,
+      43.2351
+    ],
+    "zone": "Cœur du Var et piémont des Maures",
+    "related": [
+      "puget-ville",
+      "carnoules",
+      "pignans"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83091?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83091-pierrefeu-du-var",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Pierrefeu-du-Var est 83091 et la commune utilise le code postal 83390.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 6 084 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2351 de latitude et 6.1798 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Pierrefeu-du-Var les masques liés à les lisières boisées, le vent et les contraintes propres aux grands volumes agricoles, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83091.",
+      "Construire à Pierrefeu-du-Var le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Avant de parler de panneaux à Pierrefeu-du-Var, le bon point de départ reste le contact entre plaine cultivée et premiers reliefs des Maures. Le paysage local oriente les choix sans fournir de réponse automatique à Pierrefeu-du-Var. Les différences de pente, d’altitude relative, de végétation et de densité bâtie modifient la conception à Pierrefeu-du-Var. Le profil communal sert à préparer les questions, jamais à conclure pour une parcelle à Pierrefeu-du-Var. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Pierrefeu-du-Var. En revanche, ces repères permettent d’identifier les bons interlocuteurs et de comparer des propositions portant sur un périmètre identique à Pierrefeu-du-Var.",
+      "habitat": "L’habitat observable à l’échelle communale associe un village regroupé, des quartiers pavillonnaires et des bâtiments liés aux activités rurales. Un inventaire utile sépare couverture, structure, étanchéité, réseau électrique et usages à Pierrefeu-du-Var. Quel est l’âge de la couverture ? à Pierrefeu-du-Var Sur un collectif, l’accès, les parties communes et la décision de copropriété s’ajoutent au diagnostic à Pierrefeu-du-Var. En copropriété, le statut du toit et les consommations communes conditionnent la discussion à Pierrefeu-du-Var. Le choix se fait alors sur des éléments observables plutôt que sur une capacité théorique calculée trop tôt à Pierrefeu-du-Var.",
+      "urbanisme": "À Pierrefeu-du-Var, la préparation administrative gagne à examiner les lisières boisées, le vent et les contraintes propres aux grands volumes agricoles. Avant devis définitif, le porteur de projet devrait relever le zonage et les servitudes attachés à son unité foncière à Pierrefeu-du-Var. Elle porte sur la zone, les règles d’aspect, les servitudes et les risques pouvant affecter l’organisation des travaux à Pierrefeu-du-Var. Il faut décrire l’aspect prévu, la position des panneaux et leur visibilité dans le dossier adapté à Pierrefeu-du-Var. Les informations de Géorisques signalent aussi les sujets à approfondir pour le chantier, notamment accès ou ruissellement, sans constituer une étude structurelle à Pierrefeu-du-Var. Les délais doivent être intégrés au planning sans annoncer d’issue à l’avance à Pierrefeu-du-Var.",
+      "solarProfile": "Le diagnostic de toiture commence utilement par les lisières boisées, le vent et les contraintes propres aux grands volumes agricoles. Le contrôle des ombres doit couvrir les périodes où le soleil est plus bas, et pas seulement une visite estivale à Pierrefeu-du-Var. Elle teste la disposition des modules sans condamner les accès de toiture à Pierrefeu-du-Var. PVGIS peut fournir un scénario de référence, à condition de saisir la position et les paramètres du projet à Pierrefeu-du-Var. Elle doit mentionner ses paramètres à Pierrefeu-du-Var. Aucun profil municipal ne peut annoncer la production d’une adresse ; il peut seulement orienter les contrôles qui rendent l’estimation défendable à Pierrefeu-du-Var.",
+      "budget": "Le coût final dépend moins d’un tarif communal que de les lisières boisées, le vent et les contraintes propres aux grands volumes agricoles. Demander un tableau poste par poste permet d’identifier ce qui reste à la charge du propriétaire à Pierrefeu-du-Var. Chacune doit chiffrer la même implantation, les mêmes travaux préparatoires et le même niveau de finition à Pierrefeu-du-Var. Les aides éventuelles, règles fiscales ou conditions de vente peuvent évoluer : elles doivent être vérifiées au moment du projet sur les portails publics compétents à Pierrefeu-du-Var. Les économies futures ne doivent pas être présentées comme certaines : elles dépendent des usages, du contrat et du fonctionnement réel à Pierrefeu-du-Var. Une rentabilité annoncée sans hypothèses détaillées n’est pas exploitable à Pierrefeu-du-Var."
+    }
+  },
+  {
+    "name": "Le Castellet",
+    "slug": "le-castellet",
+    "insee": "83035",
+    "postalCodes": [
+      "83330"
+    ],
+    "population": 6040,
+    "coordinates": [
+      5.7561,
+      43.2148
+    ],
+    "zone": "Ouest varois et plateau du Castellet",
+    "related": [
+      "la-cadiere-d-azur",
+      "bandol",
+      "saint-zacharie"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83035?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83035-le-castellet",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Le Castellet est 83035 et la commune utilise le code postal 83330.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 6 040 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2148 de latitude et 5.7561 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Le Castellet les masques liés à la visibilité patrimoniale, l’exposition au mistral et la diversité des structures de toiture, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83035.",
+      "Construire à Le Castellet le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Le Castellet présente un cadre précis : les plateaux et collines de l’ouest varois, entre plusieurs villages et hameaux. Ce cadre mêle plusieurs réalités bâties, parfois à faible distance à Le Castellet. L’approche pertinente croise cartographie, visite et documents du propriétaire à Le Castellet. Ce portrait aide à organiser un premier rendez-vous : repérer le bâtiment, comprendre son occupation, relever les obstacles et identifier les démarches à prévoir à Le Castellet. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à Le Castellet. Cette méthode privilégie les décisions vérifiables et laisse de côté les chiffres commerciaux impossibles à confirmer sans étude d’adresse à Le Castellet.",
+      "habitat": "Les situations de toiture reflètent un noyau perché, des maisons dispersées, des domaines ruraux et des bâtiments d’activité. Les contraintes ne sont pas les mêmes sur une petite tuile, une toiture-terrasse ou un grand rampant à Le Castellet. Les secteurs diffus peuvent ajouter une longueur de câble ou un accès complexe ; les rues plus serrées peuvent imposer une logistique différente à Le Castellet. Le relevé doit aussi noter les pièces de couverture à reprendre et la façon d’acheminer les câbles sans dégrader l’enveloppe à Le Castellet. Les volumes anciens peuvent présenter des géométries irrégulières ; les constructions récentes ne dispensent pas du contrôle documentaire à Le Castellet. Où se trouvent les protections électriques et les accès de maintenance ? à Le Castellet",
+      "urbanisme": "Le contexte invite à vérifier la visibilité patrimoniale, l’exposition au mistral et la diversité des structures de toiture avant d’arrêter le dessin. Le Géoportail de l’urbanisme fournit un point d’entrée, à compléter par les indications de la mairie lorsque le dossier publié ne suffit pas à Le Castellet. Le service urbanisme pourra alors répondre sur une proposition concrète plutôt que sur une question générale à Le Castellet. Le plan de toiture doit montrer les équipements existants, l’alignement proposé et les parties visibles à Le Castellet. Les contraintes de sécurité du chantier relèvent d’une autre analyse à Le Castellet. Si le bâtiment appartient à une copropriété ou à plusieurs propriétaires, l’autorisation privée doit aussi être traitée indépendamment de l’accord administratif à Le Castellet.",
+      "solarProfile": "Dans ce secteur, la visibilité patrimoniale, l’exposition au mistral et la diversité des structures de toiture structurent le scénario photovoltaïque. La méthode la plus robuste relie trois jeux d’informations : géométrie du toit, horizon environnant et courbe des besoins à Le Castellet. Dans un environnement contrasté, la mesure de l’horizon évite les raccourcis fondés sur une orientation théorique à Le Castellet. Le choix de puissance doit aussi regarder ce qui est consommé lorsque le soleil est disponible à Le Castellet. Les chiffres transmis au propriétaire devraient être accompagnés de leurs sources et marges d’incertitude à Le Castellet. Les valeurs issues d’un logiciel doivent rester rattachées à une version, des paramètres et une adresse, afin que le propriétaire puisse comprendre les écarts entre offres à Le Castellet.",
+      "budget": "Pour budgéter sans raccourci, il faut documenter la visibilité patrimoniale, l’exposition au mistral et la diversité des structures de toiture. Le budget doit couvrir la vie pratique du chantier : accès, protection des occupants, manutention, nettoyage et réception documentaire à Le Castellet. Pour les grandes surfaces, l’étude structurelle ou les dispositifs de circulation peuvent constituer des postes autonomes à Le Castellet. Aucun prix moyen communal ne remplace cette décomposition à Le Castellet. Le calcul économique utilisera des hypothèses datées de consommation et de contrat, avec un scénario prudent à Le Castellet. Cette présentation évite de confondre remise commerciale, soutien public et économie projetée à Le Castellet."
+    }
+  },
+  {
+    "name": "Saint-Mandrier-sur-Mer",
+    "slug": "saint-mandrier-sur-mer",
+    "insee": "83153",
+    "postalCodes": [
+      "83430"
+    ],
+    "population": 6000,
+    "coordinates": [
+      5.9272,
+      43.0762
+    ],
+    "zone": "Rade de Toulon",
+    "related": [
+      "sollies-toucas",
+      "bandol",
+      "le-castellet"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83153?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83153-saint-mandrier-sur-mer",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Saint-Mandrier-sur-Mer est 83153 et la commune utilise le code postal 83430.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 6 000 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.0762 de latitude et 5.9272 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Saint-Mandrier-sur-Mer les masques liés à la corrosion saline, les vues depuis la rade et les servitudes susceptibles d’affecter certaines emprises, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83153.",
+      "Construire à Saint-Mandrier-sur-Mer le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Dans la commune de Saint-Mandrier-sur-Mer, le projet doit composer avec une presqu’île fermant la rade de Toulon. La commune offre donc un contexte, pas un rendement garanti à Saint-Mandrier-sur-Mer. Une visite doit donc distinguer relief, végétation, accès et voisinage immédiat à Saint-Mandrier-sur-Mer. Le propriétaire dispose alors d’une base concrète pour interroger les entreprises à Saint-Mandrier-sur-Mer. Aucune estimation sérieuse ne peut être déduite de la population ou du code postal à Saint-Mandrier-sur-Mer. Elle rend aussi visibles les sujets qui nécessitent l’avis d’un couvreur, d’un électricien, du service urbanisme ou du gestionnaire de réseau à Saint-Mandrier-sur-Mer.",
+      "habitat": "La morphologie bâtie de Saint-Mandrier-sur-Mer rassemble un tissu assez dense, des petits collectifs, des maisons et des emprises liées aux activités maritimes et appelle un questionnaire propre au bâtiment. Ce mélange de formes bâties demande un questionnaire précis à Saint-Mandrier-sur-Mer. Sur une maison, combles, ventilation et tableau électrique sont déterminants à Saint-Mandrier-sur-Mer. Les ombres de cheminées ou d’arbres doivent être suivies au fil des saisons à Saint-Mandrier-sur-Mer. Si plusieurs bâtiments occupent la parcelle, leur consommation et leur statut doivent être distingués à Saint-Mandrier-sur-Mer. Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à Saint-Mandrier-sur-Mer.",
+      "urbanisme": "La faisabilité formelle dépend notamment de la corrosion saline, les vues depuis la rade et les servitudes susceptibles d’affecter certaines emprises. La vérification réglementaire précède utilement la signature à Saint-Mandrier-sur-Mer. La présence d’un centre ancien ne permet pas de déduire une règle uniforme à Saint-Mandrier-sur-Mer. Une insertion sobre peut comparer plusieurs positions sur le toit à Saint-Mandrier-sur-Mer. Présenter une implantation cohérente et ses alternatives rend l’échange plus constructif à Saint-Mandrier-sur-Mer. Cette méthode réduit les allers-retours tout en respectant le rôle de chaque interlocuteur à Saint-Mandrier-sur-Mer.",
+      "solarProfile": "Pour estimer le potentiel sans le surpromettre, observons la corrosion saline, les vues depuis la rade et les servitudes susceptibles d’affecter certaines emprises. Une étude utile documente les masques proches et lointains, puis explique comment ils sont intégrés au calcul à Saint-Mandrier-sur-Mer. L’orientation et l’inclinaison doivent ensuite être croisées avec les consommations horaires, pas seulement avec une production annuelle simulée à Saint-Mandrier-sur-Mer. Une estimation issue de PVGIS reste un outil de prévision, pas une mesure future à Saint-Mandrier-sur-Mer. Si plusieurs scénarios sont proposés, leurs hypothèses doivent rester identiques pour être comparables à Saint-Mandrier-sur-Mer. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à Saint-Mandrier-sur-Mer.",
+      "budget": "La bonne enveloppe se construit après avoir qualifié la corrosion saline, les vues depuis la rade et les servitudes susceptibles d’affecter certaines emprises. Une enveloppe fiable vient d’un diagnostic partagé par les entreprises consultées à Saint-Mandrier-sur-Mer. Une option ne se compare correctement que si son périmètre est explicite à Saint-Mandrier-sur-Mer. Un calendrier réaliste réserve du temps aux autorisations et au raccordement à Saint-Mandrier-sur-Mer. Les offres seront comparées toutes taxes et prestations comprises, en signalant les réserves à Saint-Mandrier-sur-Mer. Les conditions de paiement suivent enfin des étapes contrôlables du projet à Saint-Mandrier-sur-Mer."
+    }
+  },
+  {
+    "name": "Saint-Zacharie",
+    "slug": "saint-zacharie",
+    "insee": "83120",
+    "postalCodes": [
+      "83640"
+    ],
+    "population": 5879,
+    "coordinates": [
+      5.7164,
+      43.3749
+    ],
+    "zone": "Sainte-Baume et haute Huveaune",
+    "related": [
+      "nans-les-pins",
+      "pourrieres",
+      "tourves"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83120?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83120-saint-zacharie",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Saint-Zacharie est 83120 et la commune utilise le code postal 83640.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 879 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.3749 de latitude et 5.7164 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Saint-Zacharie les masques liés à les ombres du relief, les cours d’eau et l’intégration près du noyau ancien, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83120.",
+      "Construire à Saint-Zacharie le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "La diversité de Saint-Zacharie tient à la haute vallée de l’Huveaune au pied du massif de la Sainte-Baume. Le point important est la variété des situations à l’intérieur du même code communal à Saint-Zacharie. Entre centre, extensions et secteurs plus ouverts, les masques et les formes urbaines changent rapidement à Saint-Zacharie. Il convient de relever la forme du toit, les équipements déjà présents et les périodes de consommation à Saint-Zacharie. Il relie ensuite ces constats aux besoins du logement ou de l’activité à Saint-Zacharie. Un projet utile commence ainsi par une carte, des photographies datées et l’observation des usages électriques du bâtiment à Saint-Zacharie.",
+      "habitat": "Pour le résidentiel comme pour l’activité, on rencontre un centre de vallée, des lotissements et des maisons au contact de versants boisés. La première visite doit produire un dossier simple : mesures, photos, nature de couverture, état visible, obstacles et cheminement électrique à Saint-Zacharie. Cheminées, fenêtres de toit, antennes, terrasses techniques et reculs de sécurité fragmentent l’espace à Saint-Zacharie. Les bâtiments entourés de jardins demandent un relevé des arbres sans présumer qu’ils seront taillés à Saint-Zacharie. Qui possède le toit et qui consomme dans la journée ? à Saint-Zacharie L’âge apparent ne suffit pas : seuls les documents disponibles et une inspection compétente permettent de qualifier le support à Saint-Zacharie.",
+      "urbanisme": "Pour éviter une conception déconnectée du site, il faut regarder les ombres du relief, les cours d’eau et l’intégration près du noyau ancien. La préparation gagne à réunir plan cadastral, vues du toit, coupe éventuelle et notice claire à Saint-Zacharie. Le zonage, les servitudes et les éventuels périmètres de protection sont donc à vérifier sur des sources à jour à Saint-Zacharie. Un photomontage honnête, pris depuis les espaces pertinents, aide à expliquer la proposition à Saint-Zacharie. Il est prudent de conserver la référence des pages consultées et la date à Saint-Zacharie. Mieux vaut obtenir une position écrite avant de commander du matériel ou de figer le calendrier à Saint-Zacharie.",
+      "solarProfile": "La qualité du projet dépend ici d’un examen de les ombres du relief, les cours d’eau et l’intégration près du noyau ancien. Le potentiel se vérifie par étapes : lever de toiture, relevé des obstacles, scénario PVGIS, contrôle électrique et confrontation aux usages à Saint-Zacharie. Une photographie panoramique, la hauteur des obstacles et la géométrie des pans permettent de construire des hypothèses transparentes à Saint-Zacharie. Une modélisation peut comparer orientations ou inclinaisons, mais elle ne valide ni la structure ni l’étanchéité à Saint-Zacharie. Ce diagnostic peut conduire à préférer une surface plus petite mais mieux dégagée à Saint-Zacharie. La décision compare enfin plusieurs implantations en tenant compte de la maintenance, de la sécurité et des équipements déjà présents à Saint-Zacharie.",
+      "budget": "À Saint-Zacharie, les ombres du relief, les cours d’eau et l’intégration près du noyau ancien peuvent déplacer l’équilibre du devis. Le devis détaillé doit faire apparaître les contraintes de levage, la sécurisation, les reprises de couverture et le parcours électrique à Saint-Zacharie. Les écarts peuvent venir d’un cheminement plus long ou d’une préparation de couverture, pas seulement du choix des modules à Saint-Zacharie. Les variantes peuvent alors porter sur l’implantation ou le dimensionnement plutôt que sur des omissions à Saint-Zacharie. Les éventuels mécanismes d’aide sont traités à part, après vérification officielle à Saint-Zacharie. Garanties, maintenance et responsabilités doivent être lues avant signature à Saint-Zacharie."
+    }
+  },
+  {
+    "name": "Garéoult",
+    "slug": "gareoult",
+    "insee": "83064",
+    "postalCodes": [
+      "83136"
+    ],
+    "population": 5835,
+    "coordinates": [
+      6.0426,
+      43.3397
+    ],
+    "zone": "Provence Verte",
+    "related": [
+      "rocbaron",
+      "puget-ville",
+      "tourves"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83064?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83064-gareoult",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Garéoult est 83064 et la commune utilise le code postal 83136.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 835 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.3397 de latitude et 6.0426 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Garéoult les masques liés à les arbres de jardin, les extensions successives du bâti et la lisibilité des façades, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83064.",
+      "Construire à Garéoult le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Pour cadrer un projet à Garéoult, il faut partir du territoire réel : le bassin intérieur de la Provence Verte, entouré de collines basses. Cette géographie produit des toitures et des contraintes très différentes selon le quartier à Garéoult. Une maison dégagée, une copropriété et un local professionnel ne se traitent ni avec le même calendrier ni avec les mêmes responsabilités à Garéoult. Elle sépare les éléments certains, comme l’identité administrative, des hypothèses sur l’ombre ou la consommation à Garéoult. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Garéoult. Cette méthode privilégie les décisions vérifiables et laisse de côté les chiffres commerciaux impossibles à confirmer sans étude d’adresse à Garéoult.",
+      "habitat": "Le bâti local réunit un centre villageois, de nombreux quartiers pavillonnaires et quelques équipements aux toitures plus larges. Chaque catégorie appelle un relevé distinct de la charpente, de la couverture et des équipements en toiture à Garéoult. La réfection éventuelle du toit doit être envisagée avant la pose, afin d’éviter une dépose prématurée des équipements à Garéoult. Pour les grandes toitures, les zones non porteuses et les dispositifs de sécurité sont à cartographier à Garéoult. En copropriété, le statut du toit et les consommations communes conditionnent la discussion à Garéoult. Où se trouvent les protections électriques et les accès de maintenance ? à Garéoult",
+      "urbanisme": "L’instruction d’un dossier doit intégrer les arbres de jardin, les extensions successives du bâti et la lisibilité des façades. Le document applicable et les servitudes doivent être consultés pour l’adresse exacte sur le Géoportail de l’urbanisme ou auprès de la commune à Garéoult. Les prescriptions d’aspect peuvent orienter la trame, la couleur, la visibilité ou l’emplacement, mais elles doivent être lues et non supposées à Garéoult. Les règles peuvent varier entre centre, hameaux et extensions ; aucune conclusion ne doit être transposée d’un quartier à l’autre à Garéoult. Les informations de Géorisques signalent aussi les sujets à approfondir pour le chantier, notamment accès ou ruissellement, sans constituer une étude structurelle à Garéoult.",
+      "solarProfile": "Le profil solaire ne se résume pas à une orientation : les arbres de jardin, les extensions successives du bâti et la lisibilité des façades peuvent changer le résultat. Un relevé d’horizon sur le toit permet de distinguer une ombre brève d’un masque durable à Garéoult. Les parties de toit sont ensuite classées selon leur accès, leur continuité et leur proximité du point électrique à Garéoult. La ventilation sous les modules et la tenue des composants aux conditions locales font partie de la conception à Garéoult. Elle doit mentionner ses paramètres à Garéoult. Les valeurs issues d’un logiciel doivent rester rattachées à une version, des paramètres et une adresse, afin que le propriétaire puisse comprendre les écarts entre offres à Garéoult.",
+      "budget": "À Garéoult, un budget crédible doit refléter les arbres de jardin, les extensions successives du bâti et la lisibilité des façades. Le devis devrait séparer matériel, pose, accès, travaux de toiture, adaptation électrique et démarches incluses à Garéoult. Une toiture à reprendre, une tranchée ou une mise à niveau électrique doivent apparaître séparément à Garéoult. Les hypothèses de consommation employées dans le bilan financier seront annexées à Garéoult. Les économies futures ne doivent pas être présentées comme certaines : elles dépendent des usages, du contrat et du fonctionnement réel à Garéoult. Cette présentation évite de confondre remise commerciale, soutien public et économie projetée à Garéoult."
+    }
+  },
+  {
+    "name": "La Cadière-d'Azur",
+    "slug": "la-cadiere-d-azur",
+    "insee": "83027",
+    "postalCodes": [
+      "83740"
+    ],
+    "population": 5739,
+    "coordinates": [
+      5.7231,
+      43.2026
+    ],
+    "zone": "Ouest varois et bassin du Beausset",
+    "related": [
+      "le-castellet",
+      "bandol",
+      "saint-zacharie"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83027?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83027-la-cadiere-d-azur",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de La Cadière-d'Azur est 83027 et la commune utilise le code postal 83740.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 739 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2026 de latitude et 5.7231 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour La Cadière-d'Azur les masques liés à la covisibilité, le caractère agricole des lieux et le vent sur les positions ouvertes, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83027.",
+      "Construire à La Cadière-d'Azur le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "À La Cadière-d'Azur, une étude sérieuse commence par la lecture du paysage local : les collines viticoles de l’ouest varois face au bassin du Beausset. Le territoire ne peut pas être réduit à une moyenne d’ensoleillement à La Cadière-d'Azur. L’analyse communale sert surtout à ne pas oublier un enjeu local avant la visite à La Cadière-d'Azur. Le profil communal sert à préparer les questions, jamais à conclure pour une parcelle à La Cadière-d'Azur. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à La Cadière-d'Azur.",
+      "habitat": "Le parc immobilier de La Cadière-d'Azur combine un village perché, des hameaux, des domaines et des maisons éparses entre les parcelles cultivées. La surface visible sur une vue aérienne n’est pas nécessairement exploitable à La Cadière-d'Azur. Le mode de fixation, les charges, l’étanchéité et la circulation future doivent être explicités à La Cadière-d'Azur. Sur un collectif, l’accès, les parties communes et la décision de copropriété s’ajoutent au diagnostic à La Cadière-d'Azur. Les volumes anciens peuvent présenter des géométries irrégulières ; les constructions récentes ne dispensent pas du contrôle documentaire à La Cadière-d'Azur. Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à La Cadière-d'Azur.",
+      "urbanisme": "Sur le plan réglementaire, la covisibilité, le caractère agricole des lieux et le vent sur les positions ouvertes imposent une lecture située. Une parcelle peut relever de prescriptions qui ne se lisent pas à l’échelle communale à La Cadière-d'Azur. La demande doit correspondre au bâtiment réel et à la solution envisagée à La Cadière-d'Azur. Il faut décrire l’aspect prévu, la position des panneaux et leur visibilité dans le dossier adapté à La Cadière-d'Azur. Les contraintes de sécurité du chantier relèvent d’une autre analyse à La Cadière-d'Azur. Cette méthode réduit les allers-retours tout en respectant le rôle de chaque interlocuteur à La Cadière-d'Azur.",
+      "solarProfile": "À La Cadière-d'Azur, la covisibilité, le caractère agricole des lieux et le vent sur les positions ouvertes méritent autant d’attention que la surface disponible. La simulation commence après les mesures, non avant à La Cadière-d'Azur. Les données climatiques servent à simuler, tandis que la visite révèle les obstacles absents du modèle à La Cadière-d'Azur. PVGIS peut fournir un scénario de référence, à condition de saisir la position et les paramètres du projet à La Cadière-d'Azur. Les chiffres transmis au propriétaire devraient être accompagnés de leurs sources et marges d’incertitude à La Cadière-d'Azur. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à La Cadière-d'Azur.",
+      "budget": "Le chiffrage gagne à isoler les conséquences de la covisibilité, le caractère agricole des lieux et le vent sur les positions ouvertes. Une comparaison utile aligne puissance proposée, équipements, protections, échafaudage, raccordement et remise en état à La Cadière-d'Azur. Sur un bâtiment professionnel, les interruptions d’activité et procédures de sécurité méritent une ligne spécifique à La Cadière-d'Azur. Les aides éventuelles, règles fiscales ou conditions de vente peuvent évoluer : elles doivent être vérifiées au moment du projet sur les portails publics compétents à La Cadière-d'Azur. Le calcul économique utilisera des hypothèses datées de consommation et de contrat, avec un scénario prudent à La Cadière-d'Azur. Les conditions de paiement suivent enfin des étapes contrôlables du projet à La Cadière-d'Azur."
+    }
+  },
+  {
+    "name": "Rocbaron",
+    "slug": "rocbaron",
+    "insee": "83106",
+    "postalCodes": [
+      "83136"
+    ],
+    "population": 5660,
+    "coordinates": [
+      6.0869,
+      43.3062
+    ],
+    "zone": "Provence Verte",
+    "related": [
+      "gareoult",
+      "puget-ville",
+      "carnoules"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83106?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83106-rocbaron",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Rocbaron est 83106 et la commune utilise le code postal 83136.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 660 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.3062 de latitude et 6.0869 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Rocbaron les masques liés à les ombres des pins, les accès de lotissement et les différences entre constructions récentes et anciennes, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83106.",
+      "Construire à Rocbaron le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Le contexte de Rocbaron se comprend d’abord par les collines de la Provence Verte, sur un territoire résidentiel en croissance. Cette implantation explique pourquoi deux adresses proches peuvent appeler des solutions différentes à Rocbaron. Les différences de pente, d’altitude relative, de végétation et de densité bâtie modifient la conception à Rocbaron. Ce portrait aide à organiser un premier rendez-vous : repérer le bâtiment, comprendre son occupation, relever les obstacles et identifier les démarches à prévoir à Rocbaron. Aucune estimation sérieuse ne peut être déduite de la population ou du code postal à Rocbaron. Un projet utile commence ainsi par une carte, des photographies datées et l’observation des usages électriques du bâtiment à Rocbaron.",
+      "habitat": "À Rocbaron, les supports possibles vont de un centre ancien, des lotissements étendus et des maisons proches de secteurs boisés. Cette variété interdit de dimensionner à partir d’une photographie de façade à Rocbaron. Quel est l’âge de la couverture ? à Rocbaron Le relevé doit aussi noter les pièces de couverture à reprendre et la façon d’acheminer les câbles sans dégrader l’enveloppe à Rocbaron. Si plusieurs bâtiments occupent la parcelle, leur consommation et leur statut doivent être distingués à Rocbaron. L’âge apparent ne suffit pas : seuls les documents disponibles et une inspection compétente permettent de qualifier le support à Rocbaron.",
+      "urbanisme": "Le premier filtre d’urbanisme concerne les ombres des pins, les accès de lotissement et les différences entre constructions récentes et anciennes. La bonne pratique consiste à identifier la parcelle, télécharger les pièces opposables et demander confirmation de la procédure à Rocbaron. Elle porte sur la zone, les règles d’aspect, les servitudes et les risques pouvant affecter l’organisation des travaux à Rocbaron. Le plan de toiture doit montrer les équipements existants, l’alignement proposé et les parties visibles à Rocbaron. Présenter une implantation cohérente et ses alternatives rend l’échange plus constructif à Rocbaron. Mieux vaut obtenir une position écrite avant de commander du matériel ou de figer le calendrier à Rocbaron.",
+      "solarProfile": "L’évaluation énergétique doit mettre en regard les ombres des pins, les accès de lotissement et les différences entre constructions récentes et anciennes. Il convient de tester au moins une implantation principale et une variante plus compacte à Rocbaron. Elle teste la disposition des modules sans condamner les accès de toiture à Rocbaron. Le choix de puissance doit aussi regarder ce qui est consommé lorsque le soleil est disponible à Rocbaron. Si plusieurs scénarios sont proposés, leurs hypothèses doivent rester identiques pour être comparables à Rocbaron. La décision compare enfin plusieurs implantations en tenant compte de la maintenance, de la sécurité et des équipements déjà présents à Rocbaron.",
+      "budget": "Comparer des devis suppose de faire préciser le traitement de les ombres des pins, les accès de lotissement et les différences entre constructions récentes et anciennes. Il faut distinguer les dépenses indispensables des options de confort ou d’évolution à Rocbaron. Chacune doit chiffrer la même implantation, les mêmes travaux préparatoires et le même niveau de finition à Rocbaron. Aucun prix moyen communal ne remplace cette décomposition à Rocbaron. Les offres seront comparées toutes taxes et prestations comprises, en signalant les réserves à Rocbaron. Garanties, maintenance et responsabilités doivent être lues avant signature à Rocbaron."
+    }
+  },
+  {
+    "name": "Pourrières",
+    "slug": "pourrieres",
+    "insee": "83097",
+    "postalCodes": [
+      "83910"
+    ],
+    "population": 5642,
+    "coordinates": [
+      5.7432,
+      43.487
+    ],
+    "zone": "Vallée de l’Arc et Sainte-Victoire",
+    "related": [
+      "nans-les-pins",
+      "saint-zacharie",
+      "tourves"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83097?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83097-pourrieres",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Pourrières est 83097 et la commune utilise le code postal 83910.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 642 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.4870 de latitude et 5.7432 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Pourrières les masques liés à le mistral, les vues lointaines et la compatibilité avec les volumes ruraux ou historiques, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83097.",
+      "Construire à Pourrières le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Avant de parler de panneaux à Pourrières, le bon point de départ reste la vallée de l’Arc, au pied du versant varois de la montagne Sainte-Victoire. Le paysage local oriente les choix sans fournir de réponse automatique à Pourrières. L’approche pertinente croise cartographie, visite et documents du propriétaire à Pourrières. Le propriétaire dispose alors d’une base concrète pour interroger les entreprises à Pourrières. Il relie ensuite ces constats aux besoins du logement ou de l’activité à Pourrières. La décision finale doit rester fondée sur une toiture mesurée, un horizon observé et des documents réglementaires consultés dans leur version applicable à Pourrières.",
+      "habitat": "L’habitat observable à l’échelle communale associe un bourg ancien, des extensions pavillonnaires et un environnement agricole encore très lisible. Un inventaire utile sépare couverture, structure, étanchéité, réseau électrique et usages à Pourrières. Les secteurs diffus peuvent ajouter une longueur de câble ou un accès complexe ; les rues plus serrées peuvent imposer une logistique différente à Pourrières. Les ombres de cheminées ou d’arbres doivent être suivies au fil des saisons à Pourrières. Qui possède le toit et qui consomme dans la journée ? à Pourrières Dans les résidences permanentes, les usages diurnes peuvent être décrits à partir de factures, sans extrapolation à Pourrières.",
+      "urbanisme": "À Pourrières, la préparation administrative gagne à examiner le mistral, les vues lointaines et la compatibilité avec les volumes ruraux ou historiques. Avant devis définitif, le porteur de projet devrait relever le zonage et les servitudes attachés à son unité foncière à Pourrières. Le service urbanisme pourra alors répondre sur une proposition concrète plutôt que sur une question générale à Pourrières. Une insertion sobre peut comparer plusieurs positions sur le toit à Pourrières. Il est prudent de conserver la référence des pages consultées et la date à Pourrières. La démarche électrique et la démarche d’urbanisme restent distinctes, même si leur calendrier doit être coordonné à Pourrières.",
+      "solarProfile": "Le diagnostic de toiture commence utilement par le mistral, les vues lointaines et la compatibilité avec les volumes ruraux ou historiques. Le contrôle des ombres doit couvrir les périodes où le soleil est plus bas, et pas seulement une visite estivale à Pourrières. Dans un environnement contrasté, la mesure de l’horizon évite les raccourcis fondés sur une orientation théorique à Pourrières. Une estimation issue de PVGIS reste un outil de prévision, pas une mesure future à Pourrières. Ce diagnostic peut conduire à préférer une surface plus petite mais mieux dégagée à Pourrières. Demander au devis les hypothèses de calcul, le plan des chaînes et le traitement des zones ombragées facilite une comparaison technique sérieuse à Pourrières.",
+      "budget": "Le coût final dépend moins d’un tarif communal que de le mistral, les vues lointaines et la compatibilité avec les volumes ruraux ou historiques. Demander un tableau poste par poste permet d’identifier ce qui reste à la charge du propriétaire à Pourrières. Pour les grandes surfaces, l’étude structurelle ou les dispositifs de circulation peuvent constituer des postes autonomes à Pourrières. Un calendrier réaliste réserve du temps aux autorisations et au raccordement à Pourrières. Les éventuels mécanismes d’aide sont traités à part, après vérification officielle à Pourrières. Les dispositifs publics doivent être contrôlés sur une source officielle et à la date de décision, sans les intégrer comme acquis dans le financement à Pourrières."
+    }
+  },
+  {
+    "name": "Nans-les-Pins",
+    "slug": "nans-les-pins",
+    "insee": "83087",
+    "postalCodes": [
+      "83860"
+    ],
+    "population": 5215,
+    "coordinates": [
+      5.7874,
+      43.3808
+    ],
+    "zone": "Sainte-Baume",
+    "related": [
+      "saint-zacharie",
+      "tourves",
+      "pourrieres"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83087?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83087-nans-les-pins",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Nans-les-Pins est 83087 et la commune utilise le code postal 83860.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 215 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.3808 de latitude et 5.7874 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Nans-les-Pins les masques liés à l’horizon montagneux, l’ombrage saisonnier et la protection des lisières boisées, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83087.",
+      "Construire à Nans-les-Pins le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Nans-les-Pins présente un cadre précis : un bassin intérieur bordé par le massif de la Sainte-Baume. Ce cadre mêle plusieurs réalités bâties, parfois à faible distance à Nans-les-Pins. Une visite doit donc distinguer relief, végétation, accès et voisinage immédiat à Nans-les-Pins. Il convient de relever la forme du toit, les équipements déjà présents et les périodes de consommation à Nans-les-Pins. Cette discipline aide à demander des variantes comparables plutôt qu’une solution standard à Nans-les-Pins. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Nans-les-Pins.",
+      "habitat": "Les situations de toiture reflètent un village, des quartiers résidentiels peu denses et des parcelles souvent accompagnées de pins. Les contraintes ne sont pas les mêmes sur une petite tuile, une toiture-terrasse ou un grand rampant à Nans-les-Pins. Sur une maison, combles, ventilation et tableau électrique sont déterminants à Nans-les-Pins. Les bâtiments entourés de jardins demandent un relevé des arbres sans présumer qu’ils seront taillés à Nans-les-Pins. Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à Nans-les-Pins. Pour les locaux professionnels, horaires d’activité, sécurité d’accès et continuité d’exploitation entrent dans le cahier des charges à Nans-les-Pins.",
+      "urbanisme": "Le contexte invite à vérifier l’horizon montagneux, l’ombrage saisonnier et la protection des lisières boisées avant d’arrêter le dessin. Le Géoportail de l’urbanisme fournit un point d’entrée, à compléter par les indications de la mairie lorsque le dossier publié ne suffit pas à Nans-les-Pins. La présence d’un centre ancien ne permet pas de déduire une règle uniforme à Nans-les-Pins. Un photomontage honnête, pris depuis les espaces pertinents, aide à expliquer la proposition à Nans-les-Pins. Les données de risques servent à anticiper l’accès et les protections, non à déclarer une toiture apte à Nans-les-Pins. Conserver les réponses et versions consultées facilite le suivi du dossier à Nans-les-Pins.",
+      "solarProfile": "Dans ce secteur, l’horizon montagneux, l’ombrage saisonnier et la protection des lisières boisées structurent le scénario photovoltaïque. La méthode la plus robuste relie trois jeux d’informations : géométrie du toit, horizon environnant et courbe des besoins à Nans-les-Pins. L’orientation et l’inclinaison doivent ensuite être croisées avec les consommations horaires, pas seulement avec une production annuelle simulée à Nans-les-Pins. Une modélisation peut comparer orientations ou inclinaisons, mais elle ne valide ni la structure ni l’étanchéité à Nans-les-Pins. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à Nans-les-Pins. L’autoconsommation s’analyse à partir des factures et, si disponible, d’une courbe de charge, en séparant clairement les usages existants des projets d’équipement à Nans-les-Pins.",
+      "budget": "Pour budgéter sans raccourci, il faut documenter l’horizon montagneux, l’ombrage saisonnier et la protection des lisières boisées. Le budget doit couvrir la vie pratique du chantier : accès, protection des occupants, manutention, nettoyage et réception documentaire à Nans-les-Pins. Une option ne se compare correctement que si son périmètre est explicite à Nans-les-Pins. Les variantes peuvent alors porter sur l’implantation ou le dimensionnement plutôt que sur des omissions à Nans-les-Pins. Il convient de vérifier la qualification et l’assurance de l’entreprise pour les travaux concernés, sans se fier à une simple mention publicitaire à Nans-les-Pins. Comparer aussi les exclusions, les assurances et le service après-vente évite qu’un montant initialement bas masque un périmètre incomplet à Nans-les-Pins."
+    }
+  },
+  {
+    "name": "Tourves",
+    "slug": "tourves",
+    "insee": "83140",
+    "postalCodes": [
+      "83170"
+    ],
+    "population": 5207,
+    "coordinates": [
+      5.9281,
+      43.4108
+    ],
+    "zone": "Provence Verte et vallée du Caramy",
+    "related": [
+      "nans-les-pins",
+      "gareoult",
+      "pourrieres"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83140?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83140-tourves",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Tourves est 83140 et la commune utilise le code postal 83170.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 207 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.4108 de latitude et 5.9281 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Tourves les masques liés à la présence du patrimoine, les ruissellements et les ombres venues des reliefs ou de la végétation, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83140.",
+      "Construire à Tourves le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Dans la commune de Tourves, le projet doit composer avec la Provence Verte, dans le couloir intérieur reliant Brignoles à la Sainte-Baume. La commune offre donc un contexte, pas un rendement garanti à Tourves. Entre centre, extensions et secteurs plus ouverts, les masques et les formes urbaines changent rapidement à Tourves. Elle doit être complétée par l’adresse exacte, les plans disponibles, des vues de toiture et le profil de consommation à Tourves. Les données administratives confirment l’identité du lieu, tandis que le relevé sur place éclaire la faisabilité technique à Tourves. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à Tourves.",
+      "habitat": "La morphologie bâtie de Tourves rassemble un bourg ancien, des faubourgs et des quartiers de maisons répartis dans une plaine encadrée et appelle un questionnaire propre au bâtiment. Ce mélange de formes bâties demande un questionnaire précis à Tourves. Cheminées, fenêtres de toit, antennes, terrasses techniques et reculs de sécurité fragmentent l’espace à Tourves. Il est également utile de photographier le tableau, le compteur et le parcours probable des câbles avant consultation à Tourves. Pour un bâtiment d’activité, il faut localiser lanterneaux, zones fragiles et cheminements de maintenance à Tourves. Cette lecture du bâti donne des devis plus comparables et limite les oublis de chantier à Tourves.",
+      "urbanisme": "La faisabilité formelle dépend notamment de la présence du patrimoine, les ruissellements et les ombres venues des reliefs ou de la végétation. La vérification réglementaire précède utilement la signature à Tourves. Le zonage, les servitudes et les éventuels périmètres de protection sont donc à vérifier sur des sources à jour à Tourves. Une toiture peu visible n’est pas automatiquement libre de prescriptions ; inversement, un contexte patrimonial n’interdit pas par principe tout équipement à Tourves. Les risques recensés par l’État complètent cette lecture sans remplacer les prescriptions locales à Tourves. Cette séparation entre autorisation, technique et prévention évite des conclusions trop rapides à Tourves.",
+      "solarProfile": "Pour estimer le potentiel sans le surpromettre, observons la présence du patrimoine, les ruissellements et les ombres venues des reliefs ou de la végétation. Une étude utile documente les masques proches et lointains, puis explique comment ils sont intégrés au calcul à Tourves. Une photographie panoramique, la hauteur des obstacles et la géométrie des pans permettent de construire des hypothèses transparentes à Tourves. Le plan électrique vérifie ensuite où raccorder et protéger l’installation à Tourves. Les pertes retenues doivent rester explicites à Tourves. Cette transparence vaut davantage qu’une promesse de résultat attachée à la commune à Tourves.",
+      "budget": "La bonne enveloppe se construit après avoir qualifié la présence du patrimoine, les ruissellements et les ombres venues des reliefs ou de la végétation. Une enveloppe fiable vient d’un diagnostic partagé par les entreprises consultées à Tourves. Les écarts peuvent venir d’un cheminement plus long ou d’une préparation de couverture, pas seulement du choix des modules à Tourves. Sur une copropriété, études et décisions collectives peuvent modifier le calendrier à Tourves. Il est prudent de garder une réserve pour les travaux révélés par la visite, sans inventer un pourcentage standard à Tourves. Pour les subventions ou primes, seule l’éligibilité confirmée par les organismes compétents peut être retenue, jamais une annonce commerciale non vérifiée à Tourves."
+    }
+  },
+  {
+    "name": "Le Cannet-des-Maures",
+    "slug": "le-cannet-des-maures",
+    "insee": "83031",
+    "postalCodes": [
+      "83340"
+    ],
+    "population": 5140,
+    "coordinates": [
+      6.3703,
+      43.3695
+    ],
+    "zone": "Plaine des Maures",
+    "related": [
+      "gonfaron",
+      "pignans",
+      "les-arcs"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83031?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83031-le-cannet-des-maures",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Le Cannet-des-Maures est 83031 et la commune utilise le code postal 83340.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 5 140 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.3695 de latitude et 6.3703 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Le Cannet-des-Maures les masques liés à les usages diurnes, la structure des bâtiments d’activité et les secteurs naturels voisins, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83031.",
+      "Construire à Le Cannet-des-Maures le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "La diversité de Le Cannet-des-Maures tient à la plaine des Maures, à un carrefour routier et ferroviaire majeur. Le point important est la variété des situations à l’intérieur du même code communal à Le Cannet-des-Maures. L’objectif n’est pas d’annoncer une production abstraite, mais de hiérarchiser les vérifications : état du toit, ombres annuelles, capacité électrique et règles attachées à la parcelle à Le Cannet-des-Maures. Un diagnostic prudent observe le toit à plusieurs heures, note les obstacles et vérifie l’état du support à Le Cannet-des-Maures. La décision finale doit rester fondée sur une toiture mesurée, un horizon observé et des documents réglementaires consultés dans leur version applicable à Le Cannet-des-Maures.",
+      "habitat": "Pour le résidentiel comme pour l’activité, on rencontre un village, des quartiers résidentiels, des zones logistiques et de grandes surfaces de toiture. La première visite doit produire un dossier simple : mesures, photos, nature de couverture, état visible, obstacles et cheminement électrique à Le Cannet-des-Maures. Il faut accéder aux combles lorsque cela est possible, identifier le type de couverture et vérifier la tenue du support avec le professionnel compétent à Le Cannet-des-Maures. Une rénovation est-elle prévue ? à Le Cannet-des-Maures Dans les logements occupés une partie de l’année, le profil électrique mérite une attention particulière à Le Cannet-des-Maures. Le choix se fait alors sur des éléments observables plutôt que sur une capacité théorique calculée trop tôt à Le Cannet-des-Maures.",
+      "urbanisme": "Pour éviter une conception déconnectée du site, il faut regarder les usages diurnes, la structure des bâtiments d’activité et les secteurs naturels voisins. La préparation gagne à réunir plan cadastral, vues du toit, coupe éventuelle et notice claire à Le Cannet-des-Maures. Ni l’ancienneté d’une maison ni la présence de panneaux voisins ne prouvent qu’un projet identique sera accepté à Le Cannet-des-Maures. Les cartes nationales sont précieuses pour repérer un enjeu, mais seule la lecture du dossier applicable permet de le qualifier à Le Cannet-des-Maures. En cas de doute, un échange préalable avec le service instructeur évite de transformer une hypothèse en règle à Le Cannet-des-Maures. Les délais doivent être intégrés au planning sans annoncer d’issue à l’avance à Le Cannet-des-Maures.",
+      "solarProfile": "La qualité du projet dépend ici d’un examen de les usages diurnes, la structure des bâtiments d’activité et les secteurs naturels voisins. Le potentiel se vérifie par étapes : lever de toiture, relevé des obstacles, scénario PVGIS, contrôle électrique et confrontation aux usages à Le Cannet-des-Maures. Le meilleur pan n’est pas forcément celui qui paraît le plus grand depuis la rue : obstacles, pente, accès et ombre annuelle peuvent inverser le classement à Le Cannet-des-Maures. Le profil de consommation indique si un usage diurne est régulier, occasionnel ou surtout estival à Le Cannet-des-Maures. Des usages saisonniers peuvent déplacer l’intérêt d’une configuration sans garantir sa rentabilité à Le Cannet-des-Maures.",
+      "budget": "À Le Cannet-des-Maures, les usages diurnes, la structure des bâtiments d’activité et les secteurs naturels voisins peuvent déplacer l’équilibre du devis. Le devis détaillé doit faire apparaître les contraintes de levage, la sécurisation, les reprises de couverture et le parcours électrique à Le Cannet-des-Maures. Le chiffrage mentionnera notamment les moyens d’accès, les renforcements confirmés, les protections électriques et la gestion des équipements déposés à Le Cannet-des-Maures. Il faut aussi préciser qui réalise les démarches, qui coordonne le raccordement et quels documents seront remis à Le Cannet-des-Maures. Le propriétaire peut demander une variante avec et sans travaux annexes pour comprendre les arbitrages à Le Cannet-des-Maures. Une rentabilité annoncée sans hypothèses détaillées n’est pas exploitable à Le Cannet-des-Maures."
+    }
+  },
+  {
+    "name": "Pignans",
+    "slug": "pignans",
+    "insee": "83092",
+    "postalCodes": [
+      "83790"
+    ],
+    "population": 4838,
+    "coordinates": [
+      6.2625,
+      43.2997
+    ],
+    "zone": "Cœur du Var et massif des Maures",
+    "related": [
+      "gonfaron",
+      "carnoules",
+      "puget-ville"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83092?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83092-pignans",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Pignans est 83092 et la commune utilise le code postal 83790.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 4 838 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2997 de latitude et 6.2625 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Pignans les masques liés à les ombres du massif, les arbres proches et l’accès aux toitures dans les rues anciennes, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83092.",
+      "Construire à Pignans le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Pour cadrer un projet à Pignans, il faut partir du territoire réel : le piémont nord du massif des Maures. Cette géographie produit des toitures et des contraintes très différentes selon le quartier à Pignans. L’analyse communale sert surtout à ne pas oublier un enjeu local avant la visite à Pignans. Ce portrait aide à organiser un premier rendez-vous : repérer le bâtiment, comprendre son occupation, relever les obstacles et identifier les démarches à prévoir à Pignans. Il relie ensuite ces constats aux besoins du logement ou de l’activité à Pignans. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Pignans.",
+      "habitat": "Le bâti local réunit un village ancien, des maisons de plaine et des quartiers remontant vers les versants boisés. Chaque catégorie appelle un relevé distinct de la charpente, de la couverture et des équipements en toiture à Pignans. Le mode de fixation, les charges, l’étanchéité et la circulation future doivent être explicités à Pignans. Le relevé doit aussi noter les pièces de couverture à reprendre et la façon d’acheminer les câbles sans dégrader l’enveloppe à Pignans. Qui possède le toit et qui consomme dans la journée ? à Pignans Pour les locaux professionnels, horaires d’activité, sécurité d’accès et continuité d’exploitation entrent dans le cahier des charges à Pignans.",
+      "urbanisme": "L’instruction d’un dossier doit intégrer les ombres du massif, les arbres proches et l’accès aux toitures dans les rues anciennes. Le document applicable et les servitudes doivent être consultés pour l’adresse exacte sur le Géoportail de l’urbanisme ou auprès de la commune à Pignans. La demande doit correspondre au bâtiment réel et à la solution envisagée à Pignans. Le plan de toiture doit montrer les équipements existants, l’alignement proposé et les parties visibles à Pignans. Il est prudent de conserver la référence des pages consultées et la date à Pignans. Conserver les réponses et versions consultées facilite le suivi du dossier à Pignans.",
+      "solarProfile": "Le profil solaire ne se résume pas à une orientation : les ombres du massif, les arbres proches et l’accès aux toitures dans les rues anciennes peuvent changer le résultat. Un relevé d’horizon sur le toit permet de distinguer une ombre brève d’un masque durable à Pignans. Les données climatiques servent à simuler, tandis que la visite révèle les obstacles absents du modèle à Pignans. Le choix de puissance doit aussi regarder ce qui est consommé lorsque le soleil est disponible à Pignans. Ce diagnostic peut conduire à préférer une surface plus petite mais mieux dégagée à Pignans. L’autoconsommation s’analyse à partir des factures et, si disponible, d’une courbe de charge, en séparant clairement les usages existants des projets d’équipement à Pignans.",
+      "budget": "À Pignans, un budget crédible doit refléter les ombres du massif, les arbres proches et l’accès aux toitures dans les rues anciennes. Le devis devrait séparer matériel, pose, accès, travaux de toiture, adaptation électrique et démarches incluses à Pignans. Sur un bâtiment professionnel, les interruptions d’activité et procédures de sécurité méritent une ligne spécifique à Pignans. Aucun prix moyen communal ne remplace cette décomposition à Pignans. Les éventuels mécanismes d’aide sont traités à part, après vérification officielle à Pignans. Comparer aussi les exclusions, les assurances et le service après-vente évite qu’un montant initialement bas masque un périmètre incomplet à Pignans."
+    }
+  },
+  {
+    "name": "Flayosc",
+    "slug": "flayosc",
+    "insee": "83058",
+    "postalCodes": [
+      "83780"
+    ],
+    "population": 4673,
+    "coordinates": [
+      6.3577,
+      43.5441
+    ],
+    "zone": "Dracénie",
+    "related": [
+      "trans-en-provence",
+      "les-arcs",
+      "le-cannet-des-maures"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83058?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83058-flayosc",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Flayosc est 83058 et la commune utilise le code postal 83780.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 4 673 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.5441 de latitude et 6.3577 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Flayosc les masques liés à les pins et chênes proches, les ruptures de pente et la perception depuis le centre ancien, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83058.",
+      "Construire à Flayosc le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "À Flayosc, une étude sérieuse commence par la lecture du paysage local : les collines de la Dracénie, à l’ouest de Draguignan. Le territoire ne peut pas être réduit à une moyenne d’ensoleillement à Flayosc. Les différences de pente, d’altitude relative, de végétation et de densité bâtie modifient la conception à Flayosc. Le propriétaire dispose alors d’une base concrète pour interroger les entreprises à Flayosc. Cette discipline aide à demander des variantes comparables plutôt qu’une solution standard à Flayosc. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à Flayosc.",
+      "habitat": "Le parc immobilier de Flayosc combine un village resserré et un habitat pavillonnaire diffus sur des terrains souvent arborés. La surface visible sur une vue aérienne n’est pas nécessairement exploitable à Flayosc. Quel est l’âge de la couverture ? à Flayosc Les ombres de cheminées ou d’arbres doivent être suivies au fil des saisons à Flayosc. Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à Flayosc. Cette lecture du bâti donne des devis plus comparables et limite les oublis de chantier à Flayosc.",
+      "urbanisme": "Sur le plan réglementaire, les pins et chênes proches, les ruptures de pente et la perception depuis le centre ancien imposent une lecture située. Une parcelle peut relever de prescriptions qui ne se lisent pas à l’échelle communale à Flayosc. Elle porte sur la zone, les règles d’aspect, les servitudes et les risques pouvant affecter l’organisation des travaux à Flayosc. Une insertion sobre peut comparer plusieurs positions sur le toit à Flayosc. Les données de risques servent à anticiper l’accès et les protections, non à déclarer une toiture apte à Flayosc. Cette séparation entre autorisation, technique et prévention évite des conclusions trop rapides à Flayosc.",
+      "solarProfile": "À Flayosc, les pins et chênes proches, les ruptures de pente et la perception depuis le centre ancien méritent autant d’attention que la surface disponible. La simulation commence après les mesures, non avant à Flayosc. Elle teste la disposition des modules sans condamner les accès de toiture à Flayosc. Une estimation issue de PVGIS reste un outil de prévision, pas une mesure future à Flayosc. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à Flayosc. Cette transparence vaut davantage qu’une promesse de résultat attachée à la commune à Flayosc.",
+      "budget": "Le chiffrage gagne à isoler les conséquences de les pins et chênes proches, les ruptures de pente et la perception depuis le centre ancien. Une comparaison utile aligne puissance proposée, équipements, protections, échafaudage, raccordement et remise en état à Flayosc. Chacune doit chiffrer la même implantation, les mêmes travaux préparatoires et le même niveau de finition à Flayosc. Un calendrier réaliste réserve du temps aux autorisations et au raccordement à Flayosc. Il convient de vérifier la qualification et l’assurance de l’entreprise pour les travaux concernés, sans se fier à une simple mention publicitaire à Flayosc. Pour les subventions ou primes, seule l’éligibilité confirmée par les organismes compétents peut être retenue, jamais une annonce commerciale non vérifiée à Flayosc."
+    }
+  },
+  {
+    "name": "Puget-Ville",
+    "slug": "puget-ville",
+    "insee": "83100",
+    "postalCodes": [
+      "83390"
+    ],
+    "population": 4610,
+    "coordinates": [
+      6.1646,
+      43.2809
+    ],
+    "zone": "Cœur du Var",
+    "related": [
+      "carnoules",
+      "pierrefeu-du-var",
+      "rocbaron"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83100?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83100-puget-ville",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Puget-Ville est 83100 et la commune utilise le code postal 83390.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 4 610 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2809 de latitude et 6.1646 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Puget-Ville les masques liés à le vent, les lisières boisées et l’adaptation aux charpentes de différents âges, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83100.",
+      "Construire à Puget-Ville le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Le contexte de Puget-Ville se comprend d’abord par la dépression intérieure entre plaine agricole et massif des Maures. Cette implantation explique pourquoi deux adresses proches peuvent appeler des solutions différentes à Puget-Ville. L’approche pertinente croise cartographie, visite et documents du propriétaire à Puget-Ville. Il convient de relever la forme du toit, les équipements déjà présents et les périodes de consommation à Puget-Ville. Les données administratives confirment l’identité du lieu, tandis que le relevé sur place éclaire la faisabilité technique à Puget-Ville. En revanche, ces repères permettent d’identifier les bons interlocuteurs et de comparer des propositions portant sur un périmètre identique à Puget-Ville.",
+      "habitat": "À Puget-Ville, les supports possibles vont de un bourg, des maisons récentes et des bâtiments ruraux répartis autour des terres cultivées. Cette variété interdit de dimensionner à partir d’une photographie de façade à Puget-Ville. Les secteurs diffus peuvent ajouter une longueur de câble ou un accès complexe ; les rues plus serrées peuvent imposer une logistique différente à Puget-Ville. Les bâtiments entourés de jardins demandent un relevé des arbres sans présumer qu’ils seront taillés à Puget-Ville. Pour un bâtiment d’activité, il faut localiser lanterneaux, zones fragiles et cheminements de maintenance à Puget-Ville. Le choix se fait alors sur des éléments observables plutôt que sur une capacité théorique calculée trop tôt à Puget-Ville.",
+      "urbanisme": "Le premier filtre d’urbanisme concerne le vent, les lisières boisées et l’adaptation aux charpentes de différents âges. La bonne pratique consiste à identifier la parcelle, télécharger les pièces opposables et demander confirmation de la procédure à Puget-Ville. Le service urbanisme pourra alors répondre sur une proposition concrète plutôt que sur une question générale à Puget-Ville. Un photomontage honnête, pris depuis les espaces pertinents, aide à expliquer la proposition à Puget-Ville. Les risques recensés par l’État complètent cette lecture sans remplacer les prescriptions locales à Puget-Ville. Les délais doivent être intégrés au planning sans annoncer d’issue à l’avance à Puget-Ville.",
+      "solarProfile": "L’évaluation énergétique doit mettre en regard le vent, les lisières boisées et l’adaptation aux charpentes de différents âges. Il convient de tester au moins une implantation principale et une variante plus compacte à Puget-Ville. Dans un environnement contrasté, la mesure de l’horizon évite les raccourcis fondés sur une orientation théorique à Puget-Ville. Une modélisation peut comparer orientations ou inclinaisons, mais elle ne valide ni la structure ni l’étanchéité à Puget-Ville. Les pertes retenues doivent rester explicites à Puget-Ville. Aucun profil municipal ne peut annoncer la production d’une adresse ; il peut seulement orienter les contrôles qui rendent l’estimation défendable à Puget-Ville.",
+      "budget": "Comparer des devis suppose de faire préciser le traitement de le vent, les lisières boisées et l’adaptation aux charpentes de différents âges. Il faut distinguer les dépenses indispensables des options de confort ou d’évolution à Puget-Ville. Pour les grandes surfaces, l’étude structurelle ou les dispositifs de circulation peuvent constituer des postes autonomes à Puget-Ville. Les variantes peuvent alors porter sur l’implantation ou le dimensionnement plutôt que sur des omissions à Puget-Ville. Il est prudent de garder une réserve pour les travaux révélés par la visite, sans inventer un pourcentage standard à Puget-Ville. Une rentabilité annoncée sans hypothèses détaillées n’est pas exploitable à Puget-Ville."
+    }
+  },
+  {
+    "name": "Grimaud",
+    "slug": "grimaud",
+    "insee": "83068",
+    "postalCodes": [
+      "83310"
+    ],
+    "population": 4587,
+    "coordinates": [
+      6.5097,
+      43.2822
+    ],
+    "zone": "Golfe de Saint-Tropez",
+    "related": [
+      "cavalaire-sur-mer",
+      "le-cannet-des-maures",
+      "le-lavandou"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83068?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83068-grimaud",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Grimaud est 83068 et la commune utilise le code postal 83310.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 4 587 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2822 de latitude et 6.5097 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Grimaud les masques liés à la covisibilité patrimoniale, l’air marin, les zones humides et les ombres de végétation, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83068.",
+      "Construire à Grimaud le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Avant de parler de panneaux à Grimaud, le bon point de départ reste le golfe de Saint-Tropez, des pentes du village ancien jusqu’aux quartiers littoraux. Le paysage local oriente les choix sans fournir de réponse automatique à Grimaud. Une visite doit donc distinguer relief, végétation, accès et voisinage immédiat à Grimaud. Elle doit être complétée par l’adresse exacte, les plans disponibles, des vues de toiture et le profil de consommation à Grimaud. La décision finale doit rester fondée sur une toiture mesurée, un horizon observé et des documents réglementaires consultés dans leur version applicable à Grimaud. Cette méthode privilégie les décisions vérifiables et laisse de côté les chiffres commerciaux impossibles à confirmer sans étude d’adresse à Grimaud.",
+      "habitat": "L’habitat observable à l’échelle communale associe un bourg perché, des domaines, des villas et un tissu lacustre côtier très particulier. Un inventaire utile sépare couverture, structure, étanchéité, réseau électrique et usages à Grimaud. Sur une maison, combles, ventilation et tableau électrique sont déterminants à Grimaud. Il est également utile de photographier le tableau, le compteur et le parcours probable des câbles avant consultation à Grimaud. Dans les logements occupés une partie de l’année, le profil électrique mérite une attention particulière à Grimaud. Où se trouvent les protections électriques et les accès de maintenance ? à Grimaud",
+      "urbanisme": "À Grimaud, la préparation administrative gagne à examiner la covisibilité patrimoniale, l’air marin, les zones humides et les ombres de végétation. Avant devis définitif, le porteur de projet devrait relever le zonage et les servitudes attachés à son unité foncière à Grimaud. La présence d’un centre ancien ne permet pas de déduire une règle uniforme à Grimaud. Une toiture peu visible n’est pas automatiquement libre de prescriptions ; inversement, un contexte patrimonial n’interdit pas par principe tout équipement à Grimaud. En cas de doute, un échange préalable avec le service instructeur évite de transformer une hypothèse en règle à Grimaud. Si le bâtiment appartient à une copropriété ou à plusieurs propriétaires, l’autorisation privée doit aussi être traitée indépendamment de l’accord administratif à Grimaud.",
+      "solarProfile": "Le diagnostic de toiture commence utilement par la covisibilité patrimoniale, l’air marin, les zones humides et les ombres de végétation. Le contrôle des ombres doit couvrir les périodes où le soleil est plus bas, et pas seulement une visite estivale à Grimaud. L’orientation et l’inclinaison doivent ensuite être croisées avec les consommations horaires, pas seulement avec une production annuelle simulée à Grimaud. Le plan électrique vérifie ensuite où raccorder et protéger l’installation à Grimaud. Des usages saisonniers peuvent déplacer l’intérêt d’une configuration sans garantir sa rentabilité à Grimaud. Les valeurs issues d’un logiciel doivent rester rattachées à une version, des paramètres et une adresse, afin que le propriétaire puisse comprendre les écarts entre offres à Grimaud.",
+      "budget": "Le coût final dépend moins d’un tarif communal que de la covisibilité patrimoniale, l’air marin, les zones humides et les ombres de végétation. Demander un tableau poste par poste permet d’identifier ce qui reste à la charge du propriétaire à Grimaud. Une option ne se compare correctement que si son périmètre est explicite à Grimaud. Sur une copropriété, études et décisions collectives peuvent modifier le calendrier à Grimaud. Le propriétaire peut demander une variante avec et sans travaux annexes pour comprendre les arbitrages à Grimaud. Cette présentation évite de confondre remise commerciale, soutien public et économie projetée à Grimaud."
+    }
+  },
+  {
+    "name": "Gonfaron",
+    "slug": "gonfaron",
+    "insee": "83067",
+    "postalCodes": [
+      "83590"
+    ],
+    "population": 4496,
+    "coordinates": [
+      6.2978,
+      43.3149
+    ],
+    "zone": "Cœur du Var et plaine des Maures",
+    "related": [
+      "pignans",
+      "le-cannet-des-maures",
+      "carnoules"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83067?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83067-gonfaron",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Gonfaron est 83067 et la commune utilise le code postal 83590.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 4 496 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.3149 de latitude et 6.2978 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Gonfaron les masques liés à les versants boisés, le risque de masques proches et la ventilation des toitures en été, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83067.",
+      "Construire à Gonfaron le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Gonfaron présente un cadre précis : la plaine intérieure au pied du massif des Maures. Ce cadre mêle plusieurs réalités bâties, parfois à faible distance à Gonfaron. Entre centre, extensions et secteurs plus ouverts, les masques et les formes urbaines changent rapidement à Gonfaron. Un diagnostic prudent observe le toit à plusieurs heures, note les obstacles et vérifie l’état du support à Gonfaron. Les coordonnées du centre communal donnent un repère géographique ; elles ne remplacent ni le relevé du bâtiment ni l’étude du raccordement à Gonfaron. Elle rend aussi visibles les sujets qui nécessitent l’avis d’un couvreur, d’un électricien, du service urbanisme ou du gestionnaire de réseau à Gonfaron.",
+      "habitat": "Les situations de toiture reflètent un village compact, des faubourgs, des maisons et des bâtiments liés aux activités agricoles. Les contraintes ne sont pas les mêmes sur une petite tuile, une toiture-terrasse ou un grand rampant à Gonfaron. Cheminées, fenêtres de toit, antennes, terrasses techniques et reculs de sécurité fragmentent l’espace à Gonfaron. Une rénovation est-elle prévue ? à Gonfaron En copropriété, le statut du toit et les consommations communes conditionnent la discussion à Gonfaron. Ce socle commun permet d’évaluer plusieurs implantations sans masquer les travaux préalables nécessaires à Gonfaron.",
+      "urbanisme": "Le contexte invite à vérifier les versants boisés, le risque de masques proches et la ventilation des toitures en été avant d’arrêter le dessin. Le Géoportail de l’urbanisme fournit un point d’entrée, à compléter par les indications de la mairie lorsque le dossier publié ne suffit pas à Gonfaron. Le zonage, les servitudes et les éventuels périmètres de protection sont donc à vérifier sur des sources à jour à Gonfaron. Les cartes nationales sont précieuses pour repérer un enjeu, mais seule la lecture du dossier applicable permet de le qualifier à Gonfaron. Les informations de Géorisques signalent aussi les sujets à approfondir pour le chantier, notamment accès ou ruissellement, sans constituer une étude structurelle à Gonfaron.",
+      "solarProfile": "Dans ce secteur, les versants boisés, le risque de masques proches et la ventilation des toitures en été structurent le scénario photovoltaïque. La méthode la plus robuste relie trois jeux d’informations : géométrie du toit, horizon environnant et courbe des besoins à Gonfaron. Une photographie panoramique, la hauteur des obstacles et la géométrie des pans permettent de construire des hypothèses transparentes à Gonfaron. Le profil de consommation indique si un usage diurne est régulier, occasionnel ou surtout estival à Gonfaron. Elle doit mentionner ses paramètres à Gonfaron. Pour comparer deux offres, il faut demander le même périmètre, les mêmes hypothèses de pertes et une représentation lisible des zones laissées libres à Gonfaron.",
+      "budget": "Pour budgéter sans raccourci, il faut documenter les versants boisés, le risque de masques proches et la ventilation des toitures en été. Le budget doit couvrir la vie pratique du chantier : accès, protection des occupants, manutention, nettoyage et réception documentaire à Gonfaron. Les écarts peuvent venir d’un cheminement plus long ou d’une préparation de couverture, pas seulement du choix des modules à Gonfaron. Il faut aussi préciser qui réalise les démarches, qui coordonne le raccordement et quels documents seront remis à Gonfaron. Les économies futures ne doivent pas être présentées comme certaines : elles dépendent des usages, du contrat et du fonctionnement réel à Gonfaron. Les conditions de paiement suivent enfin des étapes contrôlables du projet à Gonfaron."
+    }
+  },
+  {
+    "name": "Vinon-sur-Verdon",
+    "slug": "vinon-sur-verdon",
+    "insee": "83150",
+    "postalCodes": [
+      "83560"
+    ],
+    "population": 4464,
+    "coordinates": [
+      5.8017,
+      43.7214
+    ],
+    "zone": "Verdon et Durance",
+    "related": [
+      "pourrieres",
+      "tourves",
+      "nans-les-pins"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83150?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83150-vinon-sur-verdon",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Vinon-sur-Verdon est 83150 et la commune utilise le code postal 83560.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 4 464 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.7214 de latitude et 5.8017 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Vinon-sur-Verdon les masques liés à les cours d’eau, les horizons de plateau et les éventuelles servitudes autour des infrastructures, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83150.",
+      "Construire à Vinon-sur-Verdon le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "Dans la commune de Vinon-sur-Verdon, le projet doit composer avec la rencontre du Verdon et de la Durance, aux confins nord-ouest du Var. La commune offre donc un contexte, pas un rendement garanti à Vinon-sur-Verdon. L’objectif n’est pas d’annoncer une production abstraite, mais de hiérarchiser les vérifications : état du toit, ombres annuelles, capacité électrique et règles attachées à la parcelle à Vinon-sur-Verdon. Elle sépare les éléments certains, comme l’identité administrative, des hypothèses sur l’ombre ou la consommation à Vinon-sur-Verdon. Ce cadrage évite les promesses fondées sur le seul nom de la commune et prépare un échange plus précis avec l’urbanisme, le gestionnaire de réseau et les installateurs consultés à Vinon-sur-Verdon.",
+      "habitat": "La morphologie bâtie de Vinon-sur-Verdon rassemble un bourg de vallée, des quartiers résidentiels et des emprises d’activité sur des terrains ouverts et appelle un questionnaire propre au bâtiment. Ce mélange de formes bâties demande un questionnaire précis à Vinon-sur-Verdon. Il faut accéder aux combles lorsque cela est possible, identifier le type de couverture et vérifier la tenue du support avec le professionnel compétent à Vinon-sur-Verdon. Pour les grandes toitures, les zones non porteuses et les dispositifs de sécurité sont à cartographier à Vinon-sur-Verdon. Les volumes anciens peuvent présenter des géométries irrégulières ; les constructions récentes ne dispensent pas du contrôle documentaire à Vinon-sur-Verdon. L’âge apparent ne suffit pas : seuls les documents disponibles et une inspection compétente permettent de qualifier le support à Vinon-sur-Verdon.",
+      "urbanisme": "La faisabilité formelle dépend notamment de les cours d’eau, les horizons de plateau et les éventuelles servitudes autour des infrastructures. La vérification réglementaire précède utilement la signature à Vinon-sur-Verdon. Ni l’ancienneté d’une maison ni la présence de panneaux voisins ne prouvent qu’un projet identique sera accepté à Vinon-sur-Verdon. Les règles peuvent varier entre centre, hameaux et extensions ; aucune conclusion ne doit être transposée d’un quartier à l’autre à Vinon-sur-Verdon. Les contraintes de sécurité du chantier relèvent d’une autre analyse à Vinon-sur-Verdon. Mieux vaut obtenir une position écrite avant de commander du matériel ou de figer le calendrier à Vinon-sur-Verdon.",
+      "solarProfile": "Pour estimer le potentiel sans le surpromettre, observons les cours d’eau, les horizons de plateau et les éventuelles servitudes autour des infrastructures. Une étude utile documente les masques proches et lointains, puis explique comment ils sont intégrés au calcul à Vinon-sur-Verdon. Le meilleur pan n’est pas forcément celui qui paraît le plus grand depuis la rue : obstacles, pente, accès et ombre annuelle peuvent inverser le classement à Vinon-sur-Verdon. La ventilation sous les modules et la tenue des composants aux conditions locales font partie de la conception à Vinon-sur-Verdon. Les chiffres transmis au propriétaire devraient être accompagnés de leurs sources et marges d’incertitude à Vinon-sur-Verdon. La décision compare plusieurs implantations en tenant compte de la maintenance, de la sécurité et des équipements déjà présents à Vinon-sur-Verdon.",
+      "budget": "La bonne enveloppe se construit après avoir qualifié les cours d’eau, les horizons de plateau et les éventuelles servitudes autour des infrastructures. Une enveloppe fiable vient d’un diagnostic partagé par les entreprises consultées à Vinon-sur-Verdon. Le chiffrage mentionnera notamment les moyens d’accès, les renforcements confirmés, les protections électriques et la gestion des équipements déposés à Vinon-sur-Verdon. Les hypothèses de consommation employées dans le bilan financier seront annexées à Vinon-sur-Verdon. Le calcul économique utilisera des hypothèses datées de consommation et de contrat, avec un scénario prudent à Vinon-sur-Verdon. Garanties, maintenance et responsabilités doivent être lues avant signature à Vinon-sur-Verdon."
+    }
+  },
+  {
+    "name": "Carnoules",
+    "slug": "carnoules",
+    "insee": "83033",
+    "postalCodes": [
+      "83660"
+    ],
+    "population": 4388,
+    "coordinates": [
+      6.1978,
+      43.2921
+    ],
+    "zone": "Cœur du Var",
+    "related": [
+      "puget-ville",
+      "pignans",
+      "pierrefeu-du-var"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83033?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.insee.fr/fr/metadonnees/geographie/commune/83033-carnoules",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code officiel INSEE de Carnoules est 83033 et la commune utilise le code postal 83660.",
+      "La population fournie par l’API géographique de l’État dans l’extraction utilisée est de 4 388 habitants.",
+      "Le centre géographique renvoyé par cette même API se situe vers 43.2921 de latitude et 6.1978 de longitude."
+    ],
+    "angles": [
+      "Cartographier pour Carnoules les masques liés à les nuisances de chantier près des voies, les lisières boisées et les charpentes de bâtiments hétérogènes, puis relever l’horizon depuis chaque pan réellement accessible.",
+      "Comparer une implantation discrète sur le bâti existant avec une variante optimisée, après lecture des règles applicables à la parcelle 83033.",
+      "Construire à Carnoules le dimensionnement à partir des consommations diurnes du bâtiment et d’une simulation PVGIS paramétrée pour les coordonnées locales."
+    ],
+    "blocks": {
+      "intro": "La diversité de Carnoules tient à la plaine intérieure au nord des Maures, structurée par les liaisons ferroviaires et routières. Le point important est la variété des situations à l’intérieur du même code communal à Carnoules. Une maison dégagée, une copropriété et un local professionnel ne se traitent ni avec le même calendrier ni avec les mêmes responsabilités à Carnoules. Le profil communal sert à préparer les questions, jamais à conclure pour une parcelle à Carnoules. Aucune estimation sérieuse ne peut être déduite de la population ou du code postal à Carnoules. La décision finale doit rester fondée sur une toiture mesurée, un horizon observé et des documents réglementaires consultés dans leur version applicable à Carnoules.",
+      "habitat": "Pour le résidentiel comme pour l’activité, on rencontre un bourg, des quartiers pavillonnaires et des bâtiments d’activité proches des axes. La première visite doit produire un dossier simple : mesures, photos, nature de couverture, état visible, obstacles et cheminement électrique à Carnoules. La réfection éventuelle du toit doit être envisagée avant la pose, afin d’éviter une dépose prématurée des équipements à Carnoules. Sur un collectif, l’accès, les parties communes et la décision de copropriété s’ajoutent au diagnostic à Carnoules. Si plusieurs bâtiments occupent la parcelle, leur consommation et leur statut doivent être distingués à Carnoules. Dans les résidences permanentes, les usages diurnes peuvent être décrits à partir de factures, sans extrapolation à Carnoules.",
+      "urbanisme": "Pour éviter une conception déconnectée du site, il faut regarder les nuisances de chantier près des voies, les lisières boisées et les charpentes de bâtiments hétérogènes. La préparation gagne à réunir plan cadastral, vues du toit, coupe éventuelle et notice claire à Carnoules. Les prescriptions d’aspect peuvent orienter la trame, la couleur, la visibilité ou l’emplacement, mais elles doivent être lues et non supposées à Carnoules. Il faut décrire l’aspect prévu, la position des panneaux et leur visibilité dans le dossier adapté à Carnoules. Présenter une implantation cohérente et ses alternatives rend l’échange plus constructif à Carnoules. La démarche électrique et la démarche d’urbanisme restent distinctes, même si leur calendrier doit être coordonné à Carnoules.",
+      "solarProfile": "La qualité du projet dépend ici d’un examen de les nuisances de chantier près des voies, les lisières boisées et les charpentes de bâtiments hétérogènes. Le potentiel se vérifie par étapes : lever de toiture, relevé des obstacles, scénario PVGIS, contrôle électrique et confrontation aux usages à Carnoules. Les parties de toit sont classées selon leur accès, leur continuité et leur proximité du point électrique à Carnoules. PVGIS peut fournir un scénario de référence, à condition de saisir la position et les paramètres du projet à Carnoules. Si plusieurs scénarios sont proposés, leurs hypothèses doivent rester identiques pour être comparables à Carnoules. Demander au devis les hypothèses de calcul, le plan des chaînes et le traitement des zones ombragées facilite une comparaison technique sérieuse à Carnoules.",
+      "budget": "À Carnoules, les nuisances de chantier près des voies, les lisières boisées et les charpentes de bâtiments hétérogènes peuvent déplacer l’équilibre du devis. Le devis détaillé doit faire apparaître les contraintes de levage, la sécurisation, les reprises de couverture et le parcours électrique à Carnoules. Une toiture à reprendre, une tranchée ou une mise à niveau électrique doivent apparaître séparément à Carnoules. Les aides éventuelles, règles fiscales ou conditions de vente peuvent évoluer : elles doivent être vérifiées au moment du projet sur les portails publics compétents à Carnoules. Les offres seront comparées toutes taxes et prestations comprises, en signalant les réserves à Carnoules."
+    }
+  }
+]

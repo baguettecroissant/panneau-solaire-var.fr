@@ -1,0 +1,12 @@
+# Panneau Solaire Var
+
+Site indépendant d'information et de mise en relation pour les projets photovoltaïques dans le Var.
+
+## Pages principales
+- https://panneau-solaire-var.fr/
+- https://panneau-solaire-var.fr/communes/
+- https://panneau-solaire-var.fr/tarifs/
+- https://panneau-solaire-var.fr/guides/
+- https://panneau-solaire-var.fr/devis/
+
+Les pages communales présentent des priorités de vérification locales et ne constituent ni une étude technique ni une offre d'un installateur local.

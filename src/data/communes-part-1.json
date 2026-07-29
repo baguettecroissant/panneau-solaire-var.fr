@@ -1,0 +1,1225 @@
+[
+  {
+    "name": "Toulon",
+    "slug": "toulon",
+    "insee": "83137",
+    "postalCodes": [
+      "83000",
+      "83100",
+      "83200"
+    ],
+    "population": 179116,
+    "coordinates": {
+      "longitude": 5.9334,
+      "latitude": 43.1364
+    },
+    "zone": "Métropole toulonnaise et rade",
+    "related": [
+      "la-valette-du-var",
+      "la-seyne-sur-mer",
+      "ollioules"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83137?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Toulon est 83137; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83000, 83100, 83200.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 179 116 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place toitures-terrasses, ombres d’immeubles voisins, équipements techniques déjà présents et consommations diurnes, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle la densité, les vues depuis les hauteurs, les servitudes et le règlement applicable à chaque adresse, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément l’accès au toit, la gouvernance de copropriété et les contraintes de chantier en ville, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À Toulon, le secteur Métropole toulonnaise et rade réunit un tissu très urbain mêlant immeubles, copropriétés, maisons de quartiers et grands équipements. Avant un chiffrage à Toulon, il convient de contrôler le toit, son accès, les zones d’ombre et le tableau électrique. Pour Toulon, les coordonnées de la commune fournies par l’API ne jouent qu’un rôle d’identification. Pour Toulon, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse. En réunissant ces éléments, le propriétaire de Toulon peut écarter les options fragiles et demander une simulation dont les paramètres, limites et besoins de maintenance sont réellement visibles. Une décision solide décrit à Toulon ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir.",
+      "habitat": "Le parc bâti de Toulon se caractérise par un tissu très urbain mêlant immeubles, copropriétés, maisons de quartiers et grands équipements. Pour Toulon, les ombres d’un arbre, d’une cheminée ou d’un volume mitoyen sont relevées selon leur durée. Les commerces et ateliers de Toulon appellent une lecture des consommations horaires et des contraintes de sécurité du site. Sur une grande parcelle de Toulon, une annexe éloignée peut ajouter câbles, tranchée et pertes évitables. Pour Toulon, enfin, les consommations sont rattachées à leurs horaires. Pour Toulon, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément.",
+      "urbanisme": "À Toulon, une faisabilité technique ne vaut pas autorisation. Les pièces disponibles sur le portail national indiquent le cadre publié; à Toulon, leur version et leur portée sont à confirmer auprès de l’autorité instructrice. Le service compétent de Toulon peut préciser la formalité et les pièces attendues sans préjuger de la décision. Pour Toulon, une contrainte repérée conduit à adapter le projet, pas à inventer une interdiction générale. Pour Toulon, conserver les échanges et références consultées facilite les corrections. En consultant aussi les risques localisés, le maître d’ouvrage évite qu’une contrainte connue de Toulon apparaisse après le choix du matériel.",
+      "solarProfile": "Le diagnostic solaire de Toulon doit examiner toitures-terrasses, ombres d’immeubles voisins, équipements techniques déjà présents et consommations diurnes. Les contraintes propres à Toulon sont alors rapprochées de la charpente, de l’étanchéité et des passages de câbles. Pour Toulon, les rives, passages techniques et accès de secours ne sont pas remplis pour gagner quelques modules. Pour Toulon, si plusieurs versants sont comparés, la sécurité d’accès et la simplicité électrique comptent autant que la surface. Pour Toulon, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes. Pour Toulon, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables.",
+      "budget": "Le chiffrage d’un projet à Toulon doit faire apparaître l’accès au toit, la gouvernance de copropriété et les contraintes de chantier en ville. À Toulon, les offres doivent séparer matériel, main-d’œuvre, protections électriques, accès au toit, démarches et éventuelle reprise du support. Pour Toulon, les exclusions et responsabilités sont écrites, comme les références et garanties. Pour Toulon, le coût d’une couverture déjà fatiguée ne doit pas être présenté comme une dépense créée par le solaire. Pour Toulon, les conditions d’une aide ou d’une valorisation sont recherchées sur un site public juste avant engagement."
+    }
+  },
+  {
+    "name": "La Seyne-sur-Mer",
+    "slug": "la-seyne-sur-mer",
+    "insee": "83126",
+    "postalCodes": [
+      "83500"
+    ],
+    "population": 63732,
+    "coordinates": {
+      "longitude": 5.8789,
+      "latitude": 43.0837
+    },
+    "zone": "Rade de Toulon, versant ouest",
+    "related": [
+      "ollioules",
+      "six-fours-les-plages",
+      "toulon"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83126?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de La Seyne-sur-Mer est 83126; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83500.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 63 732 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place l’air marin, les masques du relief, les terrasses techniques et la tenue des fixations, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les covisibilités depuis la rade, les secteurs patrimoniaux éventuels et les règles propres à la parcelle, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la corrosion, l’accès, les études de structure et la coordination en copropriété, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Étudier La Seyne-sur-Mer depuis le seul ensoleillement du Var ferait oublier le secteur Rade de Toulon, versant ouest et ses bâtiments: des quartiers de maisons, des ensembles collectifs, des anciens secteurs d’activité et un littoral habité. Pour chaque adresse de La Seyne-sur-Mer, l’étude devrait noter les dimensions, l’inclinaison, les obstacles, l’état de la couverture et le chemin jusqu’au tableau. Pour La Seyne-sur-Mer, les factures récentes précisent ensuite quand l’électricité est réellement utilisée. Pour La Seyne-sur-Mer, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse. Pour La Seyne-sur-Mer, les documents opposables et les risques complètent enfin la lecture technique.",
+      "habitat": "Maisons, immeubles et bâtiments économiques ne posent pas les mêmes questions à La Seyne-sur-Mer, où l’on trouve des quartiers de maisons, des ensembles collectifs, des anciens secteurs d’activité et un littoral habité. Pour La Seyne-sur-Mer, en collectif, le procès-verbal, le règlement et l’accès à la terrasse complètent l’examen matériel. Un commerce ou un atelier de La Seyne-sur-Mer demande de préserver accès, sécurité et continuité d’activité. Pour La Seyne-sur-Mer, une dépendance agricole ou domestique est évaluée selon sa solidité et sa distance au point de livraison. À La Seyne-sur-Mer, ces observations doivent rester liées au bâtiment visité. Pour La Seyne-sur-Mer, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément.",
+      "urbanisme": "À La Seyne-sur-Mer, le volet réglementaire doit avancer en parallèle du diagnostic de toiture. Le Géoportail de l’urbanisme aide à retrouver zonage, règlement et servitudes publiés pour La Seyne-sur-Mer, puis le service compétent confirme leur lecture pour la parcelle. Pour La Seyne-sur-Mer, les abords, paysages ou risques se vérifient au niveau parcellaire; aucune étiquette communale ne suffit. Pour La Seyne-sur-Mer, le plan déposé doit montrer les équipements tels qu’ils seront posés, y compris leur saillie. Pour La Seyne-sur-Mer, les vues, coupes et choix de finition gagnent à être préparés tôt. En consultant aussi les risques localisés, le maître d’ouvrage évite qu’une contrainte connue de La Seyne-sur-Mer apparaisse après le choix du matériel.",
+      "solarProfile": "À La Seyne-sur-Mer, l’analyse technique porte en priorité sur l’air marin, les masques du relief, les terrasses techniques et la tenue des fixations. Sur le bâtiment de La Seyne-sur-Mer, le support, sa ventilation, les points singuliers et la proximité des protections électriques sont relevés. Pour La Seyne-sur-Mer, une terrasse ou un grand versant doit conserver des circulations pour inspection et intervention. Pour La Seyne-sur-Mer, comparer des pans implique aussi de comparer longueurs de câble, exposition au vent et facilité de contrôle. Pour La Seyne-sur-Mer, une simulation peut départager les variantes si elle cite ses entrées et ses limites. Pour La Seyne-sur-Mer, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables.",
+      "budget": "Le coût complet à La Seyne-sur-Mer doit intégrer la corrosion, l’accès, les études de structure et la coordination en copropriété. Les offres concernant La Seyne-sur-Mer précisent matériel, pose, génie électrique, formalités, contrôles et exclusions. Pour La Seyne-sur-Mer, marque, référence, garanties et exclusions restent lisibles. Pour La Seyne-sur-Mer, toute aide éventuelle est contrôlée au moment du choix auprès d’une source publique, car ses conditions peuvent changer. Pour La Seyne-sur-Mer, les dispositifs publics et tarifs applicables sont revérifiés avant signature. Le scénario financier de La Seyne-sur-Mer s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Fréjus",
+    "slug": "frejus",
+    "insee": "83061",
+    "postalCodes": [
+      "83370",
+      "83600"
+    ],
+    "population": 59719,
+    "coordinates": {
+      "longitude": 6.7848,
+      "latitude": 43.4553
+    },
+    "zone": "Est varois, plaine de l’Argens et littoral",
+    "related": [
+      "saint-raphael",
+      "roquebrune-sur-argens",
+      "sainte-maxime"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83061?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Fréjus est 83061; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83370, 83600.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 59 719 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place l’horizon, les ombres proches, l’exposition marine selon le quartier et la compatibilité de la charpente, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le contexte archéologique ou patrimonial, les risques de la plaine et les prescriptions du document d’urbanisme, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément les protections électriques, la structure, les accès et les adaptations liées au bâtiment, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le profil de Fréjus, dans Est varois, plaine de l’Argens et littoral, associe un parc varié entre centre ancien, résidences, lotissements, commerces et bâtiments d’activité. Pour Fréjus, le point central fourni par l’administration sert uniquement à identifier le territoire; une simulation exige l’emplacement du bâtiment. Pour Fréjus, il faut aussi lire les consommations pour distinguer un besoin régulier d’un appel saisonnier ou surtout nocturne. Pour Fréjus, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités. Pour Fréjus, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse. Une décision solide décrit à Fréjus ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir.",
+      "habitat": "À Fréjus, le diagnostic du bâti doit refléter un parc varié entre centre ancien, résidences, lotissements, commerces et bâtiments d’activité. Pour Fréjus, pour un appartement collectif, le sujet porte sur la toiture commune, les gaines, les équipements techniques et les règles de décision. Pour les locaux professionnels de Fréjus, les horaires d’activité et les arrêts possibles orientent autrement l’étude. Pour Fréjus, arbres, cheminées, antennes et bâtiments voisins sont reportés sur un plan simple. Pour Fréjus, le relevé utile rassemble ainsi cotes, photographies, état apparent, accès sécurisé et usages du bâtiment, sans supposer qu’une grande surface constitue automatiquement le meilleur support. Pour Fréjus, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément.",
+      "urbanisme": "Avant de figer une implantation à Fréjus, l’adresse doit être recherchée dans les documents réglementaires disponibles. Pour Fréjus, zonage, règlement écrit et servitudes publiés au Géoportail constituent des indices vérifiables, non une autorisation implicite. Pour Fréjus, un enjeu paysager, patrimonial ou de risque ne signifie pas nécessairement refus, mais peut modifier position, couleur ou visibilité. Pour Fréjus, une attention patrimoniale, paysagère ou liée aux risques se traite avec des plans fidèles et une justification sobre. Pour Fréjus, les risques signalés sur GéoRisques sont également replacés à l’adresse. En consultant aussi les risques localisés, le maître d’ouvrage évite qu’une contrainte connue de Fréjus apparaisse après le choix du matériel.",
+      "solarProfile": "À Fréjus, le point technique sensible réunit l’horizon, les ombres proches, l’exposition marine selon le quartier et la compatibilité de la charpente. À Fréjus, la couverture et la charpente fixent ensuite les zones où une pose reste raisonnable. Pour Fréjus, un pan simple et accessible peut être préférable à une surface plus grande mais morcelée. Pour Fréjus, lorsque plusieurs orientations existent, l’étude compare leur production modélisée mais aussi leur complexité et leur exposition. Pour Fréjus, une simulation n’a de sens qu’avec coordonnées du bâtiment, géométrie et pertes explicitement saisies. Pour Fréjus, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables.",
+      "budget": "À Fréjus, une enveloppe réaliste dépend de les protections électriques, la structure, les accès et les adaptations liées au bâtiment. Pour Fréjus, chaque devis nomme les équipements et décrit ce qui reste à la charge du client. Pour Fréjus, une ligne distincte identifie les travaux de couverture sans lien direct avec l’équipement solaire. Pour Fréjus, les aides ou modalités de valorisation sont vérifiées sur les portails publics à la date de décision, sans être déduites d’office. Enfin, le budget de Fréjus doit inclure entretien prévisible et adaptations identifiées, tout en laissant de côté une extension dont l’usage électrique ne justifierait pas la complexité."
+    }
+  },
+  {
+    "name": "Hyères",
+    "slug": "hyeres",
+    "insee": "83069",
+    "postalCodes": [
+      "83400"
+    ],
+    "population": 55858,
+    "coordinates": {
+      "longitude": 6.2357,
+      "latitude": 43.1139
+    },
+    "zone": "Littoral hyérois et îles",
+    "related": [
+      "la-londe-les-maures",
+      "la-crau",
+      "carqueiranne"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83069?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Hyères est 83069; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83400.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 55 858 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place le vent, les embruns, les pins, le relief et les longues distances possibles entre toiture et tableau, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les sites protégés, les paysages, les risques et les règles qui changent fortement selon le secteur, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la robustesse mécanique, la reprise d’étanchéité, le cheminement des câbles et la maintenance, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Pour Hyères, le contexte Littoral hyérois et îles donne seulement le cadre initial; le terrain compte davantage. À Hyères, l’analyse rassemble un relevé du bâti, les obstacles autour du toit, l’historique de consommation et les projets futurs de l’occupant. Pour Hyères, les données administratives identifient correctement la commune mais ne prédisent rien pour la parcelle. À Hyères, documents d’urbanisme et informations sur les risques complètent ce diagnostic physique. Pour Hyères, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière. Une décision solide décrit à Hyères ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir.",
+      "habitat": "Comprendre une toiture à Hyères suppose de distinguer des immeubles centraux, des villas, des hameaux, des exploitations et des constructions proches du rivage. Pour Hyères, un immeuble ajoute les décisions de copropriété, les circulations communes et les équipements déjà installés en terrasse. Pour Hyères, les bâtiments professionnels imposent de connaître leurs charges, leurs lanterneaux et leur fonctionnement pendant les travaux. Pour Hyères, une dépendance ou un hangar n’est pertinent que si sa structure et sa liaison électrique sont adaptées. Pour Hyères, le dossier habitat doit donc décrire un support précis, pas seulement une catégorie de bâtiment. Pour Hyères, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément.",
+      "urbanisme": "Pour une adresse de Hyères, le document d’urbanisme opposable et les servitudes constituent le point de départ. Pour Hyères, le Géoportail de l’urbanisme rassemble les documents transmis, mais la parcelle, la date du document et les servitudes doivent être contrôlées avec soin. Pour Hyères, une visibilité depuis la rue ou la présence d’un bâtiment ancien appelle une vérification, jamais une conclusion automatique. Pour Hyères, un secteur ancien ou un paysage sensible n’entraîne pas la même réponse pour chaque adresse; seule l’instruction du projet précis tranche. Pour Hyères, les plans doivent rester identiques entre demande, devis et exécution. En consultant aussi les risques localisés, le maître d’ouvrage évite qu’une contrainte connue de Hyères apparaisse après le choix du matériel.",
+      "solarProfile": "Mesurer le potentiel à Hyères suppose d’abord de documenter le vent, les embruns, les pins, le relief et les longues distances possibles entre toiture et tableau. Les conditions de Hyères exigent aussi de vérifier fixations, étanchéité, ventilation arrière et chemin vers le tableau. Pour Hyères, les ombres sont qualifiées par durée et saison plutôt que supprimées arbitrairement du modèle. Pour Hyères, une autre orientation peut être retenue si elle simplifie accès, câblage ou maintenance. Pour Hyères, les paramètres météo ne compensent jamais des dimensions approximatives. Pour Hyères, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables.",
+      "budget": "À Hyères, le poste budgétaire ne se limite pas aux modules: la robustesse mécanique, la reprise d’étanchéité, le cheminement des câbles et la maintenance. Chaque proposition reçue à Hyères détaille support, fixations, protections, cheminement électrique, accès, démarches, contrôles et mise en service. Pour Hyères, les réparations de toiture antérieures au projet sont isolées du coût photovoltaïque. Pour Hyères, une aide annoncée n’est retenue qu’après contrôle sur une source institutionnelle à jour. Pour Hyères, aides et mécanismes de vente éventuels sont vérifiés dans leur version applicable au jour de la décision. Le scénario financier de Hyères s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Draguignan",
+    "slug": "draguignan",
+    "insee": "83050",
+    "postalCodes": [
+      "83300"
+    ],
+    "population": 40826,
+    "coordinates": {
+      "longitude": 6.4651,
+      "latitude": 43.5346
+    },
+    "zone": "Dracénie intérieure",
+    "related": [
+      "lorgues",
+      "vidauban",
+      "le-muy"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83050?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Draguignan est 83050; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83300.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 40 826 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les horizons de colline, l’ombrage végétal, la ventilation sous modules et l’état réel de la couverture, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le relief, les abords du centre ancien, les risques recensés et le zonage de la parcelle, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément le diagnostic de toiture, les échafaudages, les protections et les longueurs de raccordement, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Deux adresses de Draguignan peuvent relever du même secteur Dracénie intérieure tout en présentant des contraintes opposées. Une visite à Draguignan repère la géométrie utile, les ombres, les défauts de couverture et les conditions de circulation en toiture. Pour Draguignan, les usages électriques observés déterminent ensuite si une configuration répond au rythme du bâtiment. Pour Draguignan, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière. Pour Draguignan, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse. Une décision solide décrit à Draguignan ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir.",
+      "habitat": "À Draguignan, un habitat de ville-centre, des maisons sur les pentes, des copropriétés et des zones d’activités. Dans les copropriétés de Draguignan, une surface libre sur plan peut être réservée à la maintenance ou masquée par un édicule. Pour Draguignan, le deuxième observe l’environnement, notamment végétation, constructions voisines et relief visible. Pour Draguignan, le troisième décrit l’usage, depuis une maison occupée le soir jusqu’à un commerce actif en journée. Pour Draguignan, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne. Pour Draguignan, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément.",
+      "urbanisme": "Le cadre administratif de Draguignan ne peut pas être déduit du code postal. Après identification cadastrale, le portail national permet de chercher règlement graphique, texte et servitudes publiées pour Draguignan. Le service instructeur compétent pour Draguignan précise la démarche correspondant au bâtiment et au projet présenté. Pour Draguignan, l’implantation proposée est décrite par des plans cohérents, avec dimensions et aspect visibles. Pour Draguignan, il est préférable d’étudier une variante plutôt que de masquer une difficulté. En consultant aussi les risques localisés, le maître d’ouvrage évite qu’une contrainte connue de Draguignan apparaisse après le choix du matériel.",
+      "solarProfile": "Pour Draguignan, une étude de productible commence par les horizons de colline, l’ombrage végétal, la ventilation sous modules et l’état réel de la couverture. Sur le toit de Draguignan, l’examen porte ensuite sur portance, couverture, rives et emplacements électriques. Pour Draguignan, les chemins de maintenance, évacuations et équipements existants restent libres. Pour Draguignan, les dispositifs de sécurité, noues, rives et équipements techniques conservent leurs dégagements. Pour Draguignan, pour départager deux implantations, la simulation doit afficher données météo utilisées, ombrages retenus et consommation de référence. Pour Draguignan, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables.",
+      "budget": "À Draguignan, préparer le budget signifie d’abord quantifier le diagnostic de toiture, les échafaudages, les protections et les longueurs de raccordement. Pour Draguignan, références du matériel, garanties, protections et conditions d’accès sont précisées ligne par ligne. Pour Draguignan, les références évitent de confronter des matériels non équivalents sous une désignation vague. Pour Draguignan, les garanties sont lues avec leurs conditions, pas seulement leur durée affichée. Pour Draguignan, les aides ne sont intégrées qu’après vérification officielle datée. Le scénario financier de Draguignan s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Saint-Raphaël",
+    "slug": "saint-raphael",
+    "insee": "83118",
+    "postalCodes": [
+      "83530",
+      "83700"
+    ],
+    "population": 37113,
+    "coordinates": {
+      "longitude": 6.8483,
+      "latitude": 43.4582
+    },
+    "zone": "Estérel et littoral oriental",
+    "related": [
+      "frejus",
+      "roquebrune-sur-argens",
+      "sainte-maxime"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83118?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Saint-Raphaël est 83118; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83530, 83700.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 37 113 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les embruns, le vent, les pins, les ombres du relief et les contraintes d’accès en pente, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les paysages, les secteurs patrimoniaux, le risque incendie et les prescriptions à l’adresse, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément les fixations adaptées, l’élagage autorisé, la logistique et la maintenance en toiture difficile, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À Saint-Raphaël, commencer par choisir une puissance serait prématuré. Pour situer un projet à Saint-Raphaël, le centre administratif de l’API reste un repère cartographique, jamais une donnée de parcelle. Pour Saint-Raphaël, les consommations mensuelles, les usages de journée et les évolutions prévues donnent alors un cadre au dimensionnement. Pour Saint-Raphaël, les règles et risques attachés à la parcelle sont vérifiés avant de figer l’implantation. Une décision solide décrit à Saint-Raphaël ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir. Une décision solide décrit à Saint-Raphaël ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir.",
+      "habitat": "Le paysage construit de Saint-Raphaël comprend des résidences, villas, copropriétés et quartiers installés entre mer et relief boisé. Le premier concerne la santé de la toiture de Saint-Raphaël: tuiles, étanchéité, charpente et points singuliers. Pour Saint-Raphaël, pour un local d’activité, la structure, les dispositifs de sécurité et le calendrier d’exploitation précèdent le calepinage. Dans une exploitation ou un atelier de Saint-Raphaël, la disponibilité du site et la consommation de journée pèsent dans le choix. Pour Saint-Raphaël, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément. Pour Saint-Raphaël, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément.",
+      "urbanisme": "Le contrôle d’urbanisme pour Saint-Raphaël commence avec l’unité foncière, non avec une règle supposée valable partout. Pour Saint-Raphaël, le zonage et les servitudes accessibles au Géoportail de l’urbanisme fournissent une base documentaire, à recouper avec la parcelle et la version en vigueur. À Saint-Raphaël, demander la liste des pièces utiles avant dépôt réduit les allers-retours. Pour Saint-Raphaël, plans de toiture, coupes, teinte et implantation doivent correspondre au projet réellement chiffré. Pour Saint-Raphaël, si plusieurs pans sont techniquement possibles, la variante la moins exposée peut mériter d’être instruite d’abord. En consultant aussi les risques localisés, le maître d’ouvrage évite qu’une contrainte connue de Saint-Raphaël apparaisse après le choix du matériel.",
+      "solarProfile": "Le sujet solaire propre à Saint-Raphaël combine les embruns, le vent, les pins, les ombres du relief et les contraintes d’accès en pente. La toiture de Saint-Raphaël est contrôlée pour sa structure, son étanchéité, sa ventilation et ses zones de circulation. Pour Saint-Raphaël, une zone très éclairée mais difficile à maintenir n’est pas forcément prioritaire. Pour Saint-Raphaël, orientation, pente, température, ventilation et liaisons électriques entrent dans la même comparaison. Pour Saint-Raphaël, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables. Pour Saint-Raphaël, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables.",
+      "budget": "Pour Saint-Raphaël, les écarts de devis s’expliquent souvent par les fixations adaptées, l’élagage autorisé, la logistique et la maintenance en toiture difficile. Pour le chantier de Saint-Raphaël, levage, échafaudage, sécurisation, câblage, protections et formalités apparaissent séparément lorsque nécessaires. Pour Saint-Raphaël, une réfection nécessaire indépendamment du solaire reste séparée pour rendre la comparaison honnête. Pour Saint-Raphaël, les réparations que le toit nécessitait déjà sont comptées séparément. Le scénario financier de Saint-Raphaël s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Six-Fours-les-Plages",
+    "slug": "six-fours-les-plages",
+    "insee": "83129",
+    "postalCodes": [
+      "83140"
+    ],
+    "population": 37109,
+    "coordinates": {
+      "longitude": 5.8079,
+      "latitude": 43.0843
+    },
+    "zone": "Littoral occidental de la rade",
+    "related": [
+      "sanary-sur-mer",
+      "ollioules",
+      "la-seyne-sur-mer"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83129?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Six-Fours-les-Plages est 83129; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83140.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 37 109 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place le mistral, les embruns, les ombres de pins et la géométrie souvent découpée des couvertures, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les vues lointaines, les secteurs littoraux, les règles de hauteur et l’aspect extérieur autorisé, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément le renforcement éventuel, la sécurisation du chantier et le traitement anticorrosion, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le secteur Littoral occidental de la rade aide à comprendre Six-Fours-les-Plages, où coexistent un mélange de maisons, résidences collectives, quartiers pavillonnaires et bâti proche de la mer. Les coordonnées administratives de Six-Fours-les-Plages ne remplacent ni un relevé d’ombres ni les dimensions du pan concerné. Pour Six-Fours-les-Plages, le centre géographique officiel n’apporte aucune précision sur une maison ou un local particulier. Pour Six-Fours-les-Plages, le point de centre officiel n’est qu’une donnée communale, sans valeur de diagnostic individuel. Pour Six-Fours-les-Plages, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités. Une décision solide décrit à Six-Fours-les-Plages ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir.",
+      "habitat": "Le bâti rencontré à Six-Fours-les-Plages va de un mélange de maisons, résidences collectives, quartiers pavillonnaires et bâti proche de la mer. Une maison de Six-Fours-les-Plages commence par la couverture et les masques proches; un collectif par les droits d’accès, les parties communes et les usages du toit. Pour Six-Fours-les-Plages, dans le collectif, l’usage des communs et l’accès technique doivent être compris par tous. Pour Six-Fours-les-Plages, les dépendances sont examinées avec la même rigueur que le bâtiment principal: fondations visibles, charpente, couverture et trajet du câble. Dans une copropriété de Six-Fours-les-Plages, il faut en plus documenter les parties communes et le vote requis. Pour Six-Fours-les-Plages, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément.",
+      "urbanisme": "Les règles applicables à Six-Fours-les-Plages varient selon zone, bâtiment et visibilité du toit. Une recherche au Géoportail donne accès aux ressources publiées, mais Six-Fours-les-Plages doit être interrogée pour les modalités et la situation exacte du bien. Pour Six-Fours-les-Plages, il reste prudent de faire confirmer les exigences et la procédure avant de signer une offre définitive. Pour Six-Fours-les-Plages, une prescription d’aspect peut influencer le calepinage, la couleur des cadres ou le passage des câbles; elle ne doit pas être inventée par anticipation. Pour Six-Fours-les-Plages, géoRisques apporte une seconde lecture territoriale. En consultant aussi les risques localisés, le maître d’ouvrage évite qu’une contrainte connue de Six-Fours-les-Plages apparaisse après le choix du matériel.",
+      "solarProfile": "Le profil d’une toiture à Six-Fours-les-Plages se construit autour de le mistral, les embruns, les ombres de pins et la géométrie souvent découpée des couvertures. À Six-Fours-les-Plages, orientation et inclinaison sont ensuite croisées avec ventilation, état du support et emplacement du tableau. Pour Six-Fours-les-Plages, le calepinage préserve accès aux rives, équipements de toiture et zones d’intervention. Pour Six-Fours-les-Plages, le calepinage laisse les organes techniques atteignables et prévoit le remplacement futur d’un élément de couverture. Pour Six-Fours-les-Plages, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée. Pour Six-Fours-les-Plages, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables.",
+      "budget": "Le budget utile pour Six-Fours-les-Plages commence par les particularités du chantier: le renforcement éventuel, la sécurisation du chantier et le traitement anticorrosion. Le chiffrage de Six-Fours-les-Plages distingue équipements, fixations, câbles, protections, démarches, mise en service et interventions sur la toiture. Pour Six-Fours-les-Plages, les équipements proposés sont identifiables et les garanties rattachées à leur émetteur. Pour Six-Fours-les-Plages, si la toiture exige une réfection, son coût est présenté à part afin de distinguer entretien du bâti et installation électrique. Pour Six-Fours-les-Plages, l’entretien et les contrôles futurs sont envisagés dès la conception. Le scénario financier de Six-Fours-les-Plages s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "La Garde",
+    "slug": "la-garde",
+    "insee": "83062",
+    "postalCodes": [
+      "83130"
+    ],
+    "population": 26476,
+    "coordinates": {
+      "longitude": 6.0162,
+      "latitude": 43.129
+    },
+    "zone": "Couronne est de Toulon",
+    "related": [
+      "le-pradet",
+      "la-valette-du-var",
+      "la-farlede"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83062?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de La Garde est 83062; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83130.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 26 476 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les terrasses encombrées, les ombres proches, les usages diurnes des activités et la ventilation, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le noyau ancien, les servitudes, les zones d’activités et les règles applicables au volume bâti, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la structure, les protections collectives, le déplacement d’équipements et le raccordement intérieur, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À La Garde, le secteur Couronne est de Toulon réunit des copropriétés, maisons, équipements, commerces et bâtiments d’activité dans un espace urbanisé. Pour La Garde, le point central fourni par l’administration sert uniquement à identifier le territoire; une simulation exige l’emplacement du bâtiment. Pour La Garde, les factures récentes précisent ensuite quand l’électricité est réellement utilisée. Pour La Garde, les règles et risques attachés à la parcelle sont vérifiés avant de figer l’implantation. Pour La Garde, les documents opposables et les risques complètent enfin la lecture technique. Pour La Garde, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse.",
+      "habitat": "Le parc bâti de La Garde se caractérise par des copropriétés, maisons, équipements, commerces et bâtiments d’activité dans un espace urbanisé. Pour La Garde, les ombres d’un arbre, d’une cheminée ou d’un volume mitoyen sont relevées selon leur durée. Pour La Garde, les bâtiments professionnels imposent de connaître leurs charges, leurs lanterneaux et leur fonctionnement pendant les travaux. Pour La Garde, une dépendance agricole ou domestique est évaluée selon sa solidité et sa distance au point de livraison. Pour La Garde, enfin, les consommations sont rattachées à leurs horaires. À La Garde, ces observations doivent rester liées au bâtiment visité.",
+      "urbanisme": "À La Garde, une faisabilité technique ne vaut pas autorisation. Pour La Garde, le zonage et les servitudes accessibles au Géoportail de l’urbanisme fournissent une base documentaire, à recouper avec la parcelle et la version en vigueur. À La Garde, demander la liste des pièces utiles avant dépôt réduit les allers-retours. Pour La Garde, l’implantation proposée est décrite par des plans cohérents, avec dimensions et aspect visibles. Pour La Garde, géoRisques apporte une seconde lecture territoriale. Pour La Garde, conserver les échanges et références consultées facilite les corrections.",
+      "solarProfile": "Le diagnostic solaire de La Garde doit examiner les terrasses encombrées, les ombres proches, les usages diurnes des activités et la ventilation. Les conditions de La Garde exigent aussi de vérifier fixations, étanchéité, ventilation arrière et chemin vers le tableau. Pour La Garde, les rives, passages techniques et accès de secours ne sont pas remplis pour gagner quelques modules. Pour La Garde, si plusieurs versants sont comparés, la sécurité d’accès et la simplicité électrique comptent autant que la surface. Pour La Garde, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables. Pour La Garde, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée.",
+      "budget": "Le chiffrage d’un projet à La Garde doit faire apparaître la structure, les protections collectives, le déplacement d’équipements et le raccordement intérieur. Les offres concernant La Garde précisent matériel, pose, génie électrique, formalités, contrôles et exclusions. Pour La Garde, une ligne distincte identifie les travaux de couverture sans lien direct avec l’équipement solaire. Pour La Garde, une aide annoncée n’est retenue qu’après contrôle sur une source institutionnelle à jour. Pour La Garde, les aides ne sont intégrées qu’après vérification officielle datée. Le scénario financier de La Garde s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "La Valette-du-Var",
+    "slug": "la-valette-du-var",
+    "insee": "83144",
+    "postalCodes": [
+      "83160"
+    ],
+    "population": 23719,
+    "coordinates": {
+      "longitude": 5.9893,
+      "latitude": 43.1484
+    },
+    "zone": "Piémont du Coudon et métropole toulonnaise",
+    "related": [
+      "la-garde",
+      "la-farlede",
+      "toulon"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83144?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de La Valette-du-Var est 83144; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83160.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 23 719 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les masques du Coudon, les différences d’altitude, les toitures commerciales et les ombres urbaines, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le relief, les perspectives, les servitudes et les dispositions propres aux secteurs économiques, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément l’étude d’horizon, l’accès aux grandes couvertures, la structure et les procédures de site occupé, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Étudier La Valette-du-Var depuis le seul ensoleillement du Var ferait oublier le secteur Piémont du Coudon et métropole toulonnaise et ses bâtiments: un bâti dense au centre, des quartiers résidentiels en pente et de grandes surfaces commerciales. À La Valette-du-Var, l’analyse rassemble un relevé du bâti, les obstacles autour du toit, l’historique de consommation et les projets futurs de l’occupant. Pour La Valette-du-Var, il faut aussi lire les consommations pour distinguer un besoin régulier d’un appel saisonnier ou surtout nocturne. Pour La Valette-du-Var, le point de centre officiel n’est qu’une donnée communale, sans valeur de diagnostic individuel. Pour La Valette-du-Var, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse.",
+      "habitat": "Maisons, immeubles et bâtiments économiques ne posent pas les mêmes questions à La Valette-du-Var, où l’on trouve un bâti dense au centre, des quartiers résidentiels en pente et de grandes surfaces commerciales. Pour La Valette-du-Var, en collectif, le procès-verbal, le règlement et l’accès à la terrasse complètent l’examen matériel. Pour La Valette-du-Var, le deuxième observe l’environnement, notamment végétation, constructions voisines et relief visible. Pour La Valette-du-Var, arbres, cheminées, antennes et bâtiments voisins sont reportés sur un plan simple. À La Valette-du-Var, ces observations doivent rester liées au bâtiment visité. À La Valette-du-Var, ces observations doivent rester liées au bâtiment visité.",
+      "urbanisme": "À La Valette-du-Var, le volet réglementaire doit avancer en parallèle du diagnostic de toiture. Une recherche au Géoportail donne accès aux ressources publiées, mais La Valette-du-Var doit être interrogée pour les modalités et la situation exacte du bien. Pour La Valette-du-Var, il reste prudent de faire confirmer les exigences et la procédure avant de signer une offre définitive. Pour La Valette-du-Var, plans de toiture, coupes, teinte et implantation doivent correspondre au projet réellement chiffré. Pour La Valette-du-Var, conserver les échanges et références consultées facilite les corrections. Pour La Valette-du-Var, conserver les échanges et références consultées facilite les corrections.",
+      "solarProfile": "À La Valette-du-Var, l’analyse technique porte en priorité sur les masques du Coudon, les différences d’altitude, les toitures commerciales et les ombres urbaines. Sur le toit de La Valette-du-Var, l’examen porte ensuite sur portance, couverture, rives et emplacements électriques. Pour La Valette-du-Var, une terrasse ou un grand versant doit conserver des circulations pour inspection et intervention. Pour La Valette-du-Var, comparer des pans implique aussi de comparer longueurs de câble, exposition au vent et facilité de contrôle. Pour La Valette-du-Var, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée. Pour La Valette-du-Var, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée.",
+      "budget": "Le coût complet à La Valette-du-Var doit intégrer l’étude d’horizon, l’accès aux grandes couvertures, la structure et les procédures de site occupé. Pour La Valette-du-Var, chaque devis nomme les équipements et décrit ce qui reste à la charge du client. Pour La Valette-du-Var, les réparations de toiture antérieures au projet sont isolées du coût photovoltaïque. Pour La Valette-du-Var, les garanties sont lues avec leurs conditions, pas seulement leur durée affichée. Le scénario financier de La Valette-du-Var s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "La Crau",
+    "slug": "la-crau",
+    "insee": "83047",
+    "postalCodes": [
+      "83260"
+    ],
+    "population": 19556,
+    "coordinates": {
+      "longitude": 6.0923,
+      "latitude": 43.1706
+    },
+    "zone": "Plaine entre Toulon et Hyères",
+    "related": [
+      "sollies-pont",
+      "la-farlede",
+      "carqueiranne"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83047?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de La Crau est 83047; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83260.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 19 556 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les arbres, les dépendances, les grandes couvertures, le vent et la distance au point de livraison, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les zones agricoles, les risques, les écoulements et les règles d’intégration à vérifier par unité foncière, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la charpente, les tranchées éventuelles, les protections et le phasage autour des usages agricoles, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le profil de La Crau, dans Plaine entre Toulon et Hyères, associe des lotissements, maisons anciennes, secteurs agricoles et bâtiments liés aux activités locales. Une visite à La Crau repère la géométrie utile, les ombres, les défauts de couverture et les conditions de circulation en toiture. Pour La Crau, les données administratives identifient correctement la commune mais ne prédisent rien pour la parcelle. Pour La Crau, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse. Pour La Crau, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière. Pour La Crau, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse.",
+      "habitat": "À La Crau, le diagnostic du bâti doit refléter des lotissements, maisons anciennes, secteurs agricoles et bâtiments liés aux activités locales. Pour La Crau, pour un appartement collectif, le sujet porte sur la toiture commune, les gaines, les équipements techniques et les règles de décision. Pour La Crau, pour un local d’activité, la structure, les dispositifs de sécurité et le calendrier d’exploitation précèdent le calepinage. Pour La Crau, une dépendance ou un hangar n’est pertinent que si sa structure et sa liaison électrique sont adaptées. Pour La Crau, le relevé utile rassemble ainsi cotes, photographies, état apparent, accès sécurisé et usages du bâtiment, sans supposer qu’une grande surface constitue automatiquement le meilleur support. À La Crau, ces observations doivent rester liées au bâtiment visité.",
+      "urbanisme": "Avant de figer une implantation à La Crau, l’adresse doit être recherchée dans les documents réglementaires disponibles. Les pièces disponibles sur le portail national indiquent le cadre publié; à La Crau, leur version et leur portée sont à confirmer auprès de l’autorité instructrice. Le service compétent de La Crau peut préciser la formalité et les pièces attendues sans préjuger de la décision. Pour La Crau, une prescription d’aspect peut influencer le calepinage, la couleur des cadres ou le passage des câbles; elle ne doit pas être inventée par anticipation. Pour La Crau, les vues, coupes et choix de finition gagnent à être préparés tôt. Pour La Crau, conserver les échanges et références consultées facilite les corrections.",
+      "solarProfile": "À La Crau, le point technique sensible réunit les arbres, les dépendances, les grandes couvertures, le vent et la distance au point de livraison. La toiture de La Crau est contrôlée pour sa structure, son étanchéité, sa ventilation et ses zones de circulation. Pour La Crau, un pan simple et accessible peut être préférable à une surface plus grande mais morcelée. Pour La Crau, lorsque plusieurs orientations existent, l’étude compare leur production modélisée mais aussi leur complexité et leur exposition. Pour La Crau, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes. Pour La Crau, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée.",
+      "budget": "À La Crau, une enveloppe réaliste dépend de la charpente, les tranchées éventuelles, les protections et le phasage autour des usages agricoles. Chaque proposition reçue à La Crau détaille support, fixations, protections, cheminement électrique, accès, démarches, contrôles et mise en service. Pour La Crau, les références évitent de confronter des matériels non équivalents sous une désignation vague. Pour La Crau, les réparations que le toit nécessitait déjà sont comptées séparément. Pour La Crau, l’entretien et les contrôles futurs sont envisagés dès la conception. Le scénario financier de La Crau s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Sanary-sur-Mer",
+    "slug": "sanary-sur-mer",
+    "insee": "83123",
+    "postalCodes": [
+      "83110"
+    ],
+    "population": 18538,
+    "coordinates": {
+      "longitude": 5.7951,
+      "latitude": 43.1374
+    },
+    "zone": "Baie de Sanary et littoral ouest",
+    "related": [
+      "six-fours-les-plages",
+      "ollioules",
+      "le-beausset"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83123?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Sanary-sur-Mer est 83123; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83110.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 18 538 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les embruns, les tuiles, les pins, les petits pans de toiture et les ombres des constructions voisines, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les abords visibles, la proximité littorale, le relief et les prescriptions d’aspect extérieur, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément les finitions discrètes, l’accès exigu, la protection contre la corrosion et la réfection préalable, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Pour Sanary-sur-Mer, le contexte Baie de Sanary et littoral ouest donne seulement le cadre initial; le terrain compte davantage. Pour situer un projet à Sanary-sur-Mer, le centre administratif de l’API reste un repère cartographique, jamais une donnée de parcelle. Pour Sanary-sur-Mer, les usages électriques observés déterminent ensuite si une configuration répond au rythme du bâtiment. Pour Sanary-sur-Mer, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse. Pour Sanary-sur-Mer, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse. Pour Sanary-sur-Mer, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse.",
+      "habitat": "Comprendre une toiture à Sanary-sur-Mer suppose de distinguer un centre resserré, des copropriétés, des villas et des quartiers résidentiels gagnant les collines. Pour Sanary-sur-Mer, un immeuble ajoute les décisions de copropriété, les circulations communes et les équipements déjà installés en terrasse. Pour Sanary-sur-Mer, dans le collectif, l’usage des communs et l’accès technique doivent être compris par tous. Pour Sanary-sur-Mer, le troisième décrit l’usage, depuis une maison occupée le soir jusqu’à un commerce actif en journée. Pour Sanary-sur-Mer, le dossier habitat doit donc décrire un support précis, pas seulement une catégorie de bâtiment. À Sanary-sur-Mer, ces observations doivent rester liées au bâtiment visité.",
+      "urbanisme": "Pour une adresse de Sanary-sur-Mer, le document d’urbanisme opposable et les servitudes constituent le point de départ. Le Géoportail de l’urbanisme aide à retrouver zonage, règlement et servitudes publiés pour Sanary-sur-Mer, puis le service compétent confirme leur lecture pour la parcelle. Pour Sanary-sur-Mer, les abords, paysages ou risques se vérifient au niveau parcellaire; aucune étiquette communale ne suffit. Pour Sanary-sur-Mer, une contrainte repérée conduit à adapter le projet, pas à inventer une interdiction générale. Pour Sanary-sur-Mer, les risques signalés sur GéoRisques sont également replacés à l’adresse. Pour Sanary-sur-Mer, conserver les échanges et références consultées facilite les corrections.",
+      "solarProfile": "Mesurer le potentiel à Sanary-sur-Mer suppose d’abord de documenter les embruns, les tuiles, les pins, les petits pans de toiture et les ombres des constructions voisines. À Sanary-sur-Mer, orientation et inclinaison sont ensuite croisées avec ventilation, état du support et emplacement du tableau. Pour Sanary-sur-Mer, les ombres sont qualifiées par durée et saison plutôt que supprimées arbitrairement du modèle. Pour Sanary-sur-Mer, une autre orientation peut être retenue si elle simplifie accès, câblage ou maintenance. Pour Sanary-sur-Mer, une simulation peut départager les variantes si elle cite ses entrées et ses limites. Pour Sanary-sur-Mer, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée.",
+      "budget": "À Sanary-sur-Mer, le poste budgétaire ne se limite pas aux modules: les finitions discrètes, l’accès exigu, la protection contre la corrosion et la réfection préalable. Pour Sanary-sur-Mer, références du matériel, garanties, protections et conditions d’accès sont précisées ligne par ligne. Pour Sanary-sur-Mer, une réfection nécessaire indépendamment du solaire reste séparée pour rendre la comparaison honnête. Pour Sanary-sur-Mer, si la toiture exige une réfection, son coût est présenté à part afin de distinguer entretien du bâti et installation électrique. Pour Sanary-sur-Mer, les conditions d’une aide ou d’une valorisation sont recherchées sur un site public juste avant engagement."
+    }
+  },
+  {
+    "name": "Saint-Maximin-la-Sainte-Baume",
+    "slug": "saint-maximin-la-sainte-baume",
+    "insee": "83116",
+    "postalCodes": [
+      "83470"
+    ],
+    "population": 17896,
+    "coordinates": {
+      "longitude": 5.8603,
+      "latitude": 43.4488
+    },
+    "zone": "Provence Verte, bassin de Saint-Maximin",
+    "related": [
+      "brignoles",
+      "le-beausset",
+      "cuers"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83116?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Saint-Maximin-la-Sainte-Baume est 83116; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83470.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 17 896 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place le froid relatif des nuits d’hiver, les ombres de relief, les charpentes variées et les usages diurnes, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le patrimoine du centre, les zones d’extension, les risques et les règles attachées au terrain, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément l’état de couverture, les distances de câble, l’accès et les éventuelles adaptations du tableau, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Deux adresses de Saint-Maximin-la-Sainte-Baume peuvent relever du même secteur Provence Verte, bassin de Saint-Maximin tout en présentant des contraintes opposées. Les coordonnées administratives de Saint-Maximin-la-Sainte-Baume ne remplacent ni un relevé d’ombres ni les dimensions du pan concerné. Pour Saint-Maximin-la-Sainte-Baume, les consommations mensuelles, les usages de journée et les évolutions prévues donnent alors un cadre au dimensionnement. Pour Saint-Maximin-la-Sainte-Baume, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités. Une décision solide décrit à Saint-Maximin-la-Sainte-Baume ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir. Pour Saint-Maximin-la-Sainte-Baume, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse.",
+      "habitat": "À Saint-Maximin-la-Sainte-Baume, un centre ancien, des extensions pavillonnaires, des commerces et des bâtiments sur de grandes parcelles. Dans les copropriétés de Saint-Maximin-la-Sainte-Baume, une surface libre sur plan peut être réservée à la maintenance ou masquée par un édicule. Les commerces et ateliers de Saint-Maximin-la-Sainte-Baume appellent une lecture des consommations horaires et des contraintes de sécurité du site. Dans une exploitation ou un atelier de Saint-Maximin-la-Sainte-Baume, la disponibilité du site et la consommation de journée pèsent dans le choix. Pour Saint-Maximin-la-Sainte-Baume, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne. À Saint-Maximin-la-Sainte-Baume, ces observations doivent rester liées au bâtiment visité.",
+      "urbanisme": "Le cadre administratif de Saint-Maximin-la-Sainte-Baume ne peut pas être déduit du code postal. Pour Saint-Maximin-la-Sainte-Baume, zonage, règlement écrit et servitudes publiés au Géoportail constituent des indices vérifiables, non une autorisation implicite. Pour Saint-Maximin-la-Sainte-Baume, un enjeu paysager, patrimonial ou de risque ne signifie pas nécessairement refus, mais peut modifier position, couleur ou visibilité. Pour Saint-Maximin-la-Sainte-Baume, le plan déposé doit montrer les équipements tels qu’ils seront posés, y compris leur saillie. Pour Saint-Maximin-la-Sainte-Baume, les plans doivent rester identiques entre demande, devis et exécution. Pour Saint-Maximin-la-Sainte-Baume, conserver les échanges et références consultées facilite les corrections.",
+      "solarProfile": "Pour Saint-Maximin-la-Sainte-Baume, une étude de productible commence par le froid relatif des nuits d’hiver, les ombres de relief, les charpentes variées et les usages diurnes. Les contraintes propres à Saint-Maximin-la-Sainte-Baume sont alors rapprochées de la charpente, de l’étanchéité et des passages de câbles. Pour Saint-Maximin-la-Sainte-Baume, les chemins de maintenance, évacuations et équipements existants restent libres. Pour Saint-Maximin-la-Sainte-Baume, les dispositifs de sécurité, noues, rives et équipements techniques conservent leurs dégagements. Pour Saint-Maximin-la-Sainte-Baume, une simulation n’a de sens qu’avec coordonnées du bâtiment, géométrie et pertes explicitement saisies. Pour Saint-Maximin-la-Sainte-Baume, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée.",
+      "budget": "À Saint-Maximin-la-Sainte-Baume, préparer le budget signifie d’abord quantifier l’état de couverture, les distances de câble, l’accès et les éventuelles adaptations du tableau. Pour le chantier de Saint-Maximin-la-Sainte-Baume, levage, échafaudage, sécurisation, câblage, protections et formalités apparaissent séparément lorsque nécessaires. Pour Saint-Maximin-la-Sainte-Baume, les équipements proposés sont identifiables et les garanties rattachées à leur émetteur. Pour Saint-Maximin-la-Sainte-Baume, le coût d’une couverture déjà fatiguée ne doit pas être présenté comme une dépense créée par le solaire. Pour Saint-Maximin-la-Sainte-Baume, les dispositifs publics et tarifs applicables sont revérifiés avant signature. Le scénario financier de Saint-Maximin-la-Sainte-Baume s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Brignoles",
+    "slug": "brignoles",
+    "insee": "83023",
+    "postalCodes": [
+      "83170"
+    ],
+    "population": 17850,
+    "coordinates": {
+      "longitude": 6.0759,
+      "latitude": 43.3878
+    },
+    "zone": "Cœur de la Provence Verte",
+    "related": [
+      "cuers",
+      "sollies-pont",
+      "la-crau"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83023?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Brignoles est 83023; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83170.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 17 850 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les horizons de collines, les grandes toitures d’activité, les ombres végétales et la chaleur estivale, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les abords anciens, les risques, le zonage économique et les prescriptions de la parcelle, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la portance, les cheminements sécurisés, le raccordement et l’organisation d’un chantier occupé, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À Brignoles, commencer par choisir une puissance serait prématuré. Avant un chiffrage à Brignoles, il convient de contrôler le toit, son accès, les zones d’ombre et le tableau électrique. Pour Brignoles, le centre géographique officiel n’apporte aucune précision sur une maison ou un local particulier. À Brignoles, documents d’urbanisme et informations sur les risques complètent ce diagnostic physique. Pour Brignoles, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités. Pour Brignoles, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse.",
+      "habitat": "Le paysage construit de Brignoles comprend un parc de ville-centre, des lotissements, des immeubles, des commerces et des zones d’activités. Le premier concerne la santé de la toiture de Brignoles: tuiles, étanchéité, charpente et points singuliers. Un commerce ou un atelier de Brignoles demande de préserver accès, sécurité et continuité d’activité. Pour Brignoles, les dépendances sont examinées avec la même rigueur que le bâtiment principal: fondations visibles, charpente, couverture et trajet du câble. Pour Brignoles, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément. À Brignoles, ces observations doivent rester liées au bâtiment visité.",
+      "urbanisme": "Le contrôle d’urbanisme pour Brignoles commence avec l’unité foncière, non avec une règle supposée valable partout. Pour Brignoles, le Géoportail de l’urbanisme rassemble les documents transmis, mais la parcelle, la date du document et les servitudes doivent être contrôlées avec soin. Pour Brignoles, une visibilité depuis la rue ou la présence d’un bâtiment ancien appelle une vérification, jamais une conclusion automatique. Pour Brignoles, une attention patrimoniale, paysagère ou liée aux risques se traite avec des plans fidèles et une justification sobre. Pour Brignoles, il est préférable d’étudier une variante plutôt que de masquer une difficulté. Pour Brignoles, conserver les échanges et références consultées facilite les corrections.",
+      "solarProfile": "Le sujet solaire propre à Brignoles combine les horizons de collines, les grandes toitures d’activité, les ombres végétales et la chaleur estivale. Sur le bâtiment de Brignoles, le support, sa ventilation, les points singuliers et la proximité des protections électriques sont relevés. Pour Brignoles, une zone très éclairée mais difficile à maintenir n’est pas forcément prioritaire. Pour Brignoles, orientation, pente, température, ventilation et liaisons électriques entrent dans la même comparaison. Pour Brignoles, les paramètres météo ne compensent jamais des dimensions approximatives. Pour Brignoles, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée.",
+      "budget": "Pour Brignoles, les écarts de devis s’expliquent souvent par la portance, les cheminements sécurisés, le raccordement et l’organisation d’un chantier occupé. Le chiffrage de Brignoles distingue équipements, fixations, câbles, protections, démarches, mise en service et interventions sur la toiture. Pour Brignoles, les exclusions et responsabilités sont écrites, comme les références et garanties. Pour Brignoles, toute aide éventuelle est contrôlée au moment du choix auprès d’une source publique, car ses conditions peuvent changer. Enfin, le budget de Brignoles doit inclure entretien prévisible et adaptations identifiées, tout en laissant de côté une extension dont l’usage électrique ne justifierait pas la complexité."
+    }
+  },
+  {
+    "name": "Roquebrune-sur-Argens",
+    "slug": "roquebrune-sur-argens",
+    "insee": "83107",
+    "postalCodes": [
+      "83380",
+      "83520"
+    ],
+    "population": 15442,
+    "coordinates": {
+      "longitude": 6.6525,
+      "latitude": 43.4282
+    },
+    "zone": "Basse vallée de l’Argens et golfe de Fréjus",
+    "related": [
+      "le-muy",
+      "sainte-maxime",
+      "frejus"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83107?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Roquebrune-sur-Argens est 83107; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83380, 83520.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 15 442 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les écarts entre plaine, relief et bord de mer, ainsi que vent, embruns et ombrages, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les risques de vallée, le paysage du Rocher, les secteurs littoraux et le document opposable, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément les exigences mécaniques, les accès, la prévention des risques et le choix du bâtiment support, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le secteur Basse vallée de l’Argens et golfe de Fréjus aide à comprendre Roquebrune-sur-Argens, où coexistent des noyaux bâtis distincts, des maisons, des résidences littorales, des campings et des activités. Pour chaque adresse de Roquebrune-sur-Argens, l’étude devrait noter les dimensions, l’inclinaison, les obstacles, l’état de la couverture et le chemin jusqu’au tableau. Pour Roquebrune-sur-Argens, les coordonnées de la commune fournies par l’API ne jouent qu’un rôle d’identification. Pour Roquebrune-sur-Argens, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière. En réunissant ces éléments, le propriétaire de Roquebrune-sur-Argens peut écarter les options fragiles et demander une simulation dont les paramètres, limites et besoins de maintenance sont réellement visibles.",
+      "habitat": "Le bâti rencontré à Roquebrune-sur-Argens va de des noyaux bâtis distincts, des maisons, des résidences littorales, des campings et des activités. Une maison de Roquebrune-sur-Argens commence par la couverture et les masques proches; un collectif par les droits d’accès, les parties communes et les usages du toit. Pour les locaux professionnels de Roquebrune-sur-Argens, les horaires d’activité et les arrêts possibles orientent autrement l’étude. Sur une grande parcelle de Roquebrune-sur-Argens, une annexe éloignée peut ajouter câbles, tranchée et pertes évitables. Dans une copropriété de Roquebrune-sur-Argens, il faut en plus documenter les parties communes et le vote requis. À Roquebrune-sur-Argens, ces observations doivent rester liées au bâtiment visité.",
+      "urbanisme": "Les règles applicables à Roquebrune-sur-Argens varient selon zone, bâtiment et visibilité du toit. Après identification cadastrale, le portail national permet de chercher règlement graphique, texte et servitudes publiées pour Roquebrune-sur-Argens. Le service instructeur compétent pour Roquebrune-sur-Argens précise la démarche correspondant au bâtiment et au projet présenté. Pour Roquebrune-sur-Argens, un secteur ancien ou un paysage sensible n’entraîne pas la même réponse pour chaque adresse; seule l’instruction du projet précis tranche. Pour Roquebrune-sur-Argens, si plusieurs pans sont techniquement possibles, la variante la moins exposée peut mériter d’être instruite d’abord. Pour Roquebrune-sur-Argens, conserver les échanges et références consultées facilite les corrections.",
+      "solarProfile": "Le profil d’une toiture à Roquebrune-sur-Argens se construit autour de les écarts entre plaine, relief et bord de mer, ainsi que vent, embruns et ombrages. À Roquebrune-sur-Argens, la couverture et la charpente fixent ensuite les zones où une pose reste raisonnable. Pour Roquebrune-sur-Argens, le calepinage préserve accès aux rives, équipements de toiture et zones d’intervention. Pour Roquebrune-sur-Argens, le calepinage laisse les organes techniques atteignables et prévoit le remplacement futur d’un élément de couverture. Pour Roquebrune-sur-Argens, pour départager deux implantations, la simulation doit afficher données météo utilisées, ombrages retenus et consommation de référence. Pour Roquebrune-sur-Argens, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée.",
+      "budget": "Le budget utile pour Roquebrune-sur-Argens commence par les particularités du chantier: les exigences mécaniques, les accès, la prévention des risques et le choix du bâtiment support. À Roquebrune-sur-Argens, les offres doivent séparer matériel, main-d’œuvre, protections électriques, accès au toit, démarches et éventuelle reprise du support. Pour Roquebrune-sur-Argens, marque, référence, garanties et exclusions restent lisibles. Pour Roquebrune-sur-Argens, les aides ou modalités de valorisation sont vérifiées sur les portails publics à la date de décision, sans être déduites d’office. Pour Roquebrune-sur-Argens, aides et mécanismes de vente éventuels sont vérifiés dans leur version applicable au jour de la décision."
+    }
+  },
+  {
+    "name": "Ollioules",
+    "slug": "ollioules",
+    "insee": "83090",
+    "postalCodes": [
+      "83190"
+    ],
+    "population": 14568,
+    "coordinates": {
+      "longitude": 5.8515,
+      "latitude": 43.1385
+    },
+    "zone": "Ouest toulonnais et gorges",
+    "related": [
+      "sanary-sur-mer",
+      "la-seyne-sur-mer",
+      "six-fours-les-plages"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83090?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Ollioules est 83090; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83190.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 14 568 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les ombres des falaises ou collines, le mistral, les toitures imbriquées et les accès étroits, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les abords patrimoniaux, le relief, les servitudes et les prescriptions architecturales locales, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément l’échafaudage, le levage, la reprise de couverture et les adaptations électriques, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À Ollioules, le secteur Ouest toulonnais et gorges réunit un centre ancien, des maisons de vallée, des quartiers en pente et des zones d’activité. Une visite à Ollioules repère la géométrie utile, les ombres, les défauts de couverture et les conditions de circulation en toiture. Pour Ollioules, il faut aussi lire les consommations pour distinguer un besoin régulier d’un appel saisonnier ou surtout nocturne. À Ollioules, documents d’urbanisme et informations sur les risques complètent ce diagnostic physique. Pour Ollioules, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse. Pour Ollioules, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités.",
+      "habitat": "Le parc bâti de Ollioules se caractérise par un centre ancien, des maisons de vallée, des quartiers en pente et des zones d’activité. Pour Ollioules, les ombres d’un arbre, d’une cheminée ou d’un volume mitoyen sont relevées selon leur durée. Pour Ollioules, dans le collectif, l’usage des communs et l’accès technique doivent être compris par tous. Pour Ollioules, arbres, cheminées, antennes et bâtiments voisins sont reportés sur un plan simple. Pour Ollioules, enfin, les consommations sont rattachées à leurs horaires. Pour Ollioules, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne.",
+      "urbanisme": "À Ollioules, une faisabilité technique ne vaut pas autorisation. Pour Ollioules, le Géoportail de l’urbanisme rassemble les documents transmis, mais la parcelle, la date du document et les servitudes doivent être contrôlées avec soin. Pour Ollioules, une visibilité depuis la rue ou la présence d’un bâtiment ancien appelle une vérification, jamais une conclusion automatique. Pour Ollioules, le plan déposé doit montrer les équipements tels qu’ils seront posés, y compris leur saillie. Pour Ollioules, si plusieurs pans sont techniquement possibles, la variante la moins exposée peut mériter d’être instruite d’abord. Pour Ollioules, les risques signalés sur GéoRisques sont également replacés à l’adresse.",
+      "solarProfile": "Le diagnostic solaire de Ollioules doit examiner les ombres des falaises ou collines, le mistral, les toitures imbriquées et les accès étroits. À Ollioules, orientation et inclinaison sont ensuite croisées avec ventilation, état du support et emplacement du tableau. Pour Ollioules, les rives, passages techniques et accès de secours ne sont pas remplis pour gagner quelques modules. Pour Ollioules, si plusieurs versants sont comparés, la sécurité d’accès et la simplicité électrique comptent autant que la surface. Pour Ollioules, les paramètres météo ne compensent jamais des dimensions approximatives. Pour Ollioules, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes.",
+      "budget": "Le chiffrage d’un projet à Ollioules doit faire apparaître l’échafaudage, le levage, la reprise de couverture et les adaptations électriques. Pour Ollioules, chaque devis nomme les équipements et décrit ce qui reste à la charge du client. Pour Ollioules, les références évitent de confronter des matériels non équivalents sous une désignation vague. Pour Ollioules, si la toiture exige une réfection, son coût est présenté à part afin de distinguer entretien du bâti et installation électrique. Pour Ollioules, les dispositifs publics et tarifs applicables sont revérifiés avant signature. Le scénario financier de Ollioules s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Sainte-Maxime",
+    "slug": "sainte-maxime",
+    "insee": "83115",
+    "postalCodes": [
+      "83120"
+    ],
+    "population": 14118,
+    "coordinates": {
+      "longitude": 6.6139,
+      "latitude": 43.3584
+    },
+    "zone": "Golfe de Saint-Tropez, rive nord",
+    "related": [
+      "roquebrune-sur-argens",
+      "le-muy",
+      "cogolin"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83115?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Sainte-Maxime est 83115; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83120.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 14 118 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les pins, les embruns, le vent, les horizons en pente et l’occupation saisonnière, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les paysages du golfe, les secteurs boisés, le risque incendie et les règles de visibilité, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la résistance des fixations, l’accès, la maintenance et le dimensionnement selon les consommations réelles, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Étudier Sainte-Maxime depuis le seul ensoleillement du Var ferait oublier le secteur Golfe de Saint-Tropez, rive nord et ses bâtiments: des villas, résidences, copropriétés et activités touristiques étagées entre littoral et collines. Pour situer un projet à Sainte-Maxime, le centre administratif de l’API reste un repère cartographique, jamais une donnée de parcelle. Pour Sainte-Maxime, les données administratives identifient correctement la commune mais ne prédisent rien pour la parcelle. Pour Sainte-Maxime, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière. Pour Sainte-Maxime, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière.",
+      "habitat": "Maisons, immeubles et bâtiments économiques ne posent pas les mêmes questions à Sainte-Maxime, où l’on trouve des villas, résidences, copropriétés et activités touristiques étagées entre littoral et collines. Pour Sainte-Maxime, en collectif, le procès-verbal, le règlement et l’accès à la terrasse complètent l’examen matériel. Les commerces et ateliers de Sainte-Maxime appellent une lecture des consommations horaires et des contraintes de sécurité du site. Pour Sainte-Maxime, une dépendance ou un hangar n’est pertinent que si sa structure et sa liaison électrique sont adaptées. À Sainte-Maxime, ces observations doivent rester liées au bâtiment visité. Pour Sainte-Maxime, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne.",
+      "urbanisme": "À Sainte-Maxime, le volet réglementaire doit avancer en parallèle du diagnostic de toiture. Après identification cadastrale, le portail national permet de chercher règlement graphique, texte et servitudes publiées pour Sainte-Maxime. Le service instructeur compétent pour Sainte-Maxime précise la démarche correspondant au bâtiment et au projet présenté. Pour Sainte-Maxime, une attention patrimoniale, paysagère ou liée aux risques se traite avec des plans fidèles et une justification sobre. Pour Sainte-Maxime, géoRisques apporte une seconde lecture territoriale. Pour Sainte-Maxime, les risques signalés sur GéoRisques sont également replacés à l’adresse.",
+      "solarProfile": "À Sainte-Maxime, l’analyse technique porte en priorité sur les pins, les embruns, le vent, les horizons en pente et l’occupation saisonnière. Les contraintes propres à Sainte-Maxime sont alors rapprochées de la charpente, de l’étanchéité et des passages de câbles. Pour Sainte-Maxime, une terrasse ou un grand versant doit conserver des circulations pour inspection et intervention. Pour Sainte-Maxime, comparer des pans implique aussi de comparer longueurs de câble, exposition au vent et facilité de contrôle. Pour Sainte-Maxime, pour départager deux implantations, la simulation doit afficher données météo utilisées, ombrages retenus et consommation de référence. Pour Sainte-Maxime, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes.",
+      "budget": "Le coût complet à Sainte-Maxime doit intégrer la résistance des fixations, l’accès, la maintenance et le dimensionnement selon les consommations réelles. Chaque proposition reçue à Sainte-Maxime détaille support, fixations, protections, cheminement électrique, accès, démarches, contrôles et mise en service. Pour Sainte-Maxime, une réfection nécessaire indépendamment du solaire reste séparée pour rendre la comparaison honnête. Pour Sainte-Maxime, le coût d’une couverture déjà fatiguée ne doit pas être présenté comme une dépense créée par le solaire. Enfin, le budget de Sainte-Maxime doit inclure entretien prévisible et adaptations identifiées, tout en laissant de côté une extension dont l’usage électrique ne justifierait pas la complexité."
+    }
+  },
+  {
+    "name": "Cuers",
+    "slug": "cuers",
+    "insee": "83049",
+    "postalCodes": [
+      "83390"
+    ],
+    "population": 13271,
+    "coordinates": {
+      "longitude": 6.0654,
+      "latitude": 43.2429
+    },
+    "zone": "Plaine de Cuers et piémont",
+    "related": [
+      "sollies-pont",
+      "la-crau",
+      "la-farlede"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83049?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Cuers est 83049; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83390.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 13 271 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place le mistral, les hangars, les ombres de collines et la longueur des liaisons sur grandes parcelles, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les servitudes, les espaces agricoles, le risque incendie et le règlement de la zone, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la structure des dépendances, les réseaux, le levage et les protections électriques, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le profil de Cuers, dans Plaine de Cuers et piémont, associe un centre ancien, des extensions de maisons, des exploitations et des bâtiments d’activité. Les coordonnées administratives de Cuers ne remplacent ni un relevé d’ombres ni les dimensions du pan concerné. Pour Cuers, les usages électriques observés déterminent ensuite si une configuration répond au rythme du bâtiment. Pour Cuers, les règles et risques attachés à la parcelle sont vérifiés avant de figer l’implantation. Pour Cuers, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse. Pour Cuers, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités.",
+      "habitat": "À Cuers, le diagnostic du bâti doit refléter un centre ancien, des extensions de maisons, des exploitations et des bâtiments d’activité. Pour Cuers, pour un appartement collectif, le sujet porte sur la toiture commune, les gaines, les équipements techniques et les règles de décision. Un commerce ou un atelier de Cuers demande de préserver accès, sécurité et continuité d’activité. Pour Cuers, le troisième décrit l’usage, depuis une maison occupée le soir jusqu’à un commerce actif en journée. Pour Cuers, le relevé utile rassemble ainsi cotes, photographies, état apparent, accès sécurisé et usages du bâtiment, sans supposer qu’une grande surface constitue automatiquement le meilleur support.",
+      "urbanisme": "Avant de figer une implantation à Cuers, l’adresse doit être recherchée dans les documents réglementaires disponibles. Pour Cuers, le zonage et les servitudes accessibles au Géoportail de l’urbanisme fournissent une base documentaire, à recouper avec la parcelle et la version en vigueur. À Cuers, demander la liste des pièces utiles avant dépôt réduit les allers-retours. Pour Cuers, un secteur ancien ou un paysage sensible n’entraîne pas la même réponse pour chaque adresse; seule l’instruction du projet précis tranche. Pour Cuers, conserver les échanges et références consultées facilite les corrections. Pour Cuers, les risques signalés sur GéoRisques sont également replacés à l’adresse.",
+      "solarProfile": "À Cuers, le point technique sensible réunit le mistral, les hangars, les ombres de collines et la longueur des liaisons sur grandes parcelles. Sur le bâtiment de Cuers, le support, sa ventilation, les points singuliers et la proximité des protections électriques sont relevés. Pour Cuers, un pan simple et accessible peut être préférable à une surface plus grande mais morcelée. Pour Cuers, lorsque plusieurs orientations existent, l’étude compare leur production modélisée mais aussi leur complexité et leur exposition. Pour Cuers, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables. Pour Cuers, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes.",
+      "budget": "À Cuers, une enveloppe réaliste dépend de la structure des dépendances, les réseaux, le levage et les protections électriques. Pour Cuers, références du matériel, garanties, protections et conditions d’accès sont précisées ligne par ligne. Pour Cuers, les équipements proposés sont identifiables et les garanties rattachées à leur émetteur. Pour Cuers, toute aide éventuelle est contrôlée au moment du choix auprès d’une source publique, car ses conditions peuvent changer. Pour Cuers, aides et mécanismes de vente éventuels sont vérifiés dans leur version applicable au jour de la décision. Le scénario financier de Cuers s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Vidauban",
+    "slug": "vidauban",
+    "insee": "83148",
+    "postalCodes": [
+      "83550"
+    ],
+    "population": 12608,
+    "coordinates": {
+      "longitude": 6.4599,
+      "latitude": 43.4071
+    },
+    "zone": "Plaine des Maures et vallée de l’Argens",
+    "related": [
+      "lorgues",
+      "draguignan",
+      "le-muy"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83148?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Vidauban est 83148; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83550.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 12 608 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place la végétation, les sols de plaine, les toitures de dépendances et les distances de raccordement, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les risques de l’Argens, les espaces naturels, les zones agricoles et les prescriptions locales, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément l’élagage possible, la charpente, les tranchées et l’accessibilité des engins, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Pour Vidauban, le contexte Plaine des Maures et vallée de l’Argens donne seulement le cadre initial; le terrain compte davantage. Avant un chiffrage à Vidauban, il convient de contrôler le toit, son accès, les zones d’ombre et le tableau électrique. Pour Vidauban, les consommations mensuelles, les usages de journée et les évolutions prévues donnent alors un cadre au dimensionnement. Pour Vidauban, le point de centre officiel n’est qu’une donnée communale, sans valeur de diagnostic individuel. Une décision solide décrit à Vidauban ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir. Pour Vidauban, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités.",
+      "habitat": "Comprendre une toiture à Vidauban suppose de distinguer des maisons, domaines, petits collectifs, commerces et bâtiments agricoles ou artisanaux. Pour Vidauban, un immeuble ajoute les décisions de copropriété, les circulations communes et les équipements déjà installés en terrasse. Pour les locaux professionnels de Vidauban, les horaires d’activité et les arrêts possibles orientent autrement l’étude. Dans une exploitation ou un atelier de Vidauban, la disponibilité du site et la consommation de journée pèsent dans le choix. Pour Vidauban, le dossier habitat doit donc décrire un support précis, pas seulement une catégorie de bâtiment. Pour Vidauban, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne.",
+      "urbanisme": "Pour une adresse de Vidauban, le document d’urbanisme opposable et les servitudes constituent le point de départ. Une recherche au Géoportail donne accès aux ressources publiées, mais Vidauban doit être interrogée pour les modalités et la situation exacte du bien. Pour Vidauban, il reste prudent de faire confirmer les exigences et la procédure avant de signer une offre définitive. Pour Vidauban, l’implantation proposée est décrite par des plans cohérents, avec dimensions et aspect visibles. Pour Vidauban, les vues, coupes et choix de finition gagnent à être préparés tôt. Pour Vidauban, les risques signalés sur GéoRisques sont également replacés à l’adresse.",
+      "solarProfile": "Mesurer le potentiel à Vidauban suppose d’abord de documenter la végétation, les sols de plaine, les toitures de dépendances et les distances de raccordement. À Vidauban, la couverture et la charpente fixent ensuite les zones où une pose reste raisonnable. Pour Vidauban, les ombres sont qualifiées par durée et saison plutôt que supprimées arbitrairement du modèle. Pour Vidauban, une autre orientation peut être retenue si elle simplifie accès, câblage ou maintenance. Pour Vidauban, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée. Pour Vidauban, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes.",
+      "budget": "À Vidauban, le poste budgétaire ne se limite pas aux modules: l’élagage possible, la charpente, les tranchées et l’accessibilité des engins. Pour le chantier de Vidauban, levage, échafaudage, sécurisation, câblage, protections et formalités apparaissent séparément lorsque nécessaires. Pour Vidauban, les exclusions et responsabilités sont écrites, comme les références et garanties. Pour Vidauban, les aides ou modalités de valorisation sont vérifiées sur les portails publics à la date de décision, sans être déduites d’office. Pour Vidauban, les aides ne sont intégrées qu’après vérification officielle datée. Le scénario financier de Vidauban s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Solliès-Pont",
+    "slug": "sollies-pont",
+    "insee": "83130",
+    "postalCodes": [
+      "83210"
+    ],
+    "population": 12521,
+    "coordinates": {
+      "longitude": 6.0625,
+      "latitude": 43.1895
+    },
+    "zone": "Vallée du Gapeau",
+    "related": [
+      "la-farlede",
+      "la-crau",
+      "cuers"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83130?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Solliès-Pont est 83130; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83210.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 12 521 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les ombres du relief, la végétation, les couvertures agricoles et les écarts de niveau, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les risques liés au Gapeau, les secteurs agricoles, les servitudes et les règles d’aspect, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément le choix du support, la structure, les cheminements de câble et la protection du chantier, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Deux adresses de Solliès-Pont peuvent relever du même secteur Vallée du Gapeau tout en présentant des contraintes opposées. Pour chaque adresse de Solliès-Pont, l’étude devrait noter les dimensions, l’inclinaison, les obstacles, l’état de la couverture et le chemin jusqu’au tableau. Pour Solliès-Pont, le centre géographique officiel n’apporte aucune précision sur une maison ou un local particulier. Pour Solliès-Pont, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse. Pour Solliès-Pont, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités. Pour Solliès-Pont, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités.",
+      "habitat": "À Solliès-Pont, un centre de vallée, des quartiers pavillonnaires, des exploitations et des locaux d’activité. Dans les copropriétés de Solliès-Pont, une surface libre sur plan peut être réservée à la maintenance ou masquée par un édicule. Pour Solliès-Pont, les bâtiments professionnels imposent de connaître leurs charges, leurs lanterneaux et leur fonctionnement pendant les travaux. Pour Solliès-Pont, les dépendances sont examinées avec la même rigueur que le bâtiment principal: fondations visibles, charpente, couverture et trajet du câble. Pour Solliès-Pont, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne.",
+      "urbanisme": "Le cadre administratif de Solliès-Pont ne peut pas être déduit du code postal. Les pièces disponibles sur le portail national indiquent le cadre publié; à Solliès-Pont, leur version et leur portée sont à confirmer auprès de l’autorité instructrice. Le service compétent de Solliès-Pont peut préciser la formalité et les pièces attendues sans préjuger de la décision. Pour Solliès-Pont, plans de toiture, coupes, teinte et implantation doivent correspondre au projet réellement chiffré. Pour Solliès-Pont, les risques signalés sur GéoRisques sont également replacés à l’adresse. Pour Solliès-Pont, les risques signalés sur GéoRisques sont également replacés à l’adresse.",
+      "solarProfile": "Pour Solliès-Pont, une étude de productible commence par les ombres du relief, la végétation, les couvertures agricoles et les écarts de niveau. Les conditions de Solliès-Pont exigent aussi de vérifier fixations, étanchéité, ventilation arrière et chemin vers le tableau. Pour Solliès-Pont, les chemins de maintenance, évacuations et équipements existants restent libres. Pour Solliès-Pont, les dispositifs de sécurité, noues, rives et équipements techniques conservent leurs dégagements. Pour Solliès-Pont, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes. Pour Solliès-Pont, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes.",
+      "budget": "À Solliès-Pont, préparer le budget signifie d’abord quantifier le choix du support, la structure, les cheminements de câble et la protection du chantier. Le chiffrage de Solliès-Pont distingue équipements, fixations, câbles, protections, démarches, mise en service et interventions sur la toiture. Pour Solliès-Pont, marque, référence, garanties et exclusions restent lisibles. Pour Solliès-Pont, une aide annoncée n’est retenue qu’après contrôle sur une source institutionnelle à jour. Le scénario financier de Solliès-Pont s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Cogolin",
+    "slug": "cogolin",
+    "insee": "83042",
+    "postalCodes": [
+      "83310"
+    ],
+    "population": 12301,
+    "coordinates": {
+      "longitude": 6.5319,
+      "latitude": 43.2406
+    },
+    "zone": "Fond du golfe de Saint-Tropez",
+    "related": [
+      "sainte-maxime",
+      "vidauban",
+      "roquebrune-sur-argens"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83042?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Cogolin est 83042; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83310.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 12 301 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place le vent, l’air marin, les ombres végétales et la variation saisonnière des consommations, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les risques, les paysages du golfe, les zones d’activité et les prescriptions par secteur, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément les fixations, la corrosion, la structure et l’adéquation entre puissance et usage annuel, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À Cogolin, commencer par choisir une puissance serait prématuré. Pour Cogolin, le point central fourni par l’administration sert uniquement à identifier le territoire; une simulation exige l’emplacement du bâtiment. Pour Cogolin, les coordonnées de la commune fournies par l’API ne jouent qu’un rôle d’identification. Pour Cogolin, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse. En réunissant ces éléments, le propriétaire de Cogolin peut écarter les options fragiles et demander une simulation dont les paramètres, limites et besoins de maintenance sont réellement visibles. Pour Cogolin, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités.",
+      "habitat": "Le paysage construit de Cogolin comprend un noyau urbain, des quartiers résidentiels, des activités et des secteurs proches des espaces humides. Le premier concerne la santé de la toiture de Cogolin: tuiles, étanchéité, charpente et points singuliers. Pour Cogolin, le deuxième observe l’environnement, notamment végétation, constructions voisines et relief visible. Sur une grande parcelle de Cogolin, une annexe éloignée peut ajouter câbles, tranchée et pertes évitables. Pour Cogolin, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément. Pour Cogolin, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne.",
+      "urbanisme": "Le contrôle d’urbanisme pour Cogolin commence avec l’unité foncière, non avec une règle supposée valable partout. Le Géoportail de l’urbanisme aide à retrouver zonage, règlement et servitudes publiés pour Cogolin, puis le service compétent confirme leur lecture pour la parcelle. Pour Cogolin, les abords, paysages ou risques se vérifient au niveau parcellaire; aucune étiquette communale ne suffit. Pour Cogolin, une prescription d’aspect peut influencer le calepinage, la couleur des cadres ou le passage des câbles; elle ne doit pas être inventée par anticipation. Pour Cogolin, les plans doivent rester identiques entre demande, devis et exécution. Pour Cogolin, les risques signalés sur GéoRisques sont également replacés à l’adresse.",
+      "solarProfile": "Le sujet solaire propre à Cogolin combine le vent, l’air marin, les ombres végétales et la variation saisonnière des consommations. Sur le toit de Cogolin, l’examen porte ensuite sur portance, couverture, rives et emplacements électriques. Pour Cogolin, une zone très éclairée mais difficile à maintenir n’est pas forcément prioritaire. Pour Cogolin, orientation, pente, température, ventilation et liaisons électriques entrent dans la même comparaison. Pour Cogolin, une simulation peut départager les variantes si elle cite ses entrées et ses limites. Pour Cogolin, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes.",
+      "budget": "Pour Cogolin, les écarts de devis s’expliquent souvent par les fixations, la corrosion, la structure et l’adéquation entre puissance et usage annuel. À Cogolin, les offres doivent séparer matériel, main-d’œuvre, protections électriques, accès au toit, démarches et éventuelle reprise du support. Pour Cogolin, une ligne distincte identifie les travaux de couverture sans lien direct avec l’équipement solaire. Pour Cogolin, les garanties sont lues avec leurs conditions, pas seulement leur durée affichée. Pour Cogolin, l’entretien et les contrôles futurs sont envisagés dès la conception. Le scénario financier de Cogolin s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Saint-Cyr-sur-Mer",
+    "slug": "saint-cyr-sur-mer",
+    "insee": "83112",
+    "postalCodes": [
+      "83270"
+    ],
+    "population": 11658,
+    "coordinates": {
+      "longitude": 5.7055,
+      "latitude": 43.17
+    },
+    "zone": "Baie des Lecques et ouest varois",
+    "related": [
+      "sanary-sur-mer",
+      "le-beausset",
+      "six-fours-les-plages"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83112?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Saint-Cyr-sur-Mer est 83112; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83270.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 11 658 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les embruns, le mistral, les pins et les orientations de toiture parfois multiples, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le paysage côtier, les zones agricoles, les risques et les règles de visibilité depuis l’espace public, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément les ancrages, la couverture, l’accès en pente et les protections électriques, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le secteur Baie des Lecques et ouest varois aide à comprendre Saint-Cyr-sur-Mer, où coexistent des villas, résidences, lotissements, domaines et bâti ancien dans un territoire littoral. À Saint-Cyr-sur-Mer, l’analyse rassemble un relevé du bâti, les obstacles autour du toit, l’historique de consommation et les projets futurs de l’occupant. Pour Saint-Cyr-sur-Mer, les factures récentes précisent ensuite quand l’électricité est réellement utilisée. Pour Saint-Cyr-sur-Mer, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités. Pour Saint-Cyr-sur-Mer, les documents opposables et les risques complètent enfin la lecture technique. Pour Saint-Cyr-sur-Mer, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités.",
+      "habitat": "Le bâti rencontré à Saint-Cyr-sur-Mer va de des villas, résidences, lotissements, domaines et bâti ancien dans un territoire littoral. Une maison de Saint-Cyr-sur-Mer commence par la couverture et les masques proches; un collectif par les droits d’accès, les parties communes et les usages du toit. Pour Saint-Cyr-sur-Mer, pour un local d’activité, la structure, les dispositifs de sécurité et le calendrier d’exploitation précèdent le calepinage. Pour Saint-Cyr-sur-Mer, une dépendance agricole ou domestique est évaluée selon sa solidité et sa distance au point de livraison. Dans une copropriété de Saint-Cyr-sur-Mer, il faut en plus documenter les parties communes et le vote requis.",
+      "urbanisme": "Les règles applicables à Saint-Cyr-sur-Mer varient selon zone, bâtiment et visibilité du toit. Pour Saint-Cyr-sur-Mer, zonage, règlement écrit et servitudes publiés au Géoportail constituent des indices vérifiables, non une autorisation implicite. Pour Saint-Cyr-sur-Mer, un enjeu paysager, patrimonial ou de risque ne signifie pas nécessairement refus, mais peut modifier position, couleur ou visibilité. Pour Saint-Cyr-sur-Mer, une contrainte repérée conduit à adapter le projet, pas à inventer une interdiction générale. Pour Saint-Cyr-sur-Mer, il est préférable d’étudier une variante plutôt que de masquer une difficulté. Pour Saint-Cyr-sur-Mer, les risques signalés sur GéoRisques sont également replacés à l’adresse.",
+      "solarProfile": "Le profil d’une toiture à Saint-Cyr-sur-Mer se construit autour de les embruns, le mistral, les pins et les orientations de toiture parfois multiples. La toiture de Saint-Cyr-sur-Mer est contrôlée pour sa structure, son étanchéité, sa ventilation et ses zones de circulation. Pour Saint-Cyr-sur-Mer, le calepinage préserve accès aux rives, équipements de toiture et zones d’intervention. Pour Saint-Cyr-sur-Mer, le calepinage laisse les organes techniques atteignables et prévoit le remplacement futur d’un élément de couverture. Pour Saint-Cyr-sur-Mer, une simulation n’a de sens qu’avec coordonnées du bâtiment, géométrie et pertes explicitement saisies. Pour Saint-Cyr-sur-Mer, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes.",
+      "budget": "Le budget utile pour Saint-Cyr-sur-Mer commence par les particularités du chantier: les ancrages, la couverture, l’accès en pente et les protections électriques. Les offres concernant Saint-Cyr-sur-Mer précisent matériel, pose, génie électrique, formalités, contrôles et exclusions. Pour Saint-Cyr-sur-Mer, les réparations de toiture antérieures au projet sont isolées du coût photovoltaïque. Pour Saint-Cyr-sur-Mer, les réparations que le toit nécessitait déjà sont comptées séparément. Pour Saint-Cyr-sur-Mer, les conditions d’une aide ou d’une valorisation sont recherchées sur un site public juste avant engagement. Le scénario financier de Saint-Cyr-sur-Mer s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Le Luc",
+    "slug": "le-luc",
+    "insee": "83073",
+    "postalCodes": [
+      "83340"
+    ],
+    "population": 11310,
+    "coordinates": {
+      "longitude": 6.3107,
+      "latitude": 43.3855
+    },
+    "zone": "Cœur du Var, plaine intérieure",
+    "related": [
+      "lorgues",
+      "vidauban",
+      "draguignan"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83073?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Le Luc est 83073; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83340.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 11 310 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les grandes couvertures, la chaleur d’été, les ombrages ponctuels et les consommations d’activité, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les servitudes, les risques, les zones économiques et la compatibilité avec le règlement écrit, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la portance, la ventilation, la sécurité en toiture et la distance au tableau, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Au Luc, le secteur Cœur du Var, plaine intérieure réunit un centre constitué, des maisons, des commerces, des entrepôts et des parcelles plus ouvertes. Les coordonnées administratives du Luc ne remplacent ni un relevé d’ombres ni les dimensions du pan concerné. Pour Le Luc, les données administratives identifient correctement la commune mais ne prédisent rien pour la parcelle. Pour Le Luc, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse. Pour Le Luc, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière.",
+      "habitat": "Le parc bâti du Luc se caractérise par un centre constitué, des maisons, des commerces, des entrepôts et des parcelles plus ouvertes. Pour Le Luc, les ombres d’un arbre, d’une cheminée ou d’un volume mitoyen sont relevées selon leur durée. Pour les locaux professionnels du Luc, les horaires d’activité et les arrêts possibles orientent autrement l’étude. Pour Le Luc, une dépendance ou un hangar n’est pertinent que si sa structure et sa liaison électrique sont adaptées. Pour Le Luc, enfin, les consommations sont rattachées à leurs horaires. Pour Le Luc, cette lecture par usage empêche de proposer la même implantation à des typologies pourtant très différentes.",
+      "urbanisme": "Au Luc, une faisabilité technique ne vaut pas autorisation. Le Géoportail de l’urbanisme aide à retrouver zonage, règlement et servitudes publiés pour Le Luc, puis le service compétent confirme leur lecture pour la parcelle. Pour Le Luc, les abords, paysages ou risques se vérifient au niveau parcellaire; aucune étiquette communale ne suffit. Pour Le Luc, plans de toiture, coupes, teinte et implantation doivent correspondre au projet réellement chiffré. Pour Le Luc, il est préférable d’étudier une variante plutôt que de masquer une difficulté. Pour Le Luc, il est préférable d’étudier une variante plutôt que de masquer une difficulté.",
+      "solarProfile": "Le diagnostic solaire du Luc doit examiner les grandes couvertures, la chaleur d’été, les ombrages ponctuels et les consommations d’activité. Au Luc, la couverture et la charpente fixent ensuite les zones où une pose reste raisonnable. Pour Le Luc, les rives, passages techniques et accès de secours ne sont pas remplis pour gagner quelques modules. Pour Le Luc, si plusieurs versants sont comparés, la sécurité d’accès et la simplicité électrique comptent autant que la surface. Pour Le Luc, une simulation peut départager les variantes si elle cite ses entrées et ses limites. Pour Le Luc, une simulation peut départager les variantes si elle cite ses entrées et ses limites.",
+      "budget": "Le chiffrage d’un projet au Luc doit faire apparaître la portance, la ventilation, la sécurité en toiture et la distance au tableau. Chaque proposition reçue au Luc détaille support, fixations, protections, cheminement électrique, accès, démarches, contrôles et mise en service. Pour Le Luc, les équipements proposés sont identifiables et les garanties rattachées à leur émetteur. Pour Le Luc, les aides ou modalités de valorisation sont vérifiées sur les portails publics à la date de décision, sans être déduites d’office. Le scénario financier du Luc s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Le Pradet",
+    "slug": "le-pradet",
+    "insee": "83098",
+    "postalCodes": [
+      "83220"
+    ],
+    "population": 10933,
+    "coordinates": {
+      "longitude": 6.0214,
+      "latitude": 43.0984
+    },
+    "zone": "Littoral oriental de la métropole toulonnaise",
+    "related": [
+      "la-garde",
+      "carqueiranne",
+      "la-valette-du-var"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83098?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Le Pradet est 83098; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83220.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 10 933 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les embruns, les pins, les pentes de toit, le vent et les masques des collines, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les paysages côtiers, les secteurs naturels, les abords éventuels et l’aspect des équipements, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la visserie adaptée, l’accès, l’étanchéité et une maintenance compatible avec le milieu marin, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Étudier Le Pradet depuis le seul ensoleillement du Var ferait oublier le secteur Littoral oriental de la métropole toulonnaise et ses bâtiments: des maisons, copropriétés et quartiers résidentiels entre criques, collines et espaces cultivés. Avant un chiffrage au Pradet, il convient de contrôler le toit, son accès, les zones d’ombre et le tableau électrique. Pour Le Pradet, les usages électriques observés déterminent ensuite si une configuration répond au rythme du bâtiment. Pour Le Pradet, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités. Pour Le Pradet, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse.",
+      "habitat": "Maisons, immeubles et bâtiments économiques ne posent pas les mêmes questions au Pradet, où l’on trouve des maisons, copropriétés et quartiers résidentiels entre criques, collines et espaces cultivés. Pour Le Pradet, en collectif, le procès-verbal, le règlement et l’accès à la terrasse complètent l’examen matériel. Pour Le Pradet, les bâtiments professionnels imposent de connaître leurs charges, leurs lanterneaux et leur fonctionnement pendant les travaux. Pour Le Pradet, le troisième décrit l’usage, depuis une maison occupée le soir jusqu’à un commerce actif en journée. Au Pradet, ces observations doivent rester liées au bâtiment visité. Pour Le Pradet, cette lecture par usage empêche de proposer la même implantation à des typologies pourtant très différentes.",
+      "urbanisme": "Au Pradet, le volet réglementaire doit avancer en parallèle du diagnostic de toiture. Pour Le Pradet, zonage, règlement écrit et servitudes publiés au Géoportail constituent des indices vérifiables, non une autorisation implicite. Pour Le Pradet, un enjeu paysager, patrimonial ou de risque ne signifie pas nécessairement refus, mais peut modifier position, couleur ou visibilité. Pour Le Pradet, une prescription d’aspect peut influencer le calepinage, la couleur des cadres ou le passage des câbles; elle ne doit pas être inventée par anticipation. Pour Le Pradet, si plusieurs pans sont techniquement possibles, la variante la moins exposée peut mériter d’être instruite d’abord. Pour Le Pradet, il est préférable d’étudier une variante plutôt que de masquer une difficulté.",
+      "solarProfile": "Au Pradet, l’analyse technique porte en priorité sur les embruns, les pins, les pentes de toit, le vent et les masques des collines. Les conditions du Pradet exigent aussi de vérifier fixations, étanchéité, ventilation arrière et chemin vers le tableau. Pour Le Pradet, une terrasse ou un grand versant doit conserver des circulations pour inspection et intervention. Pour Le Pradet, comparer des pans implique aussi de comparer longueurs de câble, exposition au vent et facilité de contrôle. Pour Le Pradet, une simulation n’a de sens qu’avec coordonnées du bâtiment, géométrie et pertes explicitement saisies. Pour Le Pradet, une simulation peut départager les variantes si elle cite ses entrées et ses limites.",
+      "budget": "Le coût complet au Pradet doit intégrer la visserie adaptée, l’accès, l’étanchéité et une maintenance compatible avec le milieu marin. Pour Le Pradet, références du matériel, garanties, protections et conditions d’accès sont précisées ligne par ligne. Pour Le Pradet, les exclusions et responsabilités sont écrites, comme les références et garanties. Pour Le Pradet, une aide annoncée n’est retenue qu’après contrôle sur une source institutionnelle à jour. Pour Le Pradet, l’entretien et les contrôles futurs sont envisagés dès la conception. Le scénario financier du Pradet s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "La Londe-les-Maures",
+    "slug": "la-londe-les-maures",
+    "insee": "83071",
+    "postalCodes": [
+      "83250"
+    ],
+    "population": 10584,
+    "coordinates": {
+      "longitude": 6.2417,
+      "latitude": 43.1641
+    },
+    "zone": "Littoral des Maures et plaine viticole",
+    "related": [
+      "hyeres",
+      "la-crau",
+      "sollies-pont"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83071?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de La Londe-les-Maures est 83071; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83250.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 10 584 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les embruns, les vents, les pins, les hangars existants et les usages saisonniers, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les risques, les espaces agricoles ou naturels, le paysage littoral et les règles de la parcelle, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la corrosion, la structure des bâtiments agricoles, les accès et le profil annuel de consommation, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le profil de La Londe-les-Maures, dans Littoral des Maures et plaine viticole, associe des maisons, résidences de tourisme, exploitations, hameaux et constructions proches du rivage. Pour chaque adresse de La Londe-les-Maures, l’étude devrait noter les dimensions, l’inclinaison, les obstacles, l’état de la couverture et le chemin jusqu’au tableau. Pour La Londe-les-Maures, les consommations mensuelles, les usages de journée et les évolutions prévues donnent alors un cadre au dimensionnement. À La Londe-les-Maures, documents d’urbanisme et informations sur les risques complètent ce diagnostic physique. Une décision solide décrit à La Londe-les-Maures ce qui a été mesuré, ce qui reste supposé et pourquoi une configuration demeure raisonnable à entretenir.",
+      "habitat": "À La Londe-les-Maures, le diagnostic du bâti doit refléter des maisons, résidences de tourisme, exploitations, hameaux et constructions proches du rivage. Pour La Londe-les-Maures, pour un appartement collectif, le sujet porte sur la toiture commune, les gaines, les équipements techniques et les règles de décision. Pour La Londe-les-Maures, le deuxième observe l’environnement, notamment végétation, constructions voisines et relief visible. Dans une exploitation ou un atelier de La Londe-les-Maures, la disponibilité du site et la consommation de journée pèsent dans le choix. Pour La Londe-les-Maures, le relevé utile rassemble ainsi cotes, photographies, état apparent, accès sécurisé et usages du bâtiment, sans supposer qu’une grande surface constitue automatiquement le meilleur support.",
+      "urbanisme": "Avant de figer une implantation à La Londe-les-Maures, l’adresse doit être recherchée dans les documents réglementaires disponibles. Pour La Londe-les-Maures, le Géoportail de l’urbanisme rassemble les documents transmis, mais la parcelle, la date du document et les servitudes doivent être contrôlées avec soin. Pour La Londe-les-Maures, une visibilité depuis la rue ou la présence d’un bâtiment ancien appelle une vérification, jamais une conclusion automatique. Pour La Londe-les-Maures, une contrainte repérée conduit à adapter le projet, pas à inventer une interdiction générale. Pour La Londe-les-Maures, géoRisques apporte une seconde lecture territoriale. Pour La Londe-les-Maures, il est préférable d’étudier une variante plutôt que de masquer une difficulté.",
+      "solarProfile": "À La Londe-les-Maures, le point technique sensible réunit les embruns, les vents, les pins, les hangars existants et les usages saisonniers. Sur le toit de La Londe-les-Maures, l’examen porte ensuite sur portance, couverture, rives et emplacements électriques. Pour La Londe-les-Maures, un pan simple et accessible peut être préférable à une surface plus grande mais morcelée. Pour La Londe-les-Maures, lorsque plusieurs orientations existent, l’étude compare leur production modélisée mais aussi leur complexité et leur exposition. Pour La Londe-les-Maures, les paramètres météo ne compensent jamais des dimensions approximatives. Pour La Londe-les-Maures, une simulation peut départager les variantes si elle cite ses entrées et ses limites.",
+      "budget": "À La Londe-les-Maures, une enveloppe réaliste dépend de la corrosion, la structure des bâtiments agricoles, les accès et le profil annuel de consommation. Pour le chantier de La Londe-les-Maures, levage, échafaudage, sécurisation, câblage, protections et formalités apparaissent séparément lorsque nécessaires. Pour La Londe-les-Maures, marque, référence, garanties et exclusions restent lisibles. Pour La Londe-les-Maures, les garanties sont lues avec leurs conditions, pas seulement leur durée affichée. Pour La Londe-les-Maures, les conditions d’une aide ou d’une valorisation sont recherchées sur un site public juste avant engagement. Le scénario financier de La Londe-les-Maures s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Le Beausset",
+    "slug": "le-beausset",
+    "insee": "83016",
+    "postalCodes": [
+      "83330"
+    ],
+    "population": 10219,
+    "coordinates": {
+      "longitude": 5.8239,
+      "latitude": 43.205
+    },
+    "zone": "Bassin du Beausset et piémont de la Sainte-Baume",
+    "related": [
+      "ollioules",
+      "sanary-sur-mer",
+      "six-fours-les-plages"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83016?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Le Beausset est 83016; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83330.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 10 219 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les horizons de collines, le mistral, les arbres et les longues liaisons sur terrain diffus, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le centre, les paysages, les zones agricoles, les risques et les dispositions de chaque secteur, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément le levage, les tranchées, l’état de charpente et la sécurisation des travaux, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Pour Le Beausset, le contexte Bassin du Beausset et piémont de la Sainte-Baume donne seulement le cadre initial; le terrain compte davantage. Pour Le Beausset, le point central fourni par l’administration sert uniquement à identifier le territoire; une simulation exige l’emplacement du bâtiment. Pour Le Beausset, le centre géographique officiel n’apporte aucune précision sur une maison ou un local particulier. Pour Le Beausset, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière. Pour Le Beausset, la consommation réelle sert à tester la cohérence des variantes, tandis que l’urbanisme et les risques bornent les possibilités.",
+      "habitat": "Comprendre une toiture au Beausset suppose de distinguer un bourg ancien, des maisons dispersées, des lotissements, domaines et locaux d’activité. Pour Le Beausset, un immeuble ajoute les décisions de copropriété, les circulations communes et les équipements déjà installés en terrasse. Pour Le Beausset, pour un local d’activité, la structure, les dispositifs de sécurité et le calendrier d’exploitation précèdent le calepinage. Pour Le Beausset, les dépendances sont examinées avec la même rigueur que le bâtiment principal: fondations visibles, charpente, couverture et trajet du câble. Pour Le Beausset, le dossier habitat doit donc décrire un support précis, pas seulement une catégorie de bâtiment. Pour Le Beausset, cette lecture par usage empêche de proposer la même implantation à des typologies pourtant très différentes.",
+      "urbanisme": "Pour une adresse du Beausset, le document d’urbanisme opposable et les servitudes constituent le point de départ. Après identification cadastrale, le portail national permet de chercher règlement graphique, texte et servitudes publiées pour Le Beausset. Le service instructeur compétent pour Le Beausset précise la démarche correspondant au bâtiment et au projet présenté. Pour Le Beausset, le plan déposé doit montrer les équipements tels qu’ils seront posés, y compris leur saillie. Pour Le Beausset, conserver les échanges et références consultées facilite les corrections. Pour Le Beausset, il est préférable d’étudier une variante plutôt que de masquer une difficulté.",
+      "solarProfile": "Mesurer le potentiel au Beausset suppose d’abord de documenter les horizons de collines, le mistral, les arbres et les longues liaisons sur terrain diffus. La toiture du Beausset est contrôlée pour sa structure, son étanchéité, sa ventilation et ses zones de circulation. Pour Le Beausset, les ombres sont qualifiées par durée et saison plutôt que supprimées arbitrairement du modèle. Pour Le Beausset, une autre orientation peut être retenue si elle simplifie accès, câblage ou maintenance. Pour Le Beausset, pour départager deux implantations, la simulation doit afficher données météo utilisées, ombrages retenus et consommation de référence. Pour Le Beausset, une simulation peut départager les variantes si elle cite ses entrées et ses limites.",
+      "budget": "Au Beausset, le poste budgétaire ne se limite pas aux modules: le levage, les tranchées, l’état de charpente et la sécurisation des travaux. Le chiffrage du Beausset distingue équipements, fixations, câbles, protections, démarches, mise en service et interventions sur la toiture. Pour Le Beausset, une ligne distincte identifie les travaux de couverture sans lien direct avec l’équipement solaire. Pour Le Beausset, les réparations que le toit nécessitait déjà sont comptées séparément. Pour Le Beausset, les dispositifs publics et tarifs applicables sont revérifiés avant signature. Le scénario financier du Beausset s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Le Muy",
+    "slug": "le-muy",
+    "insee": "83086",
+    "postalCodes": [
+      "83490"
+    ],
+    "population": 10118,
+    "coordinates": {
+      "longitude": 6.5844,
+      "latitude": 43.468
+    },
+    "zone": "Basse vallée de l’Argens",
+    "related": [
+      "roquebrune-sur-argens",
+      "sainte-maxime",
+      "draguignan"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83086?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Le Muy est 83086; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83490.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 10 118 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les grandes toitures, les ombres de relief, la chaleur et les consommations professionnelles en journée, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les risques de vallée, les servitudes, les secteurs économiques et le règlement opposable, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la portance, les lanterneaux, la sécurité incendie du site et les cheminements électriques, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Deux adresses du Muy peuvent relever du même secteur Basse vallée de l’Argens tout en présentant des contraintes opposées. Au Muy, l’analyse rassemble un relevé du bâti, les obstacles autour du toit, l’historique de consommation et les projets futurs de l’occupant. Pour Le Muy, les coordonnées de la commune fournies par l’API ne jouent qu’un rôle d’identification. Pour Le Muy, les règles et risques attachés à la parcelle sont vérifiés avant de figer l’implantation. En réunissant ces éléments, le propriétaire du Muy peut écarter les options fragiles et demander une simulation dont les paramètres, limites et besoins de maintenance sont réellement visibles.",
+      "habitat": "Au Muy, un bourg, des zones d’activité, des maisons et des parcelles proches d’axes structurants. Dans les copropriétés du Muy, une surface libre sur plan peut être réservée à la maintenance ou masquée par un édicule. Pour Le Muy, dans le collectif, l’usage des communs et l’accès technique doivent être compris par tous. Sur une grande parcelle du Muy, une annexe éloignée peut ajouter câbles, tranchée et pertes évitables. Pour Le Muy, photos datées, mesures, plans disponibles et historique de réparations donnent alors une base commune aux entreprises consultées, bien plus fiable qu’une simple vue aérienne. Pour Le Muy, cette lecture par usage empêche de proposer la même implantation à des typologies pourtant très différentes.",
+      "urbanisme": "Le cadre administratif du Muy ne peut pas être déduit du code postal. Pour Le Muy, le zonage et les servitudes accessibles au Géoportail de l’urbanisme fournissent une base documentaire, à recouper avec la parcelle et la version en vigueur. Au Muy, demander la liste des pièces utiles avant dépôt réduit les allers-retours. Pour Le Muy, une attention patrimoniale, paysagère ou liée aux risques se traite avec des plans fidèles et une justification sobre. Pour Le Muy, les vues, coupes et choix de finition gagnent à être préparés tôt. Pour Le Muy, il est préférable d’étudier une variante plutôt que de masquer une difficulté.",
+      "solarProfile": "Pour Le Muy, une étude de productible commence par les grandes toitures, les ombres de relief, la chaleur et les consommations professionnelles en journée. Au Muy, orientation et inclinaison sont ensuite croisées avec ventilation, état du support et emplacement du tableau. Pour Le Muy, les chemins de maintenance, évacuations et équipements existants restent libres. Pour Le Muy, les dispositifs de sécurité, noues, rives et équipements techniques conservent leurs dégagements. Pour Le Muy, pour comparer les options, l’outil de simulation reçoit l’adresse et des hypothèses traçables. Pour Le Muy, une simulation peut départager les variantes si elle cite ses entrées et ses limites.",
+      "budget": "Au Muy, préparer le budget signifie d’abord quantifier la portance, les lanterneaux, la sécurité incendie du site et les cheminements électriques. Au Muy, les offres doivent séparer matériel, main-d’œuvre, protections électriques, accès au toit, démarches et éventuelle reprise du support. Pour Le Muy, les réparations de toiture antérieures au projet sont isolées du coût photovoltaïque. Pour Le Muy, si la toiture exige une réfection, son coût est présenté à part afin de distinguer entretien du bâti et installation électrique. Enfin, le budget du Muy doit inclure entretien prévisible et adaptations identifiées, tout en laissant de côté une extension dont l’usage électrique ne justifierait pas la complexité."
+    }
+  },
+  {
+    "name": "La Farlède",
+    "slug": "la-farlede",
+    "insee": "83054",
+    "postalCodes": [
+      "83210"
+    ],
+    "population": 10014,
+    "coordinates": {
+      "longitude": 6.0414,
+      "latitude": 43.164
+    },
+    "zone": "Vallée du Gapeau et couronne toulonnaise",
+    "related": [
+      "sollies-pont",
+      "la-garde",
+      "la-crau"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83054?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de La Farlède est 83054; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83210.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 10 014 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les terrasses industrielles, les ombres proches, le mistral et les profils de charge diurnes, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les risques du bassin, les servitudes, le zonage d’activité et les règles d’insertion, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément la structure, le maintien d’activité, les protections en toiture et le raccordement, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À La Farlède, commencer par choisir une puissance serait prématuré. Une visite à La Farlède repère la géométrie utile, les ombres, les défauts de couverture et les conditions de circulation en toiture. Pour La Farlède, les factures récentes précisent ensuite quand l’électricité est réellement utilisée. Pour La Farlède, le point de centre officiel n’est qu’une donnée communale, sans valeur de diagnostic individuel. Pour La Farlède, les documents opposables et les risques complètent enfin la lecture technique. Pour La Farlède, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière.",
+      "habitat": "Le paysage construit de La Farlède comprend des maisons, petits collectifs, commerces et bâtiments d’activité sur un territoire compact. Le premier concerne la santé de la toiture de La Farlède: tuiles, étanchéité, charpente et points singuliers. Les commerces et ateliers de La Farlède appellent une lecture des consommations horaires et des contraintes de sécurité du site. Pour La Farlède, une dépendance agricole ou domestique est évaluée selon sa solidité et sa distance au point de livraison. Pour La Farlède, si une annexe paraît plus favorable, son état et son raccordement sont étudiés séparément. Pour La Farlède, cette lecture par usage empêche de proposer la même implantation à des typologies pourtant très différentes.",
+      "urbanisme": "Le contrôle d’urbanisme pour La Farlède commence avec l’unité foncière, non avec une règle supposée valable partout. Une recherche au Géoportail donne accès aux ressources publiées, mais La Farlède doit être interrogée pour les modalités et la situation exacte du bien. Pour La Farlède, il reste prudent de faire confirmer les exigences et la procédure avant de signer une offre définitive. Pour La Farlède, un secteur ancien ou un paysage sensible n’entraîne pas la même réponse pour chaque adresse; seule l’instruction du projet précis tranche. Pour La Farlède, les risques signalés sur GéoRisques sont également replacés à l’adresse. Pour La Farlède, il est préférable d’étudier une variante plutôt que de masquer une difficulté.",
+      "solarProfile": "Le sujet solaire propre à La Farlède combine les terrasses industrielles, les ombres proches, le mistral et les profils de charge diurnes. Les contraintes propres à La Farlède sont alors rapprochées de la charpente, de l’étanchéité et des passages de câbles. Pour La Farlède, une zone très éclairée mais difficile à maintenir n’est pas forcément prioritaire. Pour La Farlède, orientation, pente, température, ventilation et liaisons électriques entrent dans la même comparaison. Pour La Farlède, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée. Pour La Farlède, une simulation peut départager les variantes si elle cite ses entrées et ses limites.",
+      "budget": "Pour La Farlède, les écarts de devis s’expliquent souvent par la structure, le maintien d’activité, les protections en toiture et le raccordement. Les offres concernant La Farlède précisent matériel, pose, génie électrique, formalités, contrôles et exclusions. Pour La Farlède, les références évitent de confronter des matériels non équivalents sous une désignation vague. Pour La Farlède, le coût d’une couverture déjà fatiguée ne doit pas être présenté comme une dépense créée par le solaire. Pour La Farlède, aides et mécanismes de vente éventuels sont vérifiés dans leur version applicable au jour de la décision."
+    }
+  },
+  {
+    "name": "Lorgues",
+    "slug": "lorgues",
+    "insee": "83072",
+    "postalCodes": [
+      "83510"
+    ],
+    "population": 9849,
+    "coordinates": {
+      "longitude": 6.3588,
+      "latitude": 43.4734
+    },
+    "zone": "Dracénie, collines intérieures",
+    "related": [
+      "le-luc",
+      "vidauban",
+      "draguignan"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83072?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Lorgues est 83072; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83510.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 9 849 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les pins, les horizons irréguliers, les dépendances, les accès éloignés et la chaleur estivale, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle le patrimoine, les espaces boisés ou agricoles, les risques et le règlement selon le secteur, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément l’élagage autorisé, la charpente, les câbles sur grande parcelle et la logistique, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "Le secteur Dracénie, collines intérieures aide à comprendre Lorgues, où coexistent un village-centre, des maisons dispersées, des domaines, des hameaux et quelques activités. Pour situer un projet à Lorgues, le centre administratif de l’API reste un repère cartographique, jamais une donnée de parcelle. Pour Lorgues, il faut aussi lire les consommations pour distinguer un besoin régulier d’un appel saisonnier ou surtout nocturne. Pour Lorgues, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse. Pour Lorgues, les prescriptions d’urbanisme et les risques connus sont consultés séparément pour l’adresse. Pour Lorgues, viennent ensuite les courbes ou factures de consommation, puis la consultation des règles et risques propres à l’unité foncière.",
+      "habitat": "Le bâti rencontré à Lorgues va de un village-centre, des maisons dispersées, des domaines, des hameaux et quelques activités. Une maison de Lorgues commence par la couverture et les masques proches; un collectif par les droits d’accès, les parties communes et les usages du toit. Un commerce ou un atelier de Lorgues demande de préserver accès, sécurité et continuité d’activité. Pour Lorgues, arbres, cheminées, antennes et bâtiments voisins sont reportés sur un plan simple. Dans une copropriété de Lorgues, il faut en plus documenter les parties communes et le vote requis. Pour Lorgues, cette lecture par usage empêche de proposer la même implantation à des typologies pourtant très différentes.",
+      "urbanisme": "Les règles applicables à Lorgues varient selon zone, bâtiment et visibilité du toit. Les pièces disponibles sur le portail national indiquent le cadre publié; à Lorgues, leur version et leur portée sont à confirmer auprès de l’autorité instructrice. Le service compétent de Lorgues peut préciser la formalité et les pièces attendues sans préjuger de la décision. Pour Lorgues, l’implantation proposée est décrite par des plans cohérents, avec dimensions et aspect visibles. Pour Lorgues, les plans doivent rester identiques entre demande, devis et exécution. Pour Lorgues, il est préférable d’étudier une variante plutôt que de masquer une difficulté.",
+      "solarProfile": "Le profil d’une toiture à Lorgues se construit autour de les pins, les horizons irréguliers, les dépendances, les accès éloignés et la chaleur estivale. Sur le bâtiment de Lorgues, le support, sa ventilation, les points singuliers et la proximité des protections électriques sont relevés. Pour Lorgues, le calepinage préserve accès aux rives, équipements de toiture et zones d’intervention. Pour Lorgues, le calepinage laisse les organes techniques atteignables et prévoit le remplacement futur d’un élément de couverture. Pour Lorgues, les simulations restent comparables seulement avec les mêmes hypothèses de consommation et de pertes. Pour Lorgues, une simulation peut départager les variantes si elle cite ses entrées et ses limites.",
+      "budget": "Le budget utile pour Lorgues commence par les particularités du chantier: l’élagage autorisé, la charpente, les câbles sur grande parcelle et la logistique. Pour Lorgues, chaque devis nomme les équipements et décrit ce qui reste à la charge du client. Pour Lorgues, une réfection nécessaire indépendamment du solaire reste séparée pour rendre la comparaison honnête. Pour Lorgues, toute aide éventuelle est contrôlée au moment du choix auprès d’une source publique, car ses conditions peuvent changer. Pour Lorgues, les aides ne sont intégrées qu’après vérification officielle datée. Le scénario financier de Lorgues s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  },
+  {
+    "name": "Carqueiranne",
+    "slug": "carqueiranne",
+    "insee": "83034",
+    "postalCodes": [
+      "83320"
+    ],
+    "population": 9408,
+    "coordinates": {
+      "longitude": 6.0714,
+      "latitude": 43.0975
+    },
+    "zone": "Littoral entre Toulon et Hyères",
+    "related": [
+      "le-pradet",
+      "la-garde",
+      "la-farlede"
+    ],
+    "sources": [
+      "https://geo.api.gouv.fr/communes/83034?fields=nom,code,codesPostaux,population,centre&format=json&geometry=centre",
+      "https://www.geoportail-urbanisme.gouv.fr/",
+      "https://www.georisques.gouv.fr/",
+      "https://re.jrc.ec.europa.eu/pvg_tools/fr/"
+    ],
+    "facts": [
+      "Le code INSEE de Carqueiranne est 83034; il sert d’identifiant administratif stable.",
+      "Les codes postaux associés par l’API nationale sont 83320.",
+      "La population publiée dans la réponse officielle utilisée pour ce lot est de 9 408 habitants; cette valeur doit être redatée lors d’une actualisation."
+    ],
+    "angles": [
+      "Mesurer sur place les embruns, le vent, les pins, les pentes et les ombres portées par le relief, avant de choisir les pans à équiper.",
+      "Contrôler pour la parcelle les paysages côtiers, les zones agricoles, les vues et les prescriptions d’aspect à l’adresse, sans déduire la règle d’un quartier voisin.",
+      "Faire chiffrer séparément les fixations marines, l’accès difficile, l’étanchéité et la maintenance, afin de comparer des périmètres réellement équivalents."
+    ],
+    "blocks": {
+      "intro": "À Carqueiranne, le secteur Littoral entre Toulon et Hyères réunit des villas, petites copropriétés, exploitations et quartiers en pente tournés vers la mer. Pour chaque adresse de Carqueiranne, l’étude devrait noter les dimensions, l’inclinaison, les obstacles, l’état de la couverture et le chemin jusqu’au tableau. Pour Carqueiranne, les usages électriques observés déterminent ensuite si une configuration répond au rythme du bâtiment. Pour Carqueiranne, le point de centre officiel n’est qu’une donnée communale, sans valeur de diagnostic individuel. Pour Carqueiranne, le dossier devient utile lorsqu’il rapproche ces usages du règlement, des risques et des contraintes d’accès propres à l’adresse.",
+      "habitat": "Le parc bâti de Carqueiranne se caractérise par des villas, petites copropriétés, exploitations et quartiers en pente tournés vers la mer. Pour Carqueiranne, les ombres d’un arbre, d’une cheminée ou d’un volume mitoyen sont relevées selon leur durée. Pour Carqueiranne, pour un local d’activité, la structure, les dispositifs de sécurité et le calendrier d’exploitation précèdent le calepinage. Pour Carqueiranne, le troisième décrit l’usage, depuis une maison occupée le soir jusqu’à un commerce actif en journée. Pour Carqueiranne, enfin, les consommations sont rattachées à leurs horaires. Pour Carqueiranne, le dossier habitat doit donc décrire un support précis, pas seulement une catégorie de bâtiment.",
+      "urbanisme": "À Carqueiranne, une faisabilité technique ne vaut pas autorisation. Une recherche au Géoportail donne accès aux ressources publiées, mais Carqueiranne doit être interrogée pour les modalités et la situation exacte du bien. Pour Carqueiranne, il reste prudent de faire confirmer les exigences et la procédure avant de signer une offre définitive. Pour Carqueiranne, une attention patrimoniale, paysagère ou liée aux risques se traite avec des plans fidèles et une justification sobre. Pour Carqueiranne, les plans doivent rester identiques entre demande, devis et exécution. Pour Carqueiranne, géoRisques apporte une seconde lecture territoriale.",
+      "solarProfile": "Le diagnostic solaire de Carqueiranne doit examiner les embruns, le vent, les pins, les pentes et les ombres portées par le relief. La toiture de Carqueiranne est contrôlée pour sa structure, son étanchéité, sa ventilation et ses zones de circulation. Pour Carqueiranne, les rives, passages techniques et accès de secours ne sont pas remplis pour gagner quelques modules. Pour Carqueiranne, si plusieurs versants sont comparés, la sécurité d’accès et la simplicité électrique comptent autant que la surface. Pour Carqueiranne, le modèle solaire utilise l’adresse précise et documente chaque perte appliquée. Pour Carqueiranne, une simulation n’a de sens qu’avec coordonnées du bâtiment, géométrie et pertes explicitement saisies.",
+      "budget": "Le chiffrage d’un projet à Carqueiranne doit faire apparaître les fixations marines, l’accès difficile, l’étanchéité et la maintenance. Pour Carqueiranne, références du matériel, garanties, protections et conditions d’accès sont précisées ligne par ligne. Pour Carqueiranne, marque, référence, garanties et exclusions restent lisibles. Pour Carqueiranne, les réparations que le toit nécessitait déjà sont comptées séparément. Enfin, le budget de Carqueiranne doit inclure entretien prévisible et adaptations identifiées, tout en laissant de côté une extension dont l’usage électrique ne justifierait pas la complexité. Le scénario financier de Carqueiranne s’appuie enfin sur la consommation observée et des hypothèses explicites; une solution plus petite mais simple à maintenir peut être préférable à une installation étendue et difficile d’accès."
+    }
+  }
+]

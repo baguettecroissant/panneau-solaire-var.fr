@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "panneau-solaire-var",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-07-28",
+  "services": [
+    { "binding": "LEAD_RATE_SERVICE", "service": "panneau-solaire-var-rate-limit" }
+  ]
+}

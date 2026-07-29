@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import LeadForm from '../components/LeadForm.astro';const city=Astro.url.searchParams.get('commune')||'';
+---
+<Base title="Devis panneaux solaires dans le Var" description="Décrivez votre toiture et vos usages pour recevoir une étude photovoltaïque adaptée au Var."><section class="local-hero"><div class="narrow"><p class="breadcrumbs"><a href="/">Accueil</a> / Devis</p><span class="eyebrow">4 étapes · environ 2 minutes</span><h1>Étudier votre projet solaire</h1><p class="lead">Vos informations sont enregistrées avant toute éventuelle mise en relation. Aucun engagement et aucune promesse de rentabilité.</p></div></section><section class="section"><div class="container"><LeadForm city={city}/></div></section></Base>

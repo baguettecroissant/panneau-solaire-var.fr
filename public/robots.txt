@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://panneau-solaire-var.fr/sitemap-index.xml

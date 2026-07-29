@@ -1,0 +1,24 @@
+{
+  "name": "panneau-solaire-var",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node scripts/test-content.mjs && node scripts/test-rate-limiter.mjs && node scripts/test-lead.mjs && node scripts/test-form.mjs && node scripts/test-static.mjs",
+    "test:visual": "node scripts/test-visual.mjs",
+    "test:dist": "node scripts/test-dist.mjs"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "latest",
+    "@astrojs/sitemap": "latest",
+    "astro": "latest"
+  },
+  "devDependencies": {
+    "jsdom": "latest",
+    "playwright": "^1.62.0",
+    "sharp": "^0.35.3"
+  }
+}
