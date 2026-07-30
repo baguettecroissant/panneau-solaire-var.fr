@@ -1,5 +1,5 @@
 import { territoryAllowed } from '../_territories.js';
-const SITE_DOMAIN='panneau-solaire-var.fr',MAX_BODY=16384,EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]+$/,PHONE=/^[+()\d .-]{8,20}$/,IDEM=/^[a-f0-9-]{20,64}$/i;
+const SITE_DOMAIN='panneau-solaire-du-var.fr',MAX_BODY=16384,EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]+$/,PHONE=/^[+()\d .-]{8,20}$/,IDEM=/^[a-f0-9-]{20,64}$/i;
 const allowed=o=>{if(!o)return false;try{const h=new URL(o).hostname;return h===SITE_DOMAIN||h===`www.${SITE_DOMAIN}`||h==='panneau-solaire-var.pages.dev'||h.endsWith('.panneau-solaire-var.pages.dev')}catch{return false}};
 const json=(x,s=200)=>new Response(JSON.stringify(x),{status:s,headers:{'content-type':'application/json','cache-control':'no-store'}});
 const bounded=async req=>{const len=Number(req.headers.get('content-length')||0);if(len>MAX_BODY)throw Object.assign(new Error('large'),{status:413});const text=await req.text();if(new TextEncoder().encode(text).length>MAX_BODY)throw Object.assign(new Error('large'),{status:413});return JSON.parse(text)};

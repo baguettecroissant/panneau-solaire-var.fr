@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import GeneratedPhoto from './GeneratedPhoto.astro';
 import SolarCalculator from './SolarCalculator.astro';
 import LeadForm from './LeadForm.astro';
+import {SITE} from '../data/site.js';
 import {communes,communeBySlug} from '../data/communes.js';
 const {city:c,kind='solar'}=Astro.props;
 const installer=kind==='installer';
@@ -15,7 +16,7 @@ const title=installer?`Installateur solaire à ${c.name} (${c.postalCodes[0]}) �
 const description=installer?`Qualification RGE, décennale, visite technique et devis : les vérifications pour choisir un installateur photovoltaïque à ${c.name}.`:`Toiture, ombres, urbanisme, usages et budget : préparer une installation photovoltaïque à ${c.name} dans le Var.`;
 const faq=installer?[[`Comment vérifier un installateur solaire à ${c.name} ?`,`Contrôlez l’identité de l’entreprise, la qualification RGE photovoltaïque active dans le bon domaine de travaux, l’assurance décennale et le rôle éventuel des sous-traitants.`],[`Une visite technique est-elle nécessaire ?`,`Oui avant une offre définitive : couverture, structure, ombres, tableau, passages de câbles et accès doivent être relevés sur place.`],[`Que doit détailler le devis ?`,`Les références du matériel, le calepinage, les fixations, les protections, les démarches, la production estimée et toutes les exclusions.`]]:[[`Quel productible retenir à ${c.name} ?`,`Un productible régional peut cadrer une première simulation, mais PVGIS, les ombres, l’orientation, la pente, la ventilation et les pertes doivent être paramétrés pour l’adresse.`],[`Les tuiles canal sont-elles compatibles ?`,`Oui lorsqu’un système de fixation adapté, la structure, l’état des tuiles et la ventilation sous modules sont vérifiés. La visite décide de la méthode.`],[`Faut-il une batterie ?`,`Pas systématiquement. Il faut d’abord mesurer le surplus réellement disponible et comparer son coût au gain d’autoconsommation attendu.`]];
 const schemaContext='https://'+'schema.org';
-const schema={'@context':schemaContext,'@graph':[{'@type':'WebPage',name:title,url:`https://panneau-solaire-var.fr/${installer?'installateur-solaire':'panneau-solaire'}-${c.slug}/`},{'@type':'Place',name:c.name,identifier:c.insee,geo:{'@type':'GeoCoordinates',longitude:c.coordinates?.[0],latitude:c.coordinates?.[1]}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Accueil',item:'https://panneau-solaire-var.fr/'},{'@type':'ListItem',position:2,name:'Communes',item:'https://panneau-solaire-var.fr/communes/'},{'@type':'ListItem',position:3,name:c.name}]}]};
+const schema={'@context':schemaContext,'@graph':[{'@type':'WebPage',name:title,url:`${SITE.url}/${installer?'installateur-solaire':'panneau-solaire'}-${c.slug}/`},{'@type':'Place',name:c.name,identifier:c.insee,geo:{'@type':'GeoCoordinates',longitude:c.coordinates?.[0],latitude:c.coordinates?.[1]}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Accueil',item:`${SITE.url}/`},{'@type':'ListItem',position:2,name:'Communes',item:`${SITE.url}/communes/`},{'@type':'ListItem',position:3,name:c.name}]}]};
 ---
 <Base title={title} description={description} image={`/images/generated/${photoSlug}.webp`} preloadImage={photoSlug}>
   <script type="application/ld+json" set:html={JSON.stringify(schema)}/>

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {onRequestPost} from '../functions/api/lead.js';
-const origin='https://panneau-solaire-var.fr';
+const origin='https://panneau-solaire-du-var.fr';
 const payload={
   city:'Toulon',postalCode:'83000',ownership:'Propriétaire occupant',propertyType:'Maison individuelle',projectTiming:'Dans les 3 mois',
   project:'Panneaux photovoltaïques',roofType:'Tuiles canal',roofSurface:'35 à 55 m²',orientation:'Sud',
