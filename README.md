@@ -20,4 +20,4 @@ npm run preview
 - Pages Function fail-closed : limitation durable → Supabase → distribution optionnelle
 - aucun secret dans le dépôt
 
-Le domaine `panneau-solaire-var.fr` est la cible canonique mais son achat et son raccordement sont volontairement différés.
+Le domaine canonique de production est `panneau-solaire-du-var.fr`, enregistré chez OVH et raccordé au projet Cloudflare Pages `panneau-solaire-var`.
