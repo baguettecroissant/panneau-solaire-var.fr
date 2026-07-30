@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {onRequest as runMiddleware} from '../functions/_middleware.js';
 const lead=fs.readFileSync('functions/api/lead.js','utf8');
 const pagesConfig=fs.readFileSync('wrangler.jsonc','utf8');
 assert.match(pagesConfig,/LEAD_RATE_SERVICE/);
@@ -29,4 +30,14 @@ for(const image of images){
 assert.ok(fs.statSync('public/favicon.svg').size>100);
 const legal=fs.readFileSync('src/pages/mentions-legales.astro','utf8');
 assert.doesNotMatch(legal,/TODO|À COMPLÉTER|placeholder/i);
-console.log('static, legal, generated-image registry and lead wiring contracts ok');
+const middleware=fs.readFileSync('functions/_middleware.js','utf8');
+assert.match(middleware,/www\.\$\{PRIMARY_HOST\}/);
+assert.match(middleware,/Response\.redirect\(url\.toString\(\),301\)/);
+assert.match(lead,/panneau-solaire-du-var\.fr/);
+assert.match(privacy,/panneau-solaire-du-var\.fr/);
+const redirect=await runMiddleware({request:new Request('https://www.panneau-solaire-du-var.fr/guides/?src=test'),next:()=>new Response('next')});
+assert.equal(redirect.status,301);
+assert.equal(redirect.headers.get('location'),'https://panneau-solaire-du-var.fr/guides/?src=test');
+const pass=await runMiddleware({request:new Request('https://panneau-solaire-var.pages.dev/'),next:()=>new Response('next')});
+assert.equal(await pass.text(),'next');
+console.log('static, legal, generated-image registry, canonical host and lead wiring contracts ok');
