@@ -6,9 +6,10 @@ const payload={
   project:'Panneaux photovoltaïques',roofType:'Tuiles canal',roofSurface:'35 à 55 m²',orientation:'Sud',
   billRange:'180 à 300 €',dayPresence:'Souvent présent',priority:'Réduire la facture',uses:'Piscine, Climatisation',
   fullName:'Test Contrat',email:'test@example.com',phone:'0612345678',consent:true,
+  consent_timestamp:'2026-08-04T00:00:00.000Z',pageUrl:'https://panneau-solaire-du-var.fr/devis',
   idempotencyKey:'12345678-1234-1234-1234-123456789abc',website:''
 };
-const req=(body,headers={})=>new Request('https://x/api/lead',{method:'POST',headers:{origin,'content-type':'application/json',...headers},body:typeof body==='string'?body:JSON.stringify(body)});
+const req=(body,headers={})=>new Request('https://x/api/lead',{method:'POST',headers:{origin,'content-type':'application/json','cf-connecting-ip':'198.51.100.10',...headers},body:typeof body==='string'?body:JSON.stringify(body)});
 const base={LEAD_RATE_SERVICE:{fetch:async()=>new Response('OK')},SUPABASE_URL:'https://db.test',SUPABASE_SERVICE_ROLE_KEY:'secret'};
 
 let response=await onRequestPost({request:new Request('https://x/api/lead',{method:'POST',body:'{}'}),env:base});
@@ -47,5 +48,10 @@ assert.equal(description.project,payload.project);
 assert.equal(description.roofType,payload.roofType);
 assert.equal(description.uses,payload.uses);
 assert.equal(description.consent,true);
+assert.equal(description.consentAt,payload.consent_timestamp);
+assert.equal(description.consentIp,'198.51.100.10');
+assert.equal(description.consentUrl,payload.pageUrl);
+assert.equal(description.consentText,'J’accepte d’être contacté(e) par téléphone par ViteUnDevis.com et ses partenaires afin de qualifier ma demande de devis.');
+assert.deepEqual(storedRecord.vud_response.consent,{date:payload.consent_timestamp,ip:'198.51.100.10',text:description.consentText,url:payload.pageUrl});
 global.fetch=oldFetch;
 console.log('lead V2 validation, qualification storage and fail-closed contracts ok');
